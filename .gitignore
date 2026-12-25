@@ -1,0 +1,21 @@
+# 第三方参考仓库（仅本地参考，不随本项目分发）
+开源项目参考/
+
+# 链接检查缓存
+.link-check-cache.json
+
+# 自动化发现结果快照（仅本地参考，无需提交）
+data/issues/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# 系统与编辑器
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo

@@ -1,0 +1,92 @@
+# awesome-agent-rsi 数据源与监控配置
+# 所有脚本通过 common.load_sources_config() 读取；可覆盖默认查询词表。
+
+# 受监控的 GitHub 仓库（定期拉取 Release/Commit/Issue 更新）
+watched_repos:
+  - github: sakanaai/darwin-godel-machine
+  - github: stanfordnlp/dspy
+  - github: EvoAgentX/EvoAgentX
+  - github: google-deepmind/funsearch
+  - github: microsoft/RD-Agent
+  - github: All-Hands-AI/OpenHands
+  - github: SWE-bench/SWE-bench
+
+# 参考仓库（CI 运行时由 fetch_refs.py 浅克隆；本地已存在则跳过）
+# url 用 https（CI runner 无 SSH key）；path 为本地目录名
+reference_repos:
+  - url: https://github.com/adongwanai/follow-rsi.git
+    path: 开源项目参考/adongwanai--follow-rsi
+    data: data/papers.yaml
+  - url: https://github.com/Kunlun-Zhu/Awesome-RSI-AI4AI.git
+    path: 开源项目参考/Kunlun-Zhu--Awesome-RSI-AI4AI
+    data: data/papers.yaml
+  - url: https://github.com/Picrew/awesome-rsi.git
+    path: 开源项目参考/Picrew--awesome-rsi
+    data: data/projects.yaml
+  - url: https://github.com/Junzhou-Chen/Awesome-Physical-RSI.git
+    path: 开源项目参考/Junzhou-Chen--Awesome-Physical-RSI
+    data: data/papers.json
+  - url: https://github.com/TaoJinkai/Awesome-RSI4Science.git
+    path: 开源项目参考/TaoJinkai--Awesome-RSI4Science
+    data: papers/papers.json
+  - url: https://github.com/ThreeSR/Awesome-Inference-Time-Scaling.git
+    path: 开源项目参考/ThreeSR--Awesome-Inference-Time-Scaling
+    data: README.md
+  - url: https://github.com/zgcagi/Harness-RSI.git
+    path: 开源项目参考/zgcagi--Harness-RSI
+    data: paper/*.bib
+  - url: https://github.com/pinkbubblebubble/awesome-rsi.git
+    path: 开源项目参考/pinkbubblebubble--awesome-rsi
+    data: README.md
+  - url: https://github.com/lobehub/awesome-rsi.git
+    path: 开源项目参考/lobehub--awesome-rsi
+    data: README.md
+  - url: https://github.com/theseus-labs-rsi/awesome-rsi.git
+    path: 开源项目参考/theseus-labs-rsi--awesome-rsi
+    data: README.md
+  - url: https://github.com/Omni-Scientist/Awesome-RSI.git
+    path: 开源项目参考/Omni-Scientist--Awesome-RSI
+    data: README.md
+  - url: https://github.com/Persdre/awesome-recursive-self-improvement.git
+    path: 开源项目参考/Persdre--awesome-recursive-self-improvement
+    data: README.md
+  - url: https://github.com/fan1997/awesome-infra-rsi.git
+    path: 开源项目参考/fan1997--awesome-infra-rsi
+    data: README.md
+  - url: https://github.com/vicfei/awesome-self-improving-coding-agents.git
+    path: 开源项目参考/vicfei--awesome-self-improving-coding-agents
+    data: README.md
+  - url: https://github.com/RZRZ-Q/awesome-rsi-resources.git
+    path: 开源项目参考/RZRZ-Q--awesome-rsi-resources
+    data: README.md
+  - url: https://github.com/cocacola-lab/awesome-embodied-rsi.git
+    path: 开源项目参考/cocacola-lab--awesome-embodied-rsi
+    data: README.md
+  - url: https://github.com/fendouai/awesome-rsi-zh.git
+    path: 开源项目参考/fendouai--awesome-rsi-zh
+    data: README.md
+  - url: https://github.com/MdMahadiHasan1/Awesome-Medical-Recursive-Self-Improvement.git
+    path: 开源项目参考/MdMahadiHasan1--Awesome-Medical-Recursive-Self-Improvement
+    data: README.md
+  - url: https://github.com/Prism-Shadow/awesome-rsi.git
+    path: 开源项目参考/Prism-Shadow--awesome-rsi
+    data: README.md
+  - url: https://github.com/Valen-Team/Awesome-RSI.git
+    path: 开源项目参考/Valen-Team--Awesome-RSI
+    data: README.md
+
+# 去重 / 排序 / 链接检查阈值
+thresholds:
+  fuzzy_dedup: 0.90        # 标题模糊去重阈值
+  near_dup_warn: 0.85      # 仅告警不阻塞
+  min_stars: 5             # GitHub 质量下限
+  link_cache_ttl_days: 7   # 链接缓存过期天数（过期重查）
+
+# 许可证策略：优先收录开放许可；non_commercial/no_derivatives 仅引用不复制内容
+license_policy:
+  prefer: [permissive, copyleft]
+  allow_cite_only: [non_commercial, no_derivatives, proprietary, unknown]
+
+# 可选 LLM 增强（默认关闭；开启后结果仍需人工审核）
+llm:
+  enabled: false

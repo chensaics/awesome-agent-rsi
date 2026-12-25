@@ -1,0 +1,60 @@
+name: Discover Papers (arXiv)
+on:
+  schedule:
+    - cron: '30 2 * * 1'  # 每周一 UTC 02:30
+  workflow_dispatch:
+    inputs:
+      days:
+        description: 'Backfill days (how far back to search)'
+        type: number
+        default: 7
+      limit:
+        description: 'Max results per query'
+        type: number
+        default: 50
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: discover-papers-${{ github.repository }}
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Discover papers from arXiv
+        env:
+          DAYS: ${{ inputs.days || 7 }}
+          LIMIT: ${{ inputs.limit || 50 }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/discover_arxiv.py \
+            --days "$DAYS" \
+            --limit "$LIMIT" \
+            --output data/issues/arxiv-candidates-$(date +%Y-%m-%d).json \
+            --create-issues
+      - name: Commit discovery results
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/*.json config/ 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: update paper discovery state [skip ci]"
+            git pull --rebase origin "${{ github.event.repository.default_branch }}" || true
+            git push
+          fi

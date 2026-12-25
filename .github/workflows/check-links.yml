@@ -1,0 +1,45 @@
+name: Check Links (Periodic)
+on:
+  schedule:
+    - cron: '0 6 * * 0'  # 每周日 UTC 06:00
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: check-links-${{ github.repository }}
+  cancel-in-progress: false
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Check all links
+        id: links
+        continue-on-error: true
+        run: |
+          python scripts/check_links.py README.md --timeout 20 --workers 8 --retry-failed 2>&1 | tee link-report.txt
+      - name: Create issue on failure
+        if: steps.links.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create maintenance --color D93F0B --force 2>/dev/null || true
+          gh issue create \
+            --title "🔗 链接检查失败 - $(date +%Y-%m-%d)" \
+            --label "maintenance" \
+            --body "$(tail -30 link-report.txt)"
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-check-report
+          path: link-report.txt

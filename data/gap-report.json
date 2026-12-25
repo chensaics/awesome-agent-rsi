@@ -1,0 +1,4667 @@
+{
+  "generated_at": "2026-12-21T05:17:11.254214+00:00",
+  "summary": {
+    "total_unique_arxiv": 1686,
+    "total_unique_github": 148,
+    "total_no_id": 654,
+    "existing_in_readme_arxiv": 361,
+    "existing_in_readme_github": 208,
+    "missing_arxiv": 1377,
+    "missing_github": 93
+  },
+  "missing_arxiv_papers": [
+    {
+      "arxiv_id": "2403.03954",
+      "title": "3d diffusion policy: Generalizable visuomotor policy learning via simple 3d representations",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "foundation_policies",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2405.14093",
+      "title": "A survey on vision--language--action models for embodied ai",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "surveys",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.01067",
+      "title": "A systematic study of data modalities and strategies for co-training large behavior models for robot manipulation",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2512.23541",
+      "title": "Act2goal: From world model to general goal-conditioned policy",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2509.22195",
+      "title": "Actions as language: Fine-tuning vlms into vlas without catastrophic forgetting",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "continual_learning",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.09486",
+      "title": "Actsafe: Active exploration with safety constraints for reinforcement learning",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2503.06669",
+      "title": "Agibot world colosseo: A large-scale manipulation platform for scalable and intelligent embodied systems",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2401.17583",
+      "title": "Agile but safe: Learning collision-free high-speed legged locomotion",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.00371",
+      "title": "Aha: A vision-language-model for detecting and reasoning over failures in robotic manipulation",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "feedback",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2503.24278",
+      "title": "Autoeval: Autonomous evaluation of generalist robot manipulation policies in the real world",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1705.06366",
+      "title": "Automatic goal generation for reinforcement learning agents",
+      "source": "Junzhou-Chen",
+      "year": "2018",
+      "section": "curricula",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2407.20635",
+      "title": "Autonomous improvement of instruction following skills via foundation models",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "autonomous_practice",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2401.12963",
+      "title": "Autort: Embodied foundation models for large scale orchestration of robotic agents",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "autonomous_practice",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2503.05652",
+      "title": "Behavior robot suite: Streamlining real-world whole-body manipulation for everyday household activities",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.24018",
+      "title": "Betting for Sim-to-Real Performance Evaluation",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2308.12952",
+      "title": "Bridgedata v2: A dataset for robot learning at scale",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2303.05479",
+      "title": "Cal-ql: Calibrated offline rl pre-training for efficient online fine-tuning",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2112.03227",
+      "title": "Calvin: A benchmark for language-conditioned policy learning for long-horizon robot manipulation tasks",
+      "source": "Junzhou-Chen",
+      "year": "2022",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2503.08558",
+      "title": "Can we detect failures without failure data? uncertainty-aware runtime failure detection for imitation learning policies",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "feedback",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2209.07753",
+      "title": "Code as policies: Language model programs for embodied control",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "planning",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.05450",
+      "title": "Conrft: A reinforced fine-tuning method for vla models via consistency policy",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1705.10528",
+      "title": "Constrained policy optimization",
+      "source": "Junzhou-Chen",
+      "year": "2017",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2409.20568",
+      "title": "Continuously improving mobile manipulation with autonomous real-world rl",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "autonomous_practice",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2406.13636",
+      "title": "Contrast sets for evaluating language-guided robot policies",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.16211",
+      "title": "Controlvla: Few-shot object-centric adaptation for pre-trained vision-language-action models",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.19121",
+      "title": "Cupid: Curating data your robot loves with influence functions",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2509.01657",
+      "title": "Data retrieval with importance weights for few-shot imitation learning",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2206.14176",
+      "title": "Daydreamer: World models for physical robot learning",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "world_self_models",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1706.03741",
+      "title": "Deep reinforcement learning from human preferences",
+      "source": "Junzhou-Chen",
+      "year": "2017",
+      "section": "feedback",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2209.13085",
+      "title": "Defining and characterizing reward gaming",
+      "source": "Junzhou-Chen",
+      "year": "2022",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.16932",
+      "title": "Demogen: Synthetic demonstration generation for data-efficient visuomotor policy learning",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "sim_synthetic",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.17768",
+      "title": "Diffusion meets dagger: Supercharging eye-in-hand imitation learning",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2303.04137",
+      "title": "Diffusion policy: Visuomotor policy learning via action diffusion",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "foundation_policies",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2508.03645",
+      "title": "Diwa: Diffusion policy adaptation with world models",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "world_self_models",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2204.01691",
+      "title": "Do as i can, not as i say: Grounding language in robotic affordances",
+      "source": "Junzhou-Chen",
+      "year": "2022",
+      "section": "planning",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1703.06907",
+      "title": "Domain randomization for transferring deep neural networks from simulation to the real world",
+      "source": "Junzhou-Chen",
+      "year": "2017",
+      "section": "sim_synthetic",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2403.12945",
+      "title": "Droid: A large-scale in-the-wild robot manipulation dataset",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2403.05110",
+      "title": "Efficient data collection for robotic manipulation via compositional generalization",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2302.02948",
+      "title": "Efficient online reinforcement learning with offline data",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.07607",
+      "title": "Egoverse: An egocentric human dataset for robot learning from around the world",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2509.17750",
+      "title": "EigenSafe: A Spectral Framework for Learning-Based Probabilistic Safety Assessment",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2012.02096",
+      "title": "Emergent complexity and zero-shot transfer via unsupervised environment design",
+      "source": "Junzhou-Chen",
+      "year": "2020",
+      "section": "curricula",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1909.07528",
+      "title": "Emergent tool use from multi-agent autocurricula",
+      "source": "Junzhou-Chen",
+      "year": "2019",
+      "section": "curricula",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2412.10349",
+      "title": "Ensuring force safety in vision-guided robotic manipulation via implicit tactile calibration",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2405.05941",
+      "title": "Evaluating real-world robot manipulation policies in simulation",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2405.14712",
+      "title": "Evolution and learning in differentiable robots",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "process_design",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1811.11682",
+      "title": "Experience replay for continual learning",
+      "source": "Junzhou-Chen",
+      "year": "2019",
+      "section": "continual_learning",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2406.02983",
+      "title": "FREA: Feasibility-guided generation of safety-critical scenarios with reasonable adversariality",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2509.01746",
+      "title": "Fail2progress: Learning from real-world robot failures with stein variational inference",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "world_self_models",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.15395",
+      "title": "Foundation models in robotics: A comprehensive review of methods, models, datasets, challenges and future research directions",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "surveys",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.01828",
+      "title": "From foresight to forethought: Vlm-in-the-loop policy steering via latent alignment",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "feedback",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.11951",
+      "title": "From reaction to anticipation: Proactive failure recovery through agentic task graph for robotic manipulation",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "autonomous_practice",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2509.19597",
+      "title": "From space to time: Enabling adaptive safety with learned value functions via disturbance recasting",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2508.19172",
+      "title": "From tabula rasa to emergent abilities: Discovering robot skills via real-world unsupervised quality-diversity",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "autonomous_practice",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2405.00846",
+      "title": "Gameplay filters: Robust zero-shot safety through adversarial imagination",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2509.19958",
+      "title": "Generalist robot manipulation beyond action labeled data",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "foundation_policies",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.00935",
+      "title": "Generalizing safety beyond collision-avoidance via latent-space reachability analysis",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "LO/0309048",
+      "title": "Godel machines: Self-referential universal problem solvers making provably optimal self-improvements",
+      "source": "Junzhou-Chen",
+      "year": "2003",
+      "section": "process_design",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1706.08840",
+      "title": "Gradient episodic memory for continual learning",
+      "source": "Junzhou-Chen",
+      "year": "2017",
+      "section": "continual_learning",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.25459",
+      "title": "Gs-playground: A high-throughput photorealistic simulator for vision-informed robot learning",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "sim_synthetic",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2508.01539",
+      "title": "Halo: Human preference aligned offline reward learning for robot navigation",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "feedback",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2403.10506",
+      "title": "Humanoidbench: Simulated humanoid benchmark for whole-body locomotion and manipulation",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2311.02198",
+      "title": "Imitation bootstrapped reinforcement learning",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "autonomous_practice",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2207.05608",
+      "title": "Inner monologue: Embodied reasoning through planning with language models",
+      "source": "Junzhou-Chen",
+      "year": "2022",
+      "section": "planning",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.08546",
+      "title": "Interactive world simulator for robot policy training and evaluation",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "world_self_models",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1703.05407",
+      "title": "Intrinsic motivation and automatic curricula via asymmetric self-play",
+      "source": "Junzhou-Chen",
+      "year": "2017",
+      "section": "curricula",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1711.02827",
+      "title": "Inverse reward design",
+      "source": "Junzhou-Chen",
+      "year": "2017",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2503.10966",
+      "title": "Is your imitation learning policy better than mine? policy comparison with near-optimal stopping",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.25788",
+      "title": "KinDER: A Physical Reasoning Benchmark for Robot Learning and Planning",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.12084",
+      "title": "Learning What Matters: Adaptive Information-Theoretic Objectives for Robot Exploration",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "autonomous_practice",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.10111",
+      "title": "Learning agile quadrotor flight in the real world",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2404.02887",
+      "title": "Learning deployable locomotion control via differentiable simulation",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "sim_synthetic",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2304.13705",
+      "title": "Learning fine-grained bimanual manipulation with low-cost hardware",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1903.01973",
+      "title": "Learning latent plans from play",
+      "source": "Junzhou-Chen",
+      "year": "2020",
+      "section": "planning",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.11450",
+      "title": "Learning to learn faster from human feedback with language model predictive control",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "process_design",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1611.03824",
+      "title": "Learning to learn without gradient descent by gradient descent",
+      "source": "Junzhou-Chen",
+      "year": "2017",
+      "section": "meta_learning",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.09163",
+      "title": "Learning to walk from three minutes of real-world data with semi-structured dynamics models",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "world_self_models",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2002.08550",
+      "title": "Learning to walk in the real world with minimal human effort",
+      "source": "Junzhou-Chen",
+      "year": "2020",
+      "section": "autonomous_practice",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.22818",
+      "title": "Lerobot: An open-source library for end-to-end robot learning",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1912.01588",
+      "title": "Leveraging procedural generation to benchmark reinforcement learning",
+      "source": "Junzhou-Chen",
+      "year": "2020",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2306.03310",
+      "title": "Libero: Benchmarking knowledge transfer for lifelong robot learning",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2306.00958",
+      "title": "Liv: Language-image representations and rewards for robotic control",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "feedback",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.09698",
+      "title": "Manipbench: Benchmarking vision-language models for low-level robot manipulation",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2302.04659",
+      "title": "Maniskill2: A unified benchmark for generalizable manipulation skills",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2504.16923",
+      "title": "Meta-learning online dynamics model adaptation in off-road autonomous driving",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "world_self_models",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.19693",
+      "title": "Miles: Making imitation learning easy with self-supervision",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "autonomous_practice",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2310.17596",
+      "title": "Mimicgen: A data generation system for scalable robot learning using human demonstrations",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "sim_synthetic",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1703.03400",
+      "title": "Model-agnostic meta-learning for fast adaptation of deep networks",
+      "source": "Junzhou-Chen",
+      "year": "2017",
+      "section": "meta_learning",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2405.12213",
+      "title": "Octo: An open-source generalist robot policy",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "foundation_policies",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.11479",
+      "title": "Offline Policy Evaluation for Manipulation Policies via Discounted Liveness Formulation",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2306.13649",
+      "title": "On-policy distillation of language models: Learning from self-generated mistakes",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "digital_agents",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.31993",
+      "title": "OopsieVerse: A Safety Benchmark with Damage-Aware Simulation for Robot Manipulation",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2406.09246",
+      "title": "Openvla: An open-source vision-language-action model",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "foundation_policies",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.00490",
+      "title": "Optimal interactive learning on the job via facility location planning",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "autonomous_practice",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1612.00796",
+      "title": "Overcoming catastrophic forgetting in neural networks",
+      "source": "Junzhou-Chen",
+      "year": "2017",
+      "section": "continual_learning",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2403.13297",
+      "title": "POLICEd RL: Learning closed-loop robot control policies with provable satisfaction of hard constraints",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2512.16881",
+      "title": "Polaris: Scalable real-to-sim evaluations for generalist robot policies",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.21845",
+      "title": "Precise and dexterous robotic manipulation via human-in-the-loop reinforcement learning",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2010.03934",
+      "title": "Prioritized level replay",
+      "source": "Junzhou-Chen",
+      "year": "2021",
+      "section": "curricula",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2411.17764",
+      "title": "Progressor: A perceptually guided reward estimator with self-supervised online refinement",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "feedback",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.19432",
+      "title": "Pushing the limits of cross-embodiment learning for manipulation and navigation",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2510.08547",
+      "title": "R2rgen: Real-to-real 3d data generation for spatially generalized manipulation",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "sim_synthetic",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2203.12601",
+      "title": "R3m: A universal visual representation for robot manipulation",
+      "source": "Junzhou-Chen",
+      "year": "2022",
+      "section": "foundation_policies",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.11564",
+      "title": "RIO: Flexible Real-Time Robot I/O for Cross-Embodiment Robot Learning",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2408.14037",
+      "title": "Re-mix: Optimizing data mixtures for large scale imitation learning",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.17300",
+      "title": "ReSteer: Quantifying and Refining the Steerability of Multitask Robot Policies",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.10547",
+      "title": "Real-time out-of-distribution failure prevention via multi-modal reasoning",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.09601",
+      "title": "Real2render2real: Scaling robot data without dynamics simulation or robot hardware",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "sim_synthetic",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2010.15920",
+      "title": "Recovery rl: Safe reinforcement learning with learned recovery zones",
+      "source": "Junzhou-Chen",
+      "year": "2021",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2405.12424",
+      "title": "Rethinking robustness assessment: Adversarial attacks on learning-based quadrupedal locomotion controllers",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.10911",
+      "title": "Rewind: Language-guided rewards teach robot policies without new demonstrations",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "feedback",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2508.02062",
+      "title": "Ricl: Adding in-context adaptability to pre-trained vision-language-action models",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1909.12271",
+      "title": "Rlbench: The robot learning benchmark & learning environment",
+      "source": "Junzhou-Chen",
+      "year": "2020",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2412.09858",
+      "title": "Rldg: Robotic generalist policy distillation via reinforcement learning",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2107.04034",
+      "title": "Rma: Rapid motor adaptation for legged robots",
+      "source": "Junzhou-Chen",
+      "year": "2021",
+      "section": "world_self_models",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2406.02523",
+      "title": "RoboCasa: Large-scale simulation of household tasks for generalist robots",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "sim_synthetic",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.18123",
+      "title": "Roboarena: Distributed real-world evaluation of generalist robot policies",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2509.08820",
+      "title": "Robochemist: Long-horizon and safety-compliant robotic chemical experimentation",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.15487",
+      "title": "Roboexp: Action-conditioned scene graph via interactive exploration for robotic manipulation",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "world_self_models",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2311.01455",
+      "title": "Robogen: Towards unleashing infinite data for automated robot learning via generative simulation",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "sim_synthetic",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.09860",
+      "title": "Robolab: A high-fidelity simulation benchmark for analysis of task generalist policies",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.02115",
+      "title": "Robometer: Scaling general-purpose robotic reward models via trajectory comparisons",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "feedback",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2412.13877",
+      "title": "Robomind: Benchmark on multi-embodiment intelligence normative data for robot manipulation",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1910.11215",
+      "title": "Robonet: Large-scale multi-robot learning",
+      "source": "Junzhou-Chen",
+      "year": "2019",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2601.00675",
+      "title": "Roboreward: General-purpose vision-language reward models for robotics",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "feedback",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.08623",
+      "title": "Robot data curation with mutual information estimators",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2412.01770",
+      "title": "Robot learning with super-linear scaling",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "sim_synthetic",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2508.12252",
+      "title": "Robot trains robot: Automatic real-world policy adaptation and learning for humanoids",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "autonomous_practice",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.22986",
+      "title": "Robots That Know What to Ask: Recovering Misaligned Rewards through Targeted Explanations",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "feedback",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1407.3501",
+      "title": "Robots that can adapt like animals",
+      "source": "Junzhou-Chen",
+      "year": "2015",
+      "section": "world_self_models",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.18088",
+      "title": "Robotwin 2.0: A scalable data generator and benchmark with strong domain randomization for robust bimanual robotic manipulation",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "sim_synthetic",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2504.13059",
+      "title": "Robotwin: Dual-arm robot benchmark with generative digital twins",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2512.02729",
+      "title": "Robowheel: A data engine from real-world human demonstrations for cross-embodiment robotic learning",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2212.06817",
+      "title": "Rt-1: Robotics transformer for real-world control at scale",
+      "source": "Junzhou-Chen",
+      "year": "2022",
+      "section": "foundation_policies",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2307.15818",
+      "title": "Rt-2: Vision-language-action models transfer web knowledge to robotic control",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "foundation_policies",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1806.10293",
+      "title": "Scalable deep reinforcement learning for vision-based robotic manipulation",
+      "source": "Junzhou-Chen",
+      "year": "2018",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.28251",
+      "title": "Self-Evolving Learning for Embodied AI with Criticality Model",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "curricula",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2509.15155",
+      "title": "Self-Improving Embodied Foundation Models",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "autonomous_practice",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.08167",
+      "title": "Self-Supervised Bootstrapping of Action-Predictive Embodied Reasoning",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2303.01488",
+      "title": "Self-improving robots: End-to-end autonomous visuomotor reinforcement learning",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "autonomous_practice",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2401.16013",
+      "title": "Serl: A software suite for sample-efficient robotic reinforcement learning",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.01865",
+      "title": "Set-Supervised Diffusion Policy: Learning Action-Chunking Diffusion through Corrections",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2508.06426",
+      "title": "Shortcut learning in generalist robot policies: The role of dataset diversity and fragmentation",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.20396",
+      "title": "Sim-to-real reinforcement learning for vision-based dexterous manipulation on humanoids",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "sim_synthetic",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1710.06537",
+      "title": "Sim-to-real transfer of robotic control with dynamics randomization",
+      "source": "Junzhou-Chen",
+      "year": "2018",
+      "section": "sim_synthetic",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.15759",
+      "title": "Simulation distillation: Pretraining world models in simulation for rapid real-world adaptation",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "world_self_models",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2411.01813",
+      "title": "So you think you can scale up autonomous robot data collection?",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "autonomous_practice",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.01195",
+      "title": "TAIL-Safe: Task-Agnostic Safety Monitoring for Imitation Learning Policies",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2310.16828",
+      "title": "Td-mpc2: Scalable, robust world models for continuous control",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "world_self_models",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.08191",
+      "title": "The colosseum: A benchmark for evaluating generalization for robotic manipulation",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2609.03927",
+      "title": "Toward Unified Robot Learning: Bridging Representation, Vision-Language-Action, and World Models",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "surveys",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2508.05634",
+      "title": "Towards generalizable safety in crowd navigation via conformal uncertainty handling",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.10503",
+      "title": "Towards long-lived robots: Continual learning vla models via reinforcement fine-tuning",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "continual_learning",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2405.10315",
+      "title": "Transic: Sim-to-real policy transfer by learning from online correction",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.02523",
+      "title": "Tune to learn: How controller gains shape robot policy learning",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "process_design",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.07837",
+      "title": "USER: A unified and extensible system for online real-world policy learning in embodied AI",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "autonomous_practice",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.00779",
+      "title": "Uncertainty-aware latent safety filters for avoiding out-of-distribution failures",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "safety",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2411.14499",
+      "title": "Understanding world or predicting future? a comprehensive survey of world models",
+      "source": "Junzhou-Chen",
+      "year": "2025",
+      "section": "surveys",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.10329",
+      "title": "Universal manipulation interface: In-the-wild robot teaching without in-the-wild robots",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.04640",
+      "title": "Unpacking failure modes of generative policies: Runtime monitoring of consistency and progress",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "feedback",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2210.00030",
+      "title": "Vip: Towards universal visual reward and representation via value-implicit pre-training",
+      "source": "Junzhou-Chen",
+      "year": "2022",
+      "section": "feedback",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.23001",
+      "title": "Vision-Language-Action in Robotics: A Survey of Datasets, Benchmarks, and Data Engines",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "surveys",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2303.07280",
+      "title": "Vision-language models as success detectors",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "feedback",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.18247",
+      "title": "Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "feedback",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2307.05973",
+      "title": "Voxposer: Composable 3d value maps for robotic manipulation with language models",
+      "source": "Junzhou-Chen",
+      "year": "2023",
+      "section": "planning",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2108.03298",
+      "title": "What matters in learning from offline human demonstrations for robot manipulation",
+      "source": "Junzhou-Chen",
+      "year": "2021",
+      "section": "data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.05172",
+      "title": "When Life Gives You BC, Make Q-functions: Extracting Q-values from Behavior Cloning for On-Robot Reinforcement Learning",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2403.12910",
+      "title": "Yell at your robot: Improving on-the-fly from language corrections",
+      "source": "Junzhou-Chen",
+      "year": "2024",
+      "section": "policy_updates",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.09789",
+      "title": "Zero-Shot Sim-to-Real Robot Learning: A Dexterous Manipulation Study on Reactive Catching",
+      "source": "Junzhou-Chen",
+      "year": "2026",
+      "section": "sim_synthetic",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2404.14394",
+      "title": "A Multimodal Automated Interpretability Agent",
+      "source": "Kunlun-Zhu",
+      "year": "2024-04",
+      "section": "ai4ai.alignment",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.12954",
+      "title": "A Note on Shumailov et al. (2024): 'AI Models Collapse When Trained on Recursively Generated Data'",
+      "source": "Kunlun-Zhu",
+      "year": "2024-10",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2510.23045",
+      "title": "A Survey of AI Scientists",
+      "source": "Kunlun-Zhu",
+      "year": "2025-10",
+      "section": "surveys.ai-scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2601.12538",
+      "title": "A Survey of Agentic Reasoning for LLMs: Towards Recursively Self-Improving and Collective Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2026-01",
+      "section": "surveys.rsi",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2408.01072",
+      "title": "A Survey on Self-play Methods in Reinforcement Learning",
+      "source": "Kunlun-Zhu",
+      "year": "2024-08",
+      "section": "surveys.rsi",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.07043",
+      "title": "A Tale of Tails: Model Collapse as a Change of Scaling Laws",
+      "source": "Kunlun-Zhu",
+      "year": "2024-02",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.18865",
+      "title": "A Theoretical Perspective: How to Prevent Model Collapse in Self-consuming Training Loops",
+      "source": "Kunlun-Zhu",
+      "year": "2025-02",
+      "section": "foundations.theory",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2504.14191",
+      "title": "AI Idea Bench 2025: AI Research Idea Generation Benchmark",
+      "source": "Kunlun-Zhu",
+      "year": "2025-04",
+      "section": "ai4ai.ideation",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2507.02554",
+      "title": "AI Research Agents for Machine Learning: Search, Exploration, and Generalization in MLE-bench",
+      "source": "Kunlun-Zhu",
+      "year": "2025-07",
+      "section": "ai4ai.mle",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.03338",
+      "title": "AI Researchers' Views on Automating AI R&D and Intelligence Explosions",
+      "source": "Kunlun-Zhu",
+      "year": "2026-03",
+      "section": "safety.forecasting",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.01372",
+      "title": "AI Scientists Fail Without Strong Implementation Capability",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "surveys.position",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.18661",
+      "title": "AI for Auto-Research: Roadmap & User Guide",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "surveys.ai-scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2305.17493",
+      "title": "AI models collapse when trained on recursively generated data (arXiv version: The Curse of Recursion: Training on Generated Data Makes Models Forget)",
+      "source": "Kunlun-Zhu",
+      "year": "2023-05",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.13940",
+      "title": "AI-Assisted Peer Review at Scale: The AAAI-26 AI Review Pilot",
+      "source": "Kunlun-Zhu",
+      "year": "2026-04",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2609.11975",
+      "title": "AI-Research Agents in the Wild. From GitHub and arXiv to Regularities and Gaps",
+      "source": "Kunlun-Zhu",
+      "year": "2026-09",
+      "section": "surveys.ai-scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.18705",
+      "title": "AI-Researcher: Autonomous Scientific Innovation",
+      "source": "Kunlun-Zhu",
+      "year": "2025-05",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2507.01903",
+      "title": "AI4Research: A Survey of Artificial Intelligence for Scientific Research",
+      "source": "Kunlun-Zhu",
+      "year": "2025-07",
+      "section": "surveys.ai-scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.14455",
+      "title": "AIBuildAI: An AI Agent for Automatically Building AI Models",
+      "source": "Kunlun-Zhu",
+      "year": "2026-04",
+      "section": "ai4ai.mle",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.29640",
+      "title": "ASI-Evolve: AI Accelerates AI",
+      "source": "Kunlun-Zhu",
+      "year": "2026-03",
+      "section": "ai4ai.discovery",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.20133",
+      "title": "AdaEvolve: Adaptive LLM Driven Zeroth-Order Optimization",
+      "source": "Kunlun-Zhu",
+      "year": "2026-02",
+      "section": "ai4ai.discovery",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2501.04227",
+      "title": "Agent Laboratory: Using LLM Agents as Research Assistants",
+      "source": "Kunlun-Zhu",
+      "year": "2025-01",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.18292",
+      "title": "Agent-World: Scaling Real-World Environment Synthesis for Evolving General Agent Intelligence",
+      "source": "Kunlun-Zhu",
+      "year": "2026-04",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2406.12708",
+      "title": "AgentReview: Exploring Peer Review Dynamics with LLM Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2024-06",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2503.18102",
+      "title": "AgentRxiv: Towards Collaborative Autonomous Research",
+      "source": "Kunlun-Zhu",
+      "year": "2025-03",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.07984",
+      "title": "Agentic Neural Architecture Search",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "ai4ai.architecture",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.24177",
+      "title": "Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy",
+      "source": "Kunlun-Zhu",
+      "year": "2026-06",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2507.15887",
+      "title": "AlgoTune: Can Language Models Speed Up General-Purpose Numerical Programs?",
+      "source": "Kunlun-Zhu",
+      "year": "2025-07",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.16487",
+      "title": "All That Glitters is Not Novel: Plagiarism in AI Generated Research",
+      "source": "Kunlun-Zhu",
+      "year": "2025-02",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.29632",
+      "title": "An Empirical Study of Multi-Agent Collaboration for Automated Research",
+      "source": "Kunlun-Zhu",
+      "year": "2026-03",
+      "section": "ai4ai.mle",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.01462",
+      "title": "An Enigma of Artificial Reason: Investigating the Production-Evaluation Gap in Large Reasoning Models",
+      "source": "Kunlun-Zhu",
+      "year": "2026-06",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2302.11014",
+      "title": "An Updated Assessment of Reinforcement Learning for Macro Placement",
+      "source": "Kunlun-Zhu",
+      "year": "2023-02",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.22425",
+      "title": "ArchAgent: Agentic AI-driven Computer Architecture Discovery",
+      "source": "Kunlun-Zhu",
+      "year": "2026-02",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2412.01708",
+      "title": "Are We There Yet? Revealing the Risks of Utilizing Large Language Models in Scholarly Peer Review",
+      "source": "Kunlun-Zhu",
+      "year": "2024-12",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2510.21652",
+      "title": "AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite",
+      "source": "Kunlun-Zhu",
+      "year": "2025-10",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2509.07506",
+      "title": "Astra: A Multi-Agent System for GPU Kernel Performance Optimization",
+      "source": "Kunlun-Zhu",
+      "year": "2025-09",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.16286",
+      "title": "Auditing Sabotage Bench: Detecting and Fixing Research Sabotage in ML Codebases",
+      "source": "Kunlun-Zhu",
+      "year": "2026-04",
+      "section": "safety.failures",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2503.10965",
+      "title": "Auditing language models for hidden objectives",
+      "source": "Kunlun-Zhu",
+      "year": "2025-03",
+      "section": "ai4ai.alignment",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2407.08351",
+      "title": "AutoBencher: Towards Declarative Benchmark Construction",
+      "source": "Kunlun-Zhu",
+      "year": "2024-07",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.20424",
+      "title": "AutoKaggle: A Multi-Agent Framework for Autonomous Data Science Competitions",
+      "source": "Kunlun-Zhu",
+      "year": "2024-10",
+      "section": "ai4ai.mle",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2306.08107",
+      "title": "AutoML in the Age of Large Language Models: Current Challenges, Future Opportunities and Risks",
+      "source": "Kunlun-Zhu",
+      "year": "2023-06",
+      "section": "surveys.ai-scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.02958",
+      "title": "AutoML-Agent: A Multi-Agent LLM Framework for Full-Pipeline AutoML",
+      "source": "Kunlun-Zhu",
+      "year": "2024-10",
+      "section": "ai4ai.mle",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.10974",
+      "title": "AutoMind: Adaptive Knowledgeable Agent for Automated Data Science",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "ai4ai.mle",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.20662",
+      "title": "AutoReproduce: Automatic AI Experiment Reproduction with Paper Lineage",
+      "source": "Kunlun-Zhu",
+      "year": "2025-05",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.23204",
+      "title": "AutoResearch AI: Towards AI-Powered Research Automation for Scientific Discovery",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "surveys.ai-scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.20025",
+      "title": "AutoResearchClaw: Self-Reinforcing Autonomous Research with Human-AI Collaboration",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.05550",
+      "title": "AutoSOTA: An End-to-End Automated Research System for State-of-the-Art AI Model Discovery",
+      "source": "Kunlun-Zhu",
+      "year": "2026-04",
+      "section": "ai4ai.mle",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2406.10252",
+      "title": "AutoSurvey: Large Language Models Can Automatically Write Surveys",
+      "source": "Kunlun-Zhu",
+      "year": "2024-06",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2507.05687",
+      "title": "AutoTriton: Automatic Triton Programming with Reinforcement Learning in LLMs",
+      "source": "Kunlun-Zhu",
+      "year": "2025-07",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.09858",
+      "title": "Automated Hypothesis Validation with Agentic Sequential Falsifications",
+      "source": "Kunlun-Zhu",
+      "year": "2025-02",
+      "section": "ai4ai.ideation",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.06390",
+      "title": "Automated alignment is harder than you think",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "safety.failures",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.13928",
+      "title": "Automatically Interpreting Millions of Features in Large Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2024-10",
+      "section": "ai4ai.alignment",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2404.17605",
+      "title": "Autonomous LLM-driven research from data to human-verifiable research papers",
+      "source": "Kunlun-Zhu",
+      "year": "2024-04",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.05179",
+      "title": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "surveys.ai-scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2511.20693",
+      "title": "A²Flow: Automating Agentic Workflow Generation via Self-Adaptive Abstraction Operators",
+      "source": "Kunlun-Zhu",
+      "year": "2025-11",
+      "section": "ai4ai.agent-design",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2412.17256",
+      "title": "B-STaR: Monitoring and Balancing Exploration and Exploitation in Self-Taught Reasoners",
+      "source": "Kunlun-Zhu",
+      "year": "2024-12",
+      "section": "rsi.self-training",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2510.06189",
+      "title": "Barbarians at the Gate: How AI is Upending Systems Research",
+      "source": "Kunlun-Zhu",
+      "year": "2025-10",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2504.15416",
+      "title": "Bare Minimum Mitigations for Autonomous AI Development",
+      "source": "Kunlun-Zhu",
+      "year": "2025-04",
+      "section": "safety.failures",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2609.05947",
+      "title": "Beyond Final Decisions: A Process-Centric Benchmark for Transparent AI-Assisted Peer Review",
+      "source": "Kunlun-Zhu",
+      "year": "2026-09",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2406.07515",
+      "title": "Beyond Model Collapse: Scaling Up with Synthesized Data Requires Verification",
+      "source": "Kunlun-Zhu",
+      "year": "2024-06",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2508.14029",
+      "title": "Beyond Pass@1: Self-Play with Variational Problem Synthesis Sustains RLVR",
+      "source": "Kunlun-Zhu",
+      "year": "2025-08",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2406.09760",
+      "title": "Bootstrapping Language Models with DPO Implicit Rewards",
+      "source": "Kunlun-Zhu",
+      "year": "2024-06",
+      "section": "rsi.self-reward",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.14118",
+      "title": "Budgeted Subset Refinement for Execution-Aware LLM Research Ideation",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "ai4ai.ideation",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2510.15624",
+      "title": "Build Your Personalized Research Group: A Multiagent Framework for Continual and Interactive Science Automation",
+      "source": "Kunlun-Zhu",
+      "year": "2025-10",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.20518",
+      "title": "CANN Bench: Benchmarking Agent Generated Kernels against Real NPU and Algorithmic Limits",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2409.11363",
+      "title": "CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark",
+      "source": "Kunlun-Zhu",
+      "year": "2024-09",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.12735",
+      "title": "CREAM: Consistency Regularized Self-Rewarding Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2024-10",
+      "section": "rsi.self-reward",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2511.09904",
+      "title": "CTRL-ALT-DECEIT: Sabotage Evaluations for Automated AI R&D",
+      "source": "Kunlun-Zhu",
+      "year": "2025-11",
+      "section": "safety.failures",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.24286",
+      "title": "CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation",
+      "source": "Kunlun-Zhu",
+      "year": "2026-02",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2507.14111",
+      "title": "CUDA-L1: Improving CUDA Optimization via Contrastive Reinforcement Learning",
+      "source": "Kunlun-Zhu",
+      "year": "2025-07",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.28631",
+      "title": "Can AI Evaluate AI Scientists? A Benchmarking Study of Autonomous Research Generation Systems Using Automated Multi-Model Review",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2304.10970",
+      "title": "Can GPT-4 Perform Neural Architecture Search?",
+      "source": "Kunlun-Zhu",
+      "year": "2023-04",
+      "section": "ai4ai.architecture",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.04261",
+      "title": "Can Generalist Agents Automate Data Curation?",
+      "source": "Kunlun-Zhu",
+      "year": "2026-06",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2504.09737",
+      "title": "Can LLM feedback enhance review quality? A randomized study of 20K reviews at ICLR 2025",
+      "source": "Kunlun-Zhu",
+      "year": "2025-04",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2409.04109",
+      "title": "Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers",
+      "source": "Kunlun-Zhu",
+      "year": "2024-09",
+      "section": "ai4ai.ideation",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2507.21184",
+      "title": "Can Language Models Discover Scaling Laws?",
+      "source": "Kunlun-Zhu",
+      "year": "2025-07",
+      "section": "ai4ai.discovery",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.21444",
+      "title": "Can Large Reasoning Models Self-Train?",
+      "source": "Kunlun-Zhu",
+      "year": "2025-05",
+      "section": "rsi.self-reward",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2310.01783",
+      "title": "Can large language models provide useful feedback on research papers? A large-scale empirical analysis",
+      "source": "Kunlun-Zhu",
+      "year": "2023-10",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.10299",
+      "title": "Co-Evolution in Agentic Systems: Toward Self-Directed Evolution Beyond Human Design",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "surveys.rsi",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.03136",
+      "title": "Co-Evolving LLM Coder and Unit Tester via Reinforcement Learning",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.01687",
+      "title": "CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification",
+      "source": "Kunlun-Zhu",
+      "year": "2026-04",
+      "section": "rsi.meta-evolution",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2503.22708",
+      "title": "CodeScientist: End-to-End Semi-Automated Scientific Discovery with Code-based Experimentation",
+      "source": "Kunlun-Zhu",
+      "year": "2025-03",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2609.26261",
+      "title": "Coding Agents are Strong Prompt Optimizers",
+      "source": "Kunlun-Zhu",
+      "year": "2026-09",
+      "section": "background.context",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.16713",
+      "title": "Collapse or Thrive? Perils and Promises of Synthetic Data in a Self-Generating World",
+      "source": "Kunlun-Zhu",
+      "year": "2024-10",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.04450",
+      "title": "CommBench: Can LLMs Write Correct and Efficient GPU Communication Code?",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.18073",
+      "title": "Continually self-improving AI",
+      "source": "Kunlun-Zhu",
+      "year": "2026-03",
+      "section": "rsi.self-adapt",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2511.01884",
+      "title": "CudaForge: An Agent Framework with Hardware Feedback for CUDA Kernel Optimization",
+      "source": "Kunlun-Zhu",
+      "year": "2025-11",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2411.00816",
+      "title": "CycleResearcher: Improving Automated Research via Automated Review",
+      "source": "Kunlun-Zhu",
+      "year": "2024-11",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2601.13761",
+      "title": "DARC: Decoupled Asymmetric Reasoning Curriculum for LLM Evolution",
+      "source": "Kunlun-Zhu",
+      "year": "2026-01",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.18679",
+      "title": "Data Interpreter: An LLM Agent For Data Science",
+      "source": "Kunlun-Zhu",
+      "year": "2024-02",
+      "section": "ai4ai.mle",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2406.11794",
+      "title": "DataComp-LM: In search of the next generation of training sets for language models",
+      "source": "Kunlun-Zhu",
+      "year": "2024-06",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2503.08569",
+      "title": "DeepReview: Improving LLM-based Paper Review with Human-like Deep Thinking Process",
+      "source": "Kunlun-Zhu",
+      "year": "2025-03",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2405.14333",
+      "title": "DeepSeek-Prover: Advancing Theorem Proving in LLMs through Large-Scale Synthetic Data",
+      "source": "Kunlun-Zhu",
+      "year": "2024-05",
+      "section": "rsi.frontier",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.03300",
+      "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2024-02",
+      "section": "rsi.frontier",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.02502",
+      "title": "DemoPSD: Disagreement-Modulated Policy Self-Distillation",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "rsi.self-adapt",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.13295",
+      "title": "Demonstrating specification gaming in reasoning models",
+      "source": "Kunlun-Zhu",
+      "year": "2025-02",
+      "section": "safety.failures",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2210.05639",
+      "title": "Discovered Policy Optimisation",
+      "source": "Kunlun-Zhu",
+      "year": "2022-10",
+      "section": "ai4ai.algorithms",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.14555",
+      "title": "Discovering KV Cache Eviction Policies via LLM-Guided Program Evolution",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2212.09251",
+      "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+      "source": "Kunlun-Zhu",
+      "year": "2022-12",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.16928",
+      "title": "Discovering Multiagent Learning Algorithms with Large Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2026-02",
+      "section": "ai4ai.algorithms",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2007.08794",
+      "title": "Discovering Reinforcement Learning Algorithms",
+      "source": "Kunlun-Zhu",
+      "year": "2020-07",
+      "section": "ai4ai.algorithms",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.05828",
+      "title": "Discovering Temporally-Aware Reinforcement Learning Algorithms",
+      "source": "Kunlun-Zhu",
+      "year": "2024-02",
+      "section": "ai4ai.algorithms",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2407.01725",
+      "title": "DiscoveryBench: Towards Data-Driven Discovery with Large Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2024-07",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2504.13837",
+      "title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+      "source": "Kunlun-Zhu",
+      "year": "2025-04",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.10113",
+      "title": "Dynamic Agent Skills: A Lifecycle Survey and Taxonomy of Evolving Skill Libraries",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "surveys.rsi",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.07196",
+      "title": "EMAS: Stabilizing Multi-Agent System Evolution through Evidence-Guided Revision",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "rsi.self-modifying",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.24785",
+      "title": "EXP-Bench: Can AI Conduct AI Research Experiments?",
+      "source": "Kunlun-Zhu",
+      "year": "2025-05",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.01236",
+      "title": "Eliciting Language Model Behaviors with Investigator Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2025-02",
+      "section": "ai4ai.alignment",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2212.14392",
+      "title": "Eliminating Meta Optimization Through Self-Referential Meta Learning",
+      "source": "Kunlun-Zhu",
+      "year": "2022-12",
+      "section": "rsi.self-referential",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2003.08536",
+      "title": "Enhanced POET: Open-Ended Reinforcement Learning through Unbounded Invention of Learning Challenges and their Solutions",
+      "source": "Kunlun-Zhu",
+      "year": "2020-03",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.18703",
+      "title": "EnvFactory: Scaling Tool-Use Agents via Executable Environments Synthesis and Robust RL",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2601.05808",
+      "title": "EnvScaler: Scaling Tool-Interactive Environments for LLM Agent via Programmatic Synthesis",
+      "source": "Kunlun-Zhu",
+      "year": "2026-01",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.14312",
+      "title": "Envs-FORGE: Frontier-Optimized Reward-Grounded Environment Synthesis for Agent RL",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2507.02825",
+      "title": "Establishing Best Practices for Building Rigorous Agentic Benchmarks",
+      "source": "Kunlun-Zhu",
+      "year": "2025-07",
+      "section": "evaluation.measurement",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2412.17596",
+      "title": "Evaluating LLMs' Divergent Thinking Capabilities for Scientific Idea Generation with Minimal Context",
+      "source": "Kunlun-Zhu",
+      "year": "2024-12",
+      "section": "ai4ai.ideation",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.14297",
+      "title": "Evaluating Sakana's AI Scientist: Bold Claims, Mixed Results, and a Promising Future?",
+      "source": "Kunlun-Zhu",
+      "year": "2025-02",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2510.03760",
+      "title": "EvoEngineer: Mastering Automated CUDA Kernel Code Evolution with Large Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2025-10",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2302.14838",
+      "title": "EvoPrompting: Language Models for Code-Level Neural Architecture Search",
+      "source": "Kunlun-Zhu",
+      "year": "2023-02",
+      "section": "ai4ai.architecture",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.08127",
+      "title": "EvoScientist: Towards Multi-Agent Evolving AI Scientists for End-to-End Scientific Discovery",
+      "source": "Kunlun-Zhu",
+      "year": "2026-03",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2609.29016",
+      "title": "EvoTreeNAD: Genealogy-Guided Evolution for LLM-Driven Neural Architecture Discovery",
+      "source": "Kunlun-Zhu",
+      "year": "2026-09",
+      "section": "ai4ai.architecture",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.29082",
+      "title": "Evolution Fine-Tuning: Learning to Discover Across 371 Optimization Tasks",
+      "source": "Kunlun-Zhu",
+      "year": "2026-06",
+      "section": "ai4ai.discovery",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.03608",
+      "title": "Exploiting Verification-Generation Gap: Test-Time Reinforcement Learning with Confidence-Conditioned Verification",
+      "source": "Kunlun-Zhu",
+      "year": "2026-06",
+      "section": "rsi.self-reward",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2511.15534",
+      "title": "Exploring the use of AI authors and reviewers at Agents4Science",
+      "source": "Kunlun-Zhu",
+      "year": "2025-11",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2510.10472",
+      "title": "FML-bench: Benchmarking Machine Learning Agents for Scientific Research",
+      "source": "Kunlun-Zhu",
+      "year": "2025-10",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2504.15257",
+      "title": "FlowReasoner: Reinforcing Query-Level Meta-Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2025-04",
+      "section": "ai4ai.agent-design",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2511.19492",
+      "title": "Forecasting AI Time Horizon Under Compute Slowdowns",
+      "source": "Kunlun-Zhu",
+      "year": "2025-11",
+      "section": "evaluation.measurement",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2202.01344",
+      "title": "Formal Mathematics Statement Curriculum Learning",
+      "source": "Kunlun-Zhu",
+      "year": "2022-02",
+      "section": "rsi.self-training",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.12683",
+      "title": "From AGI to ASI",
+      "source": "Kunlun-Zhu",
+      "year": "2026-06",
+      "section": "safety.forecasting",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.13259",
+      "title": "From Automation to Autonomy: A Survey on Large Language Models in Scientific Discovery",
+      "source": "Kunlun-Zhu",
+      "year": "2025-05",
+      "section": "surveys.ai-scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.10531",
+      "title": "From Collapse to Improvement: Statistical Perspectives on the Evolutionary Dynamics of Iterative Training on Contaminated Sources",
+      "source": "Kunlun-Zhu",
+      "year": "2026-02",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.19724",
+      "title": "From Reproduction to Replication: Evaluating Research Agents with Progressive Code Masking",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2412.04984",
+      "title": "Frontier Models are Capable of In-context Scheming",
+      "source": "Kunlun-Zhu",
+      "year": "2024-12",
+      "section": "safety.failures",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.09959",
+      "title": "G-Zero: Self-Play for Open-Ended Generation from Zero Data",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.13874",
+      "title": "GEAR: Genetic AutoResearch for Agentic Code Evolution",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "closing.research-agents",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2507.23194",
+      "title": "Geak: Introducing Triton Kernel AI Agent & Evaluation Benchmarks",
+      "source": "Kunlun-Zhu",
+      "year": "2025-07",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2310.01361",
+      "title": "GenSim: Generating Robotic Simulation Tasks via Large Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2023-10",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.30322",
+      "title": "Gram: Assessing sabotage propensities via automated alignment auditing",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "ai4ai.alignment",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2503.17354",
+      "title": "HCAST: Human-Calibrated Autonomy Software Tasks",
+      "source": "Kunlun-Zhu",
+      "year": "2025-03",
+      "section": "evaluation.measurement",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.08960",
+      "title": "Hardening Agent Benchmarks with Adversarial Hacker-Fixer Loops",
+      "source": "Kunlun-Zhu",
+      "year": "2026-06",
+      "section": "evaluation.measurement",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.16112",
+      "title": "Harmonizing AI Safety Thresholds",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "safety.frameworks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2507.06185",
+      "title": "Hidden Prompts in Manuscripts Exploit AI-Assisted Peer Review",
+      "source": "Kunlun-Zhu",
+      "year": "2025-07",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.19156",
+      "title": "How Far Are We From True Auto-Research?",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.08660",
+      "title": "How Far Can Unsupervised RLVR Scale LLM Training?",
+      "source": "Kunlun-Zhu",
+      "year": "2026-03",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2412.14689",
+      "title": "How to Synthesize Text Data without Model Collapse?",
+      "source": "Kunlun-Zhu",
+      "year": "2024-12",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2409.14634",
+      "title": "Human-LLM Compound System for Scientific Ideation through Facet Recombination and Novelty Evaluation",
+      "source": "Kunlun-Zhu",
+      "year": "2024-09",
+      "section": "ai4ai.ideation",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.22330",
+      "title": "Hypothesis-Driven Skill Optimization for LLM Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2026-06",
+      "section": "background.context",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2504.16728",
+      "title": "IRIS: Interactive Research Ideation System for Accelerating Scientific Discovery",
+      "source": "Kunlun-Zhu",
+      "year": "2025-04",
+      "section": "ai4ai.ideation",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2411.02429",
+      "title": "IdeaBench: Benchmarking Large Language Models for Research Idea Generation",
+      "source": "Kunlun-Zhu",
+      "year": "2024-11",
+      "section": "ai4ai.ideation",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.20468",
+      "title": "InferenceBench: A Benchmark for Open-Ended LLM Inference Optimization by AI Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2510.27598",
+      "title": "InnovatorBench: Evaluating Agents' Ability to Conduct Innovative LLM Research",
+      "source": "Kunlun-Zhu",
+      "year": "2025-10",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.16938",
+      "title": "InternAgent: When Agent Becomes the Scientist – Building Closed-Loop System from Hypothesis to Verification",
+      "source": "Kunlun-Zhu",
+      "year": "2025-05",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.21012",
+      "title": "International AI Safety Report 2026",
+      "source": "Kunlun-Zhu",
+      "year": "2026-02",
+      "section": "safety.frameworks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2404.01413",
+      "title": "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data",
+      "source": "Kunlun-Zhu",
+      "year": "2024-04",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.19614",
+      "title": "Is Your Paper Being Reviewed by an LLM? Benchmarking AI Text Detection in Peer Review",
+      "source": "Kunlun-Zhu",
+      "year": "2025-02",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.01130",
+      "title": "Iterative Finetuning is Mostly Idempotent",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2404.19733",
+      "title": "Iterative Reasoning Preference Optimization",
+      "source": "Kunlun-Zhu",
+      "year": "2024-04",
+      "section": "rsi.self-training",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2511.04583",
+      "title": "Jr. AI Scientist and Its Risk Report: Autonomous Scientific Exploration from a Baseline Paper",
+      "source": "Kunlun-Zhu",
+      "year": "2025-11",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2609.23264",
+      "title": "Judging a Review by its Cover: A Reliability Analysis of LLM-based Peer Review Evaluation Metrics",
+      "source": "Kunlun-Zhu",
+      "year": "2026-09",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.19128",
+      "title": "K-Search: LLM Kernel Generation via Co-Evolving Intrinsic World Model",
+      "source": "Kunlun-Zhu",
+      "year": "2026-02",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.16241",
+      "title": "KernelBench-Verified: Do LLM-Generated Kernels Actually Beat PyTorch?",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.10517",
+      "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+      "source": "Kunlun-Zhu",
+      "year": "2025-02",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.02611",
+      "title": "KernelBrain: Coarse-to-Fine, Budget-Aware Search for Agentic GPU Kernel Optimization",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2512.23236",
+      "title": "KernelEvolve: Scaling Agentic Kernel Coding for Heterogeneous AI Accelerators at Meta",
+      "source": "Kunlun-Zhu",
+      "year": "2025-12",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2507.11948",
+      "title": "Kevin: Multi-Turn RL for Generating CUDA Kernels",
+      "source": "Kunlun-Zhu",
+      "year": "2025-07",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2507.20534",
+      "title": "Kimi K2: Open Agentic Intelligence",
+      "source": "Kunlun-Zhu",
+      "year": "2025-07",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2501.12599",
+      "title": "Kimi k1.5: Scaling Reinforcement Learning with LLMs",
+      "source": "Kunlun-Zhu",
+      "year": "2025-01",
+      "section": "rsi.frontier",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.19592",
+      "title": "Knowledge-Centric Self-Improvement",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "surveys.position",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2411.03562",
+      "title": "Kolb-Based Experiential Learning for Generalist Agents with Human-Level Kaggle Data Science Performance",
+      "source": "Kunlun-Zhu",
+      "year": "2024-11",
+      "section": "ai4ai.mle",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2412.14626",
+      "title": "LDC: Learning to Generate Research Idea with Dynamic Control",
+      "source": "Kunlun-Zhu",
+      "year": "2024-12",
+      "section": "ai4ai.ideation",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2404.13076",
+      "title": "LLM Evaluators Recognize and Favor Their Own Generations",
+      "source": "Kunlun-Zhu",
+      "year": "2024-04",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2306.01102",
+      "title": "LLMatic: Neural Architecture Search via Large Language Models and Quality Diversity Optimization",
+      "source": "Kunlun-Zhu",
+      "year": "2023-06",
+      "section": "ai4ai.architecture",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2406.16253",
+      "title": "LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing",
+      "source": "Kunlun-Zhu",
+      "year": "2024-06",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.17335",
+      "title": "LMR-BENCH: Evaluating LLM Agent's Ability on Reproducing Language Modeling Research",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.11784",
+      "title": "Language Generation with Replay: A Learning-Theoretic View of Model Collapse",
+      "source": "Kunlun-Zhu",
+      "year": "2026-03",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.20249",
+      "title": "Language Modeling by Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "ai4ai.architecture",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.03979",
+      "title": "Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories",
+      "source": "Kunlun-Zhu",
+      "year": "2026-06",
+      "section": "rsi.self-adapt",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2509.07414",
+      "title": "Language Self-Play For Data-Free Training",
+      "source": "Kunlun-Zhu",
+      "year": "2025-09",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.15669",
+      "title": "Large Discovery Models: Empirically-grounded Model-Based Open-Ended Search",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "ai4ai.discovery",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2508.02744",
+      "title": "Large Language Model-based Data Science Agent: A Survey",
+      "source": "Kunlun-Zhu",
+      "year": "2025-08",
+      "section": "surveys.ai-scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.11193",
+      "title": "Large Language Models Penetration in Scholarly Writing and Peer Review",
+      "source": "Kunlun-Zhu",
+      "year": "2025-02",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2311.16822",
+      "title": "Large Language Models Suffer From Their Own Output: An Analysis of the Self-Consuming Training Loop",
+      "source": "Kunlun-Zhu",
+      "year": "2023-11",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2601.05280",
+      "title": "Large Language Models are Shannon Lossy Compressors Not Solomonoff Induction Estimators: Self-improvement and Singularity Are Not Near Without Symbolic Model Synthesis",
+      "source": "Kunlun-Zhu",
+      "year": "2026-01",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2411.10478",
+      "title": "Large Language Models for Constructing and Optimizing Machine Learning Workflows: A Survey",
+      "source": "Kunlun-Zhu",
+      "year": "2024-11",
+      "section": "surveys.ai-scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.13040",
+      "title": "Latent On-Policy Self-Distillation",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "rsi.self-adapt",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.17043",
+      "title": "Learning from Synthetic Data without Model Collapse in Iterative Instruction Tuning",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2601.15468",
+      "title": "Learning from Synthetic Data: Limitations of ERM",
+      "source": "Kunlun-Zhu",
+      "year": "2026-01",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.14948",
+      "title": "Learning to Solve and Verify: A Self-Play Framework for Code and Test Generation",
+      "source": "Kunlun-Zhu",
+      "year": "2025-02",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2311.02462",
+      "title": "Levels of AGI for Operationalizing Progress on the Path to AGI",
+      "source": "Kunlun-Zhu",
+      "year": "2023-11",
+      "section": "foundations.levels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.12469",
+      "title": "Levels of Autonomy for AI Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "foundations.levels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.22026",
+      "title": "Literature-Grounded Novelty Assessment of Scientific Ideas",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "ai4ai.ideation",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2307.09288",
+      "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+      "source": "Kunlun-Zhu",
+      "year": "2023-07",
+      "section": "rsi.frontier",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.01995",
+      "title": "Long-Horizon Autonomous Architecture Research with a Language-Model Agent: A Behavioural Case Study",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "ai4ai.architecture",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2401.04259",
+      "title": "MARG: Multi-Agent Review Generation for Scientific Papers",
+      "source": "Kunlun-Zhu",
+      "year": "2024-01",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.14996",
+      "title": "MAS-ZERO: Designing Multi-Agent Systems with Zero Supervision",
+      "source": "Kunlun-Zhu",
+      "year": "2025-05",
+      "section": "ai4ai.agent-design",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.23723",
+      "title": "ML-Agent: Reinforcing LLM Agents for Autonomous Machine Learning Engineering",
+      "source": "Kunlun-Zhu",
+      "year": "2025-05",
+      "section": "ai4ai.mle",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.16499",
+      "title": "ML-Master: Towards AI-for-AI via Integration of Exploration and Reasoning",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "ai4ai.mle",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.07782",
+      "title": "MLE-Dojo: Interactive Environments for Empowering LLM Agents in Machine Learning Engineering",
+      "source": "Kunlun-Zhu",
+      "year": "2025-05",
+      "section": "ai4ai.mle",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.15692",
+      "title": "MLE-STAR: Machine Learning Engineering Agent via Search and Targeted Refinement",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "ai4ai.mle",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2510.07307",
+      "title": "MLE-Smith: Scaling MLE Tasks with Automated Multi-Agent Pipeline",
+      "source": "Kunlun-Zhu",
+      "year": "2025-10",
+      "section": "ai4ai.mle",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.14499",
+      "title": "MLGym: A New Framework and Benchmark for Advancing AI Research Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2025-02",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.19955",
+      "title": "MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research",
+      "source": "Kunlun-Zhu",
+      "year": "2025-05",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2408.14033",
+      "title": "MLR-Copilot: Autonomous Machine Learning Research based on Large Language Models Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2024-08",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2504.09702",
+      "title": "MLRC-Bench: Can Language Agents Solve Machine Learning Research Challenges?",
+      "source": "Kunlun-Zhu",
+      "year": "2025-04",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.16616",
+      "title": "MLReplicate: Benchmarking Autonomous Research Systems for Machine Learning Reproducibility",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.09206",
+      "title": "MM-Zero: Self-Evolving Multi-Model Vision Language Models From Zero Data",
+      "source": "Kunlun-Zhu",
+      "year": "2026-03",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2601.21096",
+      "title": "Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with AlphaEvolve",
+      "source": "Kunlun-Zhu",
+      "year": "2026-01",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2404.01268",
+      "title": "Mapping the Increasing Use of LLMs in Scientific Papers",
+      "source": "Kunlun-Zhu",
+      "year": "2024-04",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.03992",
+      "title": "Measuring AI R&D Automation",
+      "source": "Kunlun-Zhu",
+      "year": "2026-03",
+      "section": "evaluation.measurement",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2507.09089",
+      "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+      "source": "Kunlun-Zhu",
+      "year": "2025-07",
+      "section": "evaluation.measurement",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2407.02524",
+      "title": "Meta Large Language Model Compiler: Foundation Models of Compiler Optimization",
+      "source": "Kunlun-Zhu",
+      "year": "2024-07",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2412.02674",
+      "title": "Mind the Gap: Examining the Self-Improvement Capabilities of Large Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2024-12",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.07712",
+      "title": "Model Collapse Demystified: The Case of Regression",
+      "source": "Kunlun-Zhu",
+      "year": "2024-02",
+      "section": "foundations.theory",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2403.07183",
+      "title": "Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews",
+      "source": "Kunlun-Zhu",
+      "year": "2024-03",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2510.23595",
+      "title": "Multi-Agent Evolve: LLM Self-Improve through Co-evolution",
+      "source": "Kunlun-Zhu",
+      "year": "2025-10",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.20908",
+      "title": "Multi-turn RL with Structural and Performance Aware Rewards for CUDA Kernel Generation",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2501.05707",
+      "title": "Multiagent Finetuning: Self Improvement with Diverse Reasoning Chains",
+      "source": "Kunlun-Zhu",
+      "year": "2025-01",
+      "section": "rsi.self-training",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.24530",
+      "title": "NatureBench: Can Coding Agents Match the Published SOTA of Nature-Family Papers?",
+      "source": "Kunlun-Zhu",
+      "year": "2026-06",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2406.11704",
+      "title": "Nemotron-4 340B Technical Report",
+      "source": "Kunlun-Zhu",
+      "year": "2024-06",
+      "section": "rsi.frontier",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1611.01578",
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "source": "Kunlun-Zhu",
+      "year": "2016-11",
+      "section": "ai4ai.architecture",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.17219",
+      "title": "No Free Lunch: Rethinking Internal Feedback for LLM Reasoning",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.03441",
+      "title": "No Time Like the Present: Agentic Test-Time Training for LLM Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "rsi.self-adapt",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.14255",
+      "title": "Nova: An Iterative Planning and Search Approach to Enhance Novelty and Diversity of LLM Generated Ideas",
+      "source": "Kunlun-Zhu",
+      "year": "2024-10",
+      "section": "ai4ai.ideation",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2405.15568",
+      "title": "OMNI-EPIC: Open-endedness via Models of human Notions of Interestingness with Environments Programmed in Code",
+      "source": "Kunlun-Zhu",
+      "year": "2024-05",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.08115",
+      "title": "On the Self-Verification Limitations of Large Language Models on Reasoning and Planning Tasks",
+      "source": "Kunlun-Zhu",
+      "year": "2024-02",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2310.00429",
+      "title": "On the Stability of Iterative Retraining of Generative Models on their own Data",
+      "source": "Kunlun-Zhu",
+      "year": "2023-10",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.26587",
+      "title": "One Run Is Not an Idea: The Implementation Lottery in Automated Research",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2412.11948",
+      "title": "OpenReviewer: A Specialized Large Language Model for Generating Critical Scientific Paper Reviews",
+      "source": "Kunlun-Zhu",
+      "year": "2024-12",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2609.25848",
+      "title": "Optimizing the Score, Losing Sight of the Task: Reward Hacking Across Weights, Selection, and Prompts",
+      "source": "Kunlun-Zhu",
+      "year": "2026-09",
+      "section": "safety.failures",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.17379",
+      "title": "PTXBench: Benchmarking and Adapting LLMs for GPU Kernel Optimization with Architecture-specific PTX",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2504.17192",
+      "title": "Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning",
+      "source": "Kunlun-Zhu",
+      "year": "2025-04",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.20450",
+      "title": "Policies Permitting LLM Use for Polishing Peer Reviews Are Currently Not Enforceable",
+      "source": "Kunlun-Zhu",
+      "year": "2026-03",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.16727",
+      "title": "PopuLoRA: Co-Evolving LLM Populations for Reasoning Self-Play",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1711.09846",
+      "title": "Population Based Training of Neural Networks",
+      "source": "Kunlun-Zhu",
+      "year": "2017-11",
+      "section": "ai4ai.algorithms",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.09915",
+      "title": "Position: Academic Conferences are Potentially Facing Denominator Gaming Caused by Fully Automated Scientific Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.23175",
+      "title": "Position: Correct Answer, Wrong Mechanism — When AI Scientists Defend General Claims Their Own Data Contradicts",
+      "source": "Kunlun-Zhu",
+      "year": "2026-06",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2503.03150",
+      "title": "Position: Model Collapse Does Not Mean What You Think",
+      "source": "Kunlun-Zhu",
+      "year": "2025-03",
+      "section": "foundations.theory",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2406.04268",
+      "title": "Position: Open-Endedness is Essential for Artificial Superhuman Intelligence",
+      "source": "Kunlun-Zhu",
+      "year": "2024-06",
+      "section": "surveys.position",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.00794",
+      "title": "Predicting Empirical AI Research Outcomes with Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "ai4ai.ideation",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1411.2664",
+      "title": "Preserving Statistical Validity in Adaptive Data Analysis",
+      "source": "Kunlun-Zhu",
+      "year": "2014-11",
+      "section": "evaluation.measurement",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.11436",
+      "title": "Pride and Prejudice: LLM Amplifies Self-Bias in Self-Refinement",
+      "source": "Kunlun-Zhu",
+      "year": "2024-02",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.04942",
+      "title": "Privileged Information Distillation for Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2026-02",
+      "section": "rsi.self-adapt",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.09228",
+      "title": "Privileged Solutions or Context-Induced Teacher Behavior? Dissecting On-Policy Self-Distillation",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "rsi.self-adapt",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2503.03746",
+      "title": "Process-based Self-Rewarding Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2025-03",
+      "section": "rsi.self-reward",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2407.05013",
+      "title": "Progress or Regress? Self-Improvement Reversal in Post-training",
+      "source": "Kunlun-Zhu",
+      "year": "2024-07",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2512.11183",
+      "title": "Progress over Points: Reframing LM Benchmarks Around Scientific Objectives",
+      "source": "Kunlun-Zhu",
+      "year": "2025-12",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2512.18160",
+      "title": "Propose, Solve, Verify: Self-Play Through Formal Verification",
+      "source": "Kunlun-Zhu",
+      "year": "2025-12",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.09739",
+      "title": "QuRating: Selecting High-Quality Data for Training Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2024-02",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.24760",
+      "title": "REASONING GYM: Reasoning Environments for Reinforcement Learning with Verifiable Rewards",
+      "source": "Kunlun-Zhu",
+      "year": "2025-05",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2609.28850",
+      "title": "RECLAIM: Can Agents Reproduce the Claims of Machine Learning Papers?",
+      "source": "Kunlun-Zhu",
+      "year": "2026-09",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2511.07317",
+      "title": "RLVE: Scaling Up Reinforcement Learning for Language Models with Adaptive Verifiable Environments",
+      "source": "Kunlun-Zhu",
+      "year": "2025-11",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.16822",
+      "title": "Rainbow Teaming: Open-Ended Generation of Diverse Adversarial Prompts",
+      "source": "Kunlun-Zhu",
+      "year": "2024-02",
+      "section": "ai4ai.alignment",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2402.01145",
+      "title": "ReEvo: Large Language Models as Hyper-Heuristics with Reflective Evolution",
+      "source": "Kunlun-Zhu",
+      "year": "2024-02",
+      "section": "ai4ai.discovery",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2507.10532",
+      "title": "Reasoning or Memorization? Unreliable Results of Reinforcement Learning Due to Data Contamination",
+      "source": "Kunlun-Zhu",
+      "year": "2025-07",
+      "section": "background.precursors",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2202.03286",
+      "title": "Red Teaming Language Models with Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2022-02",
+      "section": "ai4ai.alignment",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1802.01548",
+      "title": "Regularized Evolution for Image Classifier Architecture Search",
+      "source": "Kunlun-Zhu",
+      "year": "2018-02",
+      "section": "ai4ai.architecture",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2601.20802",
+      "title": "Reinforcement Learning via Self-Distillation",
+      "source": "Kunlun-Zhu",
+      "year": "2026-01",
+      "section": "rsi.self-adapt",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2404.07738",
+      "title": "ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2024-04",
+      "section": "ai4ai.ideation",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2406.10291",
+      "title": "ResearchArena: Benchmarking LLMs' Ability to Collect and Organize Information as Research Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2024-06",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.19321",
+      "title": "ResearchArena: Evaluating Sabotage and Monitoring in Automated AI R&D",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "safety.failures",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2503.21248",
+      "title": "ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition",
+      "source": "Kunlun-Zhu",
+      "year": "2025-03",
+      "section": "ai4ai.ideation",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.07591",
+      "title": "ResearchClawBench: A Benchmark for End-to-End Autonomous Scientific Research",
+      "source": "Kunlun-Zhu",
+      "year": "2026-06",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.02314",
+      "title": "ResearchCodeBench: Benchmarking LLMs on Implementing Novel Machine Learning Research Code",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.05184",
+      "title": "Rethinking On-Policy Self-Distillation for Thinking Models",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "rsi.self-adapt",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.18271",
+      "title": "Rethinking Privileged Information in On-Policy Self-Distillation",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "rsi.self-adapt",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.09629",
+      "title": "Rethinking Self-Evolving Agents: Do We Still Need Prescribed Optimization Pipelines?",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "rsi.self-modifying",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2306.00622",
+      "title": "ReviewerGPT? An Exploratory Study on Using Large Language Models for Paper Reviewing",
+      "source": "Kunlun-Zhu",
+      "year": "2023-06",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1909.13788",
+      "title": "Revisiting Self-Training for Neural Sequence Generation",
+      "source": "Kunlun-Zhu",
+      "year": "2019-09",
+      "section": "background.precursors",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.02964",
+      "title": "Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "safety.failures",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2309.10312",
+      "title": "Rigorously Assessing Natural Language Explanations of Neurons",
+      "source": "Kunlun-Zhu",
+      "year": "2023-09",
+      "section": "ai4ai.alignment",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.24966",
+      "title": "Risk Reporting for Developers' Internal AI Model Use",
+      "source": "Kunlun-Zhu",
+      "year": "2026-04",
+      "section": "safety.frameworks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.03544",
+      "title": "SAGE: A Quantitative Evaluation of Socialized Evolution in Agent Ecosystems",
+      "source": "Kunlun-Zhu",
+      "year": "2026-06",
+      "section": "evaluation.measurement",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.31433",
+      "title": "SCOPE: Self-Play via Co-Evolving Policies for Open-Ended Tasks",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2508.02085",
+      "title": "SE-Agent: Self-Evolution Trajectory Optimization in Multi-Step Reasoning with LLM-Based Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2025-08",
+      "section": "ai4ai.agent-design",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.08988",
+      "title": "SEA-Eval: A Benchmark for Evaluating Self-Evolving Agents Beyond Episodic Assessment",
+      "source": "Kunlun-Zhu",
+      "year": "2026-04",
+      "section": "evaluation.measurement",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.15740",
+      "title": "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "safety.failures",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2504.19162",
+      "title": "SPC: Evolving Self-Play Critic via Adversarial Games for LLM Reasoning",
+      "source": "Kunlun-Zhu",
+      "year": "2025-04",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2510.24684",
+      "title": "SPICE: Self-Play In Corpus Environments Improves Reasoning",
+      "source": "Kunlun-Zhu",
+      "year": "2025-10",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2411.17800",
+      "title": "STAR: Synthesis of Tailored Architectures",
+      "source": "Kunlun-Zhu",
+      "year": "2024-11",
+      "section": "ai4ai.architecture",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.00212",
+      "title": "STP: Self-play LLM Theorem Provers with Iterative Conjecturing and Proving",
+      "source": "Kunlun-Zhu",
+      "year": "2025-01",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2504.21798",
+      "title": "SWE-smith: Scaling Data for Software Engineering Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2025-04",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.21514",
+      "title": "Sabotage Evaluations for Frontier Models",
+      "source": "Kunlun-Zhu",
+      "year": "2024-10",
+      "section": "safety.failures",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.23075",
+      "title": "Safety in Self-Evolving LLM Agent Systems: Threats, Amplification, and Case Studies",
+      "source": "Kunlun-Zhu",
+      "year": "2026-06",
+      "section": "safety.failures",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2411.00062",
+      "title": "Scalable Reinforcement Post-Training Beyond Static Human Prompts: Evolving Alignment via Asymmetric Self-Play",
+      "source": "Kunlun-Zhu",
+      "year": "2024-11",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.06820",
+      "title": "ScaleEnv: Scaling Environment Synthesis from Scratch for Generalist Interactive Tool-Use Agent Training",
+      "source": "Kunlun-Zhu",
+      "year": "2026-02",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2210.10760",
+      "title": "Scaling Laws for Reward Model Overoptimization",
+      "source": "Kunlun-Zhu",
+      "year": "2022-10",
+      "section": "safety.failures",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2308.01825",
+      "title": "Scaling Relationship on Learning Mathematical Reasoning with Large Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2023-08",
+      "section": "background.precursors",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.10246",
+      "title": "SciIntegrity-Bench: A Benchmark for Evaluating Academic Integrity in AI Scientist Systems",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2305.14259",
+      "title": "SciMON: Scientific Inspiration Machines Optimized for Novelty",
+      "source": "Kunlun-Zhu",
+      "year": "2023-05",
+      "section": "ai4ai.ideation",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2504.00255",
+      "title": "SciReplicate-Bench: Benchmarking LLMs in Agent-driven Algorithmic Reproduction from Research Papers",
+      "source": "Kunlun-Zhu",
+      "year": "2025-04",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.05080",
+      "title": "ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery",
+      "source": "Kunlun-Zhu",
+      "year": "2024-10",
+      "section": "evaluation.benchmarks",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2505.20347",
+      "title": "SeRL: Self-Play Reinforcement Learning for Large Language Models with Limited Data",
+      "source": "Kunlun-Zhu",
+      "year": "2025-05",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2308.06259",
+      "title": "Self-Alignment with Instruction Backtranslation",
+      "source": "Kunlun-Zhu",
+      "year": "2023-08",
+      "section": "rsi.self-training",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.12254",
+      "title": "Self-Aware Recursively Self-Improving Agents for Personal Singularity: A Goal-, Scope-, Tool-, and Benchmark-Driven Multi-Agent Architecture",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "surveys.position",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.01716",
+      "title": "Self-Challenging Language Model Agents",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2411.04109",
+      "title": "Self-Consistency Preference Optimization",
+      "source": "Kunlun-Zhu",
+      "year": "2024-11",
+      "section": "rsi.self-reward",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.07076",
+      "title": "Self-Consolidating Language Models: Continual Knowledge Incorporation from Context",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "rsi.self-adapt",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2307.01850",
+      "title": "Self-Consuming Generative Models Go MAD",
+      "source": "Kunlun-Zhu",
+      "year": "2023-07",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2604.22273",
+      "title": "Self-Correction as Feedback Control: Error Dynamics, Stability Thresholds, and Prompt Interventions in LLMs",
+      "source": "Kunlun-Zhu",
+      "year": "2026-04",
+      "section": "background.refine",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2601.19897",
+      "title": "Self-Distillation Enables Continual Learning",
+      "source": "Kunlun-Zhu",
+      "year": "2026-01",
+      "section": "rsi.self-adapt",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.18104",
+      "title": "Self-Evolving Agents as Dynamic Graph Transformation: A Survey and New Perspective",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "surveys.rsi",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2510.02665",
+      "title": "Self-Improvement in Multimodal Large Language Models: A Survey",
+      "source": "Kunlun-Zhu",
+      "year": "2025-10",
+      "section": "surveys.rsi",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.25681",
+      "title": "Self-Improvement of Large Language Models: A Technical Overview and Future Outlook",
+      "source": "Kunlun-Zhu",
+      "year": "2026-03",
+      "section": "surveys.rsi",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2608.02139",
+      "title": "Self-Improving Large Language Models via Progressive Experience Evolution",
+      "source": "Kunlun-Zhu",
+      "year": "2026-08",
+      "section": "rsi.self-adapt",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2502.01612",
+      "title": "Self-Improving Transformers Overcome Easy-to-Hard and Length Generalization Challenges",
+      "source": "Kunlun-Zhu",
+      "year": "2025-02",
+      "section": "rsi.self-training",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.17352",
+      "title": "Self-Modifying Lean Proof Agents with Verifier-Grounded Benchmark Coevolution",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "rsi.self-modifying",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.29468",
+      "title": "Self-Play Meets Skill Evolution: Self-Evolving Search Agents that Pose, Solve, and Remember",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.02218",
+      "title": "Self-Play Only Evolves When Self-Synthetic Pipeline Ensures Learnable Information Gain",
+      "source": "Kunlun-Zhu",
+      "year": "2026-03",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2405.00675",
+      "title": "Self-Play Preference Optimization for Language Model Alignment",
+      "source": "Kunlun-Zhu",
+      "year": "2024-05",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.21819",
+      "title": "Self-Preference Bias in LLM-as-a-Judge",
+      "source": "Kunlun-Zhu",
+      "year": "2024-10",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2508.03682",
+      "title": "Self-Questioning Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2025-08",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2406.13542",
+      "title": "Self-play with Execution Feedback: Improving Instruction-following Capabilities of Large Language Models",
+      "source": "Kunlun-Zhu",
+      "year": "2024-06",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2404.10642",
+      "title": "Self-playing Adversarial Language Game Enhances LLM Reasoning",
+      "source": "Kunlun-Zhu",
+      "year": "2024-04",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.21713",
+      "title": "Sem-Detect: Semantic Level Detection of AI Generated Peer-Reviews",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.22529",
+      "title": "Skill Self-Play: Pushing the Frontier of LLM Capability with Co-Evolving Skills",
+      "source": "Kunlun-Zhu",
+      "year": "2026-07",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2504.07079",
+      "title": "SkillWeaver: Web Agents can Self-Improve by Discovering and Honing Skills",
+      "source": "Kunlun-Zhu",
+      "year": "2025-04",
+      "section": "background.context",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2509.24726",
+      "title": "Socratic-Zero: Bootstrapping Reasoning via Data-Free Agent Co-evolution",
+      "source": "Kunlun-Zhu",
+      "year": "2025-09",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2506.10947",
+      "title": "Spurious Rewards: Rethinking Training Signals in RLVR",
+      "source": "Kunlun-Zhu",
+      "year": "2025-06",
+      "section": "background.precursors",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.03202",
+      "title": "Stop Automating Peer Review Without Rigorous Evaluation",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2510.09686",
+      "title": "Stop DDoS Attacking the Research Community with AI-Generated Survey Papers",
+      "source": "Kunlun-Zhu",
+      "year": "2025-10",
+      "section": "surveys.position",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2509.15541",
+      "title": "Stress Testing Deliberative Alignment for Anti-Scheming Training",
+      "source": "Kunlun-Zhu",
+      "year": "2025-09",
+      "section": "safety.failures",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2410.04840",
+      "title": "Strong Model Collapse",
+      "source": "Kunlun-Zhu",
+      "year": "2024-10",
+      "section": "rsi.limits",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "1810.08575",
+      "title": "Supervising strong learners by amplifying weak experts",
+      "source": "Kunlun-Zhu",
+      "year": "2018-10",
+      "section": "foundations.classic",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2503.04629",
+      "title": "SurveyForge: On the Outline Heuristics, Memory-Driven Generation, and Multi-dimensional Evaluation for Automated Survey Writing",
+      "source": "Kunlun-Zhu",
+      "year": "2025-03",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.22217",
+      "title": "Survive or Collapse: The Asymmetric Roles of Data Gating and Reward Grounding in Self-Play RL",
+      "source": "Kunlun-Zhu",
+      "year": "2026-05",
+      "section": "rsi.self-play",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2302.06675",
+      "title": "Symbolic Discovery of Optimization Algorithms",
+      "source": "Kunlun-Zhu",
+      "year": "2023-02",
+      "section": "ai4ai.algorithms",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2403.04642",
+      "title": "Teaching Large Language Models to Reason with Reinforcement Learning",
+      "source": "Kunlun-Zhu",
+      "year": "2024-03",
+      "section": "rsi.self-training",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2503.10619",
+      "title": "Tempest: Autonomous Multi-Turn Jailbreaking of Large Language Models with Tree Search",
+      "source": "Kunlun-Zhu",
+      "year": "2025-03",
+      "section": "ai4ai.scientist",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2309.11489",
+      "title": "Text2Reward: Reward Shaping with Language Models for Reinforcement Learning",
+      "source": "Kunlun-Zhu",
+      "year": "2023-09",
+      "section": "ai4ai.algorithms",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2306.11644",
+      "title": "Textbooks Are All You Need",
+      "source": "Kunlun-Zhu",
+      "year": "2023-06",
+      "section": "ai4ai.data",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2411.10053",
+      "title": "That Chip Has Sailed: A Critique of Unfounded Skepticism Around AI for Chip Design",
+      "source": "Kunlun-Zhu",
+      "year": "2024-11",
+      "section": "ai4ai.kernels",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2405.02150",
+      "title": "The AI Review Lottery: Widespread AI-Assisted Peer Reviews Boost Paper Scores and Acceptance Rates",
+      "source": "Kunlun-Zhu",
+      "year": "2024-05",
+      "section": "ai4ai.writing-review",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2607.26064",
+      "title": "The Age of AI Agents Demands A New Scientific Paradigm To Sustain Trustworthy Science",
+      "source": "Kunlun-Zhu",
+      "year": "2026-06",
+      "section": "surveys.position",
+      "summary": ""
+    }
+  ],
+  "missing_github_projects": [
+    {
+      "github_repo": "omni-scientist/awesome-ai-scientist",
+      "title": "Awesome AI Scientist",
+      "source": "Omni-Scientist",
+      "year": "",
+      "summary": ", Sibling list, for AI systems that do science rather than improve themselves. [![List](https://img.shields.io/github/stars/Omni-Scientist/Awesome-AI-Scientist?style=flat-square&logo=github&label=List"
+    },
+    {
+      "github_repo": "gloriaameng/awesome-agent-harness",
+      "title": "Awesome-Agent-Harness",
+      "source": "Omni-Scientist",
+      "year": "",
+      "summary": ", Survey-backed list of agent harness designs. [![List](https://img.shields.io/github/stars/Gloriaameng/Awesome-Agent-Harness?style=flat-square&logo=github&label=List&color=181717)](https://github.com"
+    },
+    {
+      "github_repo": "leezythu/awesome-harness-self-improvement",
+      "title": "Awesome-Harness-Self-Improvement",
+      "source": "Omni-Scientist",
+      "year": "",
+      "summary": ", Focused on the harness layer, bilingual, with an explicit optimization ladder. [![List](https://img.shields.io/github/stars/leezythu/Awesome-Harness-Self-Improvement?style=flat-square&logo=github&la"
+    },
+    {
+      "github_repo": "tsinghuac3i/awesome-rl-for-lrms",
+      "title": "Awesome-RL-for-LRMs",
+      "source": "Omni-Scientist",
+      "year": "",
+      "summary": ", Reinforcement learning for large reasoning models, the training half of the weight-level loop. [![List](https://img.shields.io/github/stars/TsinghuaC3I/Awesome-RL-for-LRMs?style=flat-square&logo=git"
+    },
+    {
+      "github_repo": "d2i-ai/awesome-recursive-self-improving-agents",
+      "title": "awesome-recursive-self-improving-agents",
+      "source": "Omni-Scientist",
+      "year": "",
+      "summary": ", Living index for the foundation, framework and future directions survey. [![List](https://img.shields.io/github/stars/D2I-ai/awesome-recursive-self-improving-agents?style=flat-square&logo=github&lab"
+    },
+    {
+      "github_repo": "pinkbubblebubble/awesome-rsi",
+      "title": "awesome-rsi (pinkbubblebubble)",
+      "source": "Omni-Scientist",
+      "year": "",
+      "summary": ", Evidence-labelled collection with an explicit inclusion decision procedure. [![List](https://img.shields.io/github/stars/pinkbubblebubble/awesome-rsi?style=flat-square&logo=github&label=List&color=1"
+    },
+    {
+      "github_repo": "anative-lab/evoagentx",
+      "title": "EvoAgentX / Evolution Algorithms",
+      "source": "Picrew",
+      "year": "",
+      "summary": "对代理工作流运行 AFlow、TextGrad、MIPRO 和 EvoPrompt；验证分数驱动提示或图结构修订，并进行独立测试评测。"
+    },
+    {
+      "github_repo": "gyoukchu/j-zero",
+      "title": "J-Zero",
+      "source": "Picrew",
+      "year": "",
+      "summary": "实现：跨轮共同训练出题者、求解者和评判者；以结构化构造的偏好对更新评判者，再用其奖励指导后续策略训练。"
+    },
+    {
+      "github_repo": "tansey-lab/batchie",
+      "title": "A Bayesian active learning platform for scalable combination drug screens",
+      "source": "TaoJinkai",
+      "year": "2023-12",
+      "summary": "Bayesian active learning guided 15 rounds of prospective drug-combination screening, sampling about 4% of 1.4 million experiments and predicting unseen responses with Pearson's r = 0.91."
+    },
+    {
+      "github_repo": "pic-ai-robotic-chemistry/chemagents",
+      "title": "A Multiagent-Driven Robotic AI Chemist Enabling Autonomous Chemical Research On Demand",
+      "source": "TaoJinkai",
+      "year": "2024-07",
+      "summary": "A robotic chemist directed by a hierarchy of agents on a locally run Llama-3.1-70B completed six experimental tasks, from simple synthesis up to discovering functional materials, then ran photocatalyt"
+    },
+    {
+      "github_repo": "zhang21mit/crest",
+      "title": "A multimodal robotic platform for multi-element electrocatalyst discovery",
+      "source": "TaoJinkai",
+      "year": "2025-09",
+      "summary": "A copilot combining multimodal models, Bayesian optimization and robotics explored over 900 catalyst chemistries in 3,500 electrochemical tests over three months, finding an eight-element formate fuel"
+    },
+    {
+      "github_repo": "velikov-mihail/ai-powered-scholarship",
+      "title": "AI-Powered (Finance) Scholarship",
+      "source": "TaoJinkai",
+      "year": "2025-01",
+      "summary": "Mined over 30,000 accounting signals, kept the 96 that passed a standard anomaly protocol and had LLMs write three complete papers for each, with different theories and some invented citations; the au"
+    },
+    {
+      "github_repo": "jsunn-y/alde",
+      "title": "Active learning-assisted directed evolution",
+      "source": "TaoJinkai",
+      "year": "2024-07",
+      "summary": "An initial random library and two model-guided wet-lab rounds improved the desired cyclopropanation product yield from 12% to 93%."
+    },
+    {
+      "github_repo": "abolhasanilab/alphaflow",
+      "title": "AlphaFlow: autonomous discovery and optimization of multi-step chemistry using a self-driven fluidic lab guided by reinforcement learning",
+      "source": "TaoJinkai",
+      "year": "2023-03",
+      "summary": "Reinforcement learning steering a microdroplet reactor found, without prior knowledge of standard parameters, a multi-step shell-growth route for core–shell semiconductor nanoparticles (up to 40 param"
+    },
+    {
+      "github_repo": "ipads-x/autodna",
+      "title": "An AI-native experimental laboratory for autonomous biomolecular operations",
+      "source": "TaoJinkai",
+      "year": "2025-07",
+      "summary": "20+ instrument types, 11,000+ steps; matched expert-optimized enzymatic DNA synthesis yields with 3.2x faster concurrency"
+    },
+    {
+      "github_repo": "metaeconomics/aidataeditorworkflow",
+      "title": "An LLM Workflow That Reproduces, Improves, and Extends Published Economics Research",
+      "source": "TaoJinkai",
+      "year": "2026-09",
+      "summary": "Run on 4,452 replication packages from five journals, the workflow flagged discrepancies in 3,460, made computations more than ten times faster in 496 and produced extensions consistent with the origi"
+    },
+    {
+      "github_repo": "ur-whitelab/chemcrow-public",
+      "title": "Augmenting large language models with chemistry tools",
+      "source": "TaoJinkai",
+      "year": "2023-04",
+      "summary": ""
+    },
+    {
+      "github_repo": "jensenlab/bacterai",
+      "title": "BacterAI maps microbial metabolism without prior knowledge",
+      "source": "TaoJinkai",
+      "year": "2023-05",
+      "summary": "Learned amino-acid needs of two streptococci from scratch; transfer learning sped up new media design (up to 39 ingredients)"
+    },
+    {
+      "github_repo": "croningp/chem_oracle",
+      "title": "Digitizing chemical discovery with a Bayesian explorer for interpreting reactivity data",
+      "source": "TaoJinkai",
+      "year": "2023-04",
+      "summary": "The robot runs whichever reaction would most change a Bayesian model of reactivity; over 550 reactions the model rediscovered eight named reactions, including Suzuki, Heck and Wittig"
+    },
+    {
+      "github_repo": "socialcatalystlab/ape-papers",
+      "title": "Evaluating the first 1,000 APE papers",
+      "source": "TaoJinkai",
+      "year": "2026-10",
+      "summary": "The verifier flagged all 1,000 autonomously written policy-evaluation papers, 4.3 findings each on average, and found at least one severe error in 842; human reviewers confirmed 449 of 461 findings (9"
+    },
+    {
+      "github_repo": "chchenhui/fabscore",
+      "title": "FabScore: Fine-Grained Evaluation of Fabrications in Automated AI Research",
+      "source": "TaoJinkai",
+      "year": "2026-05",
+      "summary": "Claims in 144 AI-generated papers checked against their code: 21.2% fabricated; over 70% of AI-authored Agents4Science submissions and 59.3% of accepted ones contain fabrications, and AI reviewers mis"
+    },
+    {
+      "github_repo": "bowenli-lab/lumi-lab",
+      "title": "LUMI-lab: A foundation model-driven autonomous platform enabling discovery of ionizable lipid designs for mRNA delivery",
+      "source": "TaoJinkai",
+      "year": "2025-02",
+      "summary": "1,700+ lipid nanoparticles made and screened; model updated by its own robotic rounds; LUMI-6 gave 20.3% lung gene editing in mice"
+    },
+    {
+      "github_repo": "ac-rad/organa",
+      "title": "ORGANA: A robotic assistant for automated chemistry experimentation and characterization",
+      "source": "TaoJinkai",
+      "year": "2024-01",
+      "summary": ""
+    },
+    {
+      "github_repo": "kusnenist/cameo_ncomm",
+      "title": "On-the-fly closed-loop materials discovery via Bayesian active learning",
+      "source": "TaoJinkai",
+      "year": "2020-11",
+      "summary": "Human-assisted Bayesian active learning updated phase maps and chose X-ray measurements, finding the best Ge–Sb–Te composition in 19 iterations (~10 hours versus ~90 for exhaustive characterization)"
+    },
+    {
+      "github_repo": "advancedphotonsource/calms",
+      "title": "Operating advanced scientific instruments with AI agents that learn on the job",
+      "source": "TaoJinkai",
+      "year": "2025-08",
+      "summary": "Teachable agents store operator corrections in vector memory and reuse them on new X-ray nanoprobe and robotic-station tasks"
+    },
+    {
+      "github_repo": "gentel-lab/origene",
+      "title": "OriGene: A Self-Evolving Virtual Disease Biologist Automating Therapeutic Target Discovery",
+      "source": "TaoJinkai",
+      "year": "2025-06",
+      "summary": "Nominated GPR160 (liver) and ARG2 (colorectal) targets with anti-tumor activity in patient-derived organoids."
+    },
+    {
+      "github_repo": "trae1oung/posttrainbench0",
+      "title": "PostTrainBench⁰: Can LLM Agents Automate LLM Post-Training Without Gradients?",
+      "source": "TaoJinkai",
+      "year": "2026-10",
+      "summary": ""
+    },
+    {
+      "github_repo": "kist-csrc/spaceship",
+      "title": "SPACESHIP: Autonomous Mapping of Hardware-Dependent Synthesizable Space in Solution-Phase Gold Nanomaterials",
+      "source": "TaoJinkai",
+      "year": "2026-04",
+      "summary": "Robotic Au nanoparticle and nanorod synthesis mapped the synthesizable region to 90% accuracy in 23 experiments against a 512-run grid; a model pretrained on one hot plate regained 90% on another in 1"
+    },
+    {
+      "github_repo": "thuonelab/sr-llm",
+      "title": "SR-LLM: An incremental symbolic regression framework driven by LLM-based retrieval-augmented generation",
+      "source": "TaoJinkai",
+      "year": "2025-12",
+      "summary": "An LLM retrieves from a growing knowledge base to compose symbol groups that deep reinforcement learning assembles into equations; recovers 76.1% of 100 Feynman equations exactly and derives new car-f"
+    },
+    {
+      "github_repo": "google-deepmind/alphageometry",
+      "title": "Solving olympiad geometry without human demonstrations",
+      "source": "TaoJinkai",
+      "year": "2024-01",
+      "summary": ""
+    },
+    {
+      "github_repo": "alejandroll10/zeropaper",
+      "title": "ZeroPaper: An Autonomous Research System",
+      "source": "TaoJinkai",
+      "year": "2026-05",
+      "summary": "An autonomous research system of ten stages, six adversarial gates and about 30 agents that writes finance papers for about $2 each; the author shows 22 papers but does not claim they are publishable"
+    },
+    {
+      "github_repo": "intologyai/zochi",
+      "title": "Zochi Technical Report",
+      "source": "TaoJinkai",
+      "year": "2025-03",
+      "summary": ""
+    },
+    {
+      "github_repo": "apple-aiml-research/ml-rsi-inference-bench",
+      "title": "Apple RSI-Inference Bench",
+      "source": "fan1997",
+      "year": "",
+      "summary": "— 37 tasks cover new-model support, optimization and regression repair in vLLM and SGLang. In the October 25 snapshot, nine of 15 agents improved performance on average while recording no full passes "
+    },
+    {
+      "github_repo": "alibaba/atrex-kernel-agent",
+      "title": "Atrex Kernel Agent",
+      "source": "fan1997",
+      "year": "",
+      "summary": "— A serving agent submits a kernel contract with the baseline, workload and verifier. It can reconnect and export an accepted candidate while research continues, then measure integration latency in th"
+    },
+    {
+      "github_repo": "infinigence/apxinf",
+      "title": "EngineTailor",
+      "source": "fan1997",
+      "year": "",
+      "summary": "— A model-specific engine gives the coding agent a small, executable codebase and keeps the full inference test. In one Pi0.5 experiment, attention ran 1.497× faster in isolation while the complete ac"
+    },
+    {
+      "github_repo": "humanityslastsystem/hls",
+      "title": "Humanity’s Last System",
+      "source": "fan1997",
+      "year": "2026",
+      "summary": "— Agents build inference stacks from scratch on up to eight H200s, and a fresh container evaluates the final code on held-out traffic with a token-level verifier. One generic text-serving system score"
+    },
+    {
+      "github_repo": "infermatrixlab/inferrsi",
+      "title": "InferRSI",
+      "source": "fan1997",
+      "year": "",
+      "summary": "— A frozen workload and independent replay give a candidate a meaningful acceptance test. The Qwen-Image log records an RMSNorm/RoPE fusion that passed its operator test and failed full-image verifica"
+    },
+    {
+      "github_repo": "jcaip/sglang-fork",
+      "title": "InferenceForge",
+      "source": "fan1997",
+      "year": "",
+      "summary": "— A long request in a mixed batch exposed a decode bottleneck. The team evaluates patches on an hour of AgentX traffic and reports 12.8k tok/s/GPU on 8×B300 for Kimi K3 while sustaining at least 30 to"
+    },
+    {
+      "github_repo": "openrsi-foundation/openrsi-index",
+      "title": "OpenRSI Index / RSI-Harness",
+      "source": "fan1997",
+      "year": "",
+      "summary": "— The Index defines tasks and their evaluators. The Harness runs long experiments from local Docker to multi-node clusters. The SGLang-Omni tasks show how a published case study becomes a workload ano"
+    },
+    {
+      "github_repo": "sgl-project/sglang-omni",
+      "title": "OpenRSI × SGLang-Omni",
+      "source": "fan1997",
+      "year": "2026",
+      "summary": "— Independent reruns and maintainer review turn a research result into an upstream default. The collaboration reports 14 merged PRs across eight models and documents which other changes landed during "
+    },
+    {
+      "github_repo": "open-agent-infra/rsinfer",
+      "title": "RSInfer",
+      "source": "fan1997",
+      "year": "",
+      "summary": "— An agent can replace serving logic while weights and communication state stay resident. On four SM100 GPUs the team reports 95 live updates over six hours with no process restarts. Promotion is chec"
+    },
+    {
+      "github_repo": "dagroup-pku/researchboost-agent",
+      "title": "ResearchBoost-Agent × G-STAR",
+      "source": "fan1997",
+      "year": "",
+      "summary": "— The agent profiles and edits model code, then checks its changes against a frozen evaluator. With BF16, batch size one, and the same 52-step refiner, the merged patch cut G-STAR-Pro-8B generation fr"
+    },
+    {
+      "github_repo": "skydiscover-ai/jitengine",
+      "title": "SkySynth / JITEngine",
+      "source": "fan1997",
+      "year": "",
+      "summary": "— Agents specialize a model for a particular machine and evolve executable tests alongside it. Checking a speculative Qwen3.6 token cost about 21% of a decode step on an M4 Pro versus 65–73% on an M2,"
+    },
+    {
+      "github_repo": "zzatpku/agentfactory",
+      "title": "AgentFactory",
+      "source": "lobehub",
+      "year": "",
+      "summary": "- Self-evolving framework that accumulates and reuses executable subagents to improve future task solving."
+    },
+    {
+      "github_repo": "e2b-dev/awesome-ai-agents",
+      "title": "Awesome AI Agents",
+      "source": "lobehub",
+      "year": "2023",
+      "summary": "- Broad directory of autonomous-agent projects and infrastructure that can serve as components or baselines for self-improving systems. (2023)"
+    },
+    {
+      "github_repo": "hibayesian/awesome-automl-papers",
+      "title": "Awesome AutoML Papers",
+      "source": "lobehub",
+      "year": "2018",
+      "summary": "- Curated literature on automated model selection, architecture search, hyperparameter optimization, and related techniques. (2018)"
+    },
+    {
+      "github_repo": "vicfei/awesome-self-improving-coding-agents",
+      "title": "Awesome Self-Improving Coding Agents",
+      "source": "lobehub",
+      "year": "2026",
+      "summary": "- Catalogs software-engineering agents that change their own improvement procedures or retain updates to skills and memory, alongside benchmarks for evaluating them. (2026)"
+    },
+    {
+      "github_repo": "cherish0925/beforersi",
+      "title": "BeforeRSI",
+      "source": "lobehub",
+      "year": "2026",
+      "summary": "- Interactive Chinese–English research landscape connecting model, harness, and joint self-improvement mechanisms to literature and research relationships. (2026)"
+    },
+    {
+      "github_repo": "eigenformai/habitat",
+      "title": "Habitat",
+      "source": "lobehub",
+      "year": "",
+      "summary": "- Local environment in which open-weight agents steer their own activations and choose which of their experiences to train into LoRA adapters that later sessions can load."
+    },
+    {
+      "github_repo": "liubendou/harness-distill",
+      "title": "HarnessDistill",
+      "source": "lobehub",
+      "year": "",
+      "summary": "- Distills tested bug fixes from multiple coding-agent harnesses and languages into a LoRA adapter, then evaluates it in English and Chinese on 20 held-out SWE-bench Verified tasks."
+    },
+    {
+      "github_repo": "mnemoverse/mcp-memory-server",
+      "title": "Mnemoverse Memory",
+      "source": "lobehub",
+      "year": "",
+      "summary": "- MCP server for a hosted persistent-memory engine that re-ranks an agent's recall from reported outcomes, so what helped or misled on one task changes what is returned on later ones."
+    },
+    {
+      "github_repo": "l4rp7/ns-rsi",
+      "title": "NS-RSI",
+      "source": "lobehub",
+      "year": "",
+      "summary": "- Checks candidate LoRA updates for retention before activating the accepted adapter for later requests."
+    },
+    {
+      "github_repo": "openamer/openamer",
+      "title": "OpenAmer",
+      "source": "lobehub",
+      "year": "",
+      "summary": "- Provides a personal agent runtime that checks edits to its own code and skill files, retains accepted changes on disk, and restores the previous contents when verification fails."
+    },
+    {
+      "github_repo": "openai/frontier-evals",
+      "title": "PaperBench",
+      "source": "lobehub",
+      "year": "2025",
+      "summary": "- Evaluates agents on replicating state-of-the-art AI research from paper descriptions. (ICML 2025)"
+    },
+    {
+      "github_repo": "sunghunkwag/rsi-bench",
+      "title": "RSI-Bench",
+      "source": "lobehub",
+      "year": "2026",
+      "summary": "- Provides an open-source six-axis framework for measuring self-modification depth, improvement trajectories, operator discovery, adaptation, safety, and goal generation. (community framework 2026)"
+    },
+    {
+      "github_repo": "evermind-ai/raven",
+      "title": "Raven",
+      "source": "lobehub",
+      "year": "",
+      "summary": "- Multi-agent harness built for recursive self-improvement that splits its agent loop into Memory, Planning, Capability, and Action strategy modules, which an experimental Curator rewrites per agent a"
+    },
+    {
+      "github_repo": "metaevo-ai/harness-zero",
+      "title": "harness-zero",
+      "source": "lobehub",
+      "year": "",
+      "summary": "- Official implementation of Harness-Zero: Harness Distillation via Agent-as-Harness."
+    },
+    {
+      "github_repo": "sakanaai/ale-bench",
+      "title": "ALE-Bench",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Algorithm-engineering problems with score-based executable evaluation."
+    },
+    {
+      "github_repo": "stonybrooknlp/appworld",
+      "title": "AppWorld",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Stateful app interactions with programmatic evaluation."
+    },
+    {
+      "github_repo": "mutable-state-inc/autoresearch-at-home",
+      "title": "Autoresearch at Home",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Single-GPU autonomous research over NanoChat training."
+    },
+    {
+      "github_repo": "openags/awesome-ai-scientist-papers",
+      "title": "Awesome AI Scientist Papers",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Automated scientific discovery systems and literature."
+    },
+    {
+      "github_repo": "webfuse-com/awesome-autoresearch",
+      "title": "Awesome Autoresearch",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Autonomous experiment loops and descendants of `karpathy/autoresearch`."
+    },
+    {
+      "github_repo": "wannabeyourfriend/awesome-harness-evolution",
+      "title": "Awesome Harness Evolution",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Harness-focused bibliography spanning foundations, benchmarks, evolution recipes, and position papers."
+    },
+    {
+      "github_repo": "youngdubbydu/llm-agent-optimization",
+      "title": "Awesome LLM Agent Optimization",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Agent workflow, prompt, memory, and tool optimization papers."
+    },
+    {
+      "github_repo": "kevincl16/awesome-longitudinal-ai-agents",
+      "title": "Awesome Longitudinal AI Agents",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Literature map for agents and human–AI systems that adapt across tasks and interactions over time."
+    },
+    {
+      "github_repo": "natnew/awesome-recursive-self-improvement",
+      "title": "Awesome Recursive Self-Improvement",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Collection covering self-refinement, experience learning, automated curricula, and governed improvement loops."
+    },
+    {
+      "github_repo": "wkqdzkd/awesome-reliable-self-evolving-agents",
+      "title": "Awesome Reliable Self-Evolving Agents",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Large companion catalog organized from output-level through criterion-level evolution."
+    },
+    {
+      "github_repo": "xmudeeplit/awesome-self-evolving-agents",
+      "title": "Awesome Self-Evolving Agents",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Survey collection covering model, memory, tool, and architecture evolution."
+    },
+    {
+      "github_repo": "zhouhao1024/awesome-self-evolving-coding-agents",
+      "title": "Awesome Self-Evolving Coding Agents",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Coding-focused self-evolution papers and systems."
+    },
+    {
+      "github_repo": "uditgoenka/autoresearch",
+      "title": "Claude Autoresearch",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Goal-directed modify–verify–keep/discard skill for Claude Code."
+    },
+    {
+      "github_repo": "leo-lilinxiao/codex-autoresearch",
+      "title": "Codex Autoresearch",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Continuous modify–verify–retain/discard skill for Codex."
+    },
+    {
+      "github_repo": "frontisai/awesome-self-improving-agents",
+      "title": "FrontisAI Awesome Self-Improving Agents",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Survey collection focused on the path from self-evolution to meta-evolution."
+    },
+    {
+      "github_repo": "lobehub/awesome-rsi",
+      "title": "LobeHub Awesome RSI",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Broad research map separating model-, harness-, coding-, and multi-agent-level self-improvement."
+    },
+    {
+      "github_repo": "scaleapi/mcp-atlas",
+      "title": "MCP-Atlas",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Tool-use tasks over Model Context Protocol servers."
+    },
+    {
+      "github_repo": "davebcn87/pi-autoresearch",
+      "title": "Pi Autoresearch",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Autonomous experiment-loop extension for the Pi coding agent."
+    },
+    {
+      "github_repo": "prism-shadow/awesome-rsi",
+      "title": "Prism Shadow's Awesome RSI",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Research-oriented index of RSI methods and benchmarks."
+    },
+    {
+      "github_repo": "fucheng1245/rsi-observatory",
+      "title": "RSI Observatory",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Evidence-driven landscape, scorecards, benchmark index, safety notes, and automated project radar that explicitly separates curated claims from discovery candidates."
+    },
+    {
+      "github_repo": "junjunjunbong/research-loop",
+      "title": "Research Loop",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Bootstraps safe, auditable research loops inside existing Git repositories."
+    },
+    {
+      "github_repo": "yuchong-w/sip_bench",
+      "title": "SIP-Bench",
+      "source": "pinkbubblebubble",
+      "year": "2026",
+      "summary": "(2026) - An adapter-based protocol that converts task benchmarks into longitudinal evaluations with `T0/T1/T2` checkpoints, replay/adapt/held-out/drift splits, retention, stability, and cost metrics."
+    },
+    {
+      "github_repo": "benchflow-ai/skillsbench",
+      "title": "SkillsBench",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Measures both skill utility and an agent's ability to use supplied skills."
+    },
+    {
+      "github_repo": "harbor-framework/terminal-bench",
+      "title": "Terminal-Bench",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Complex terminal tasks with containerized execution and verifiers."
+    },
+    {
+      "github_repo": "theseus-labs-rsi/awesome-rsi",
+      "title": "Theseus Labs Awesome RSI",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Broad companion collection organized around a five-level RSI taxonomy and the roadmap in _The Last AI Built by Humans_."
+    },
+    {
+      "github_repo": "seeleai/thoth",
+      "title": "Thoth",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Dashboard-first orchestration runtime for autoresearch runs."
+    },
+    {
+      "github_repo": "token-rhythm/awesome-rsi",
+      "title": "Token Rhythm's Awesome RSI",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Evidence-oriented catalog spanning foundations, self-modification, open-ended search, limits, and governance."
+    },
+    {
+      "github_repo": "jmilinovich/goal-md",
+      "title": "goal.md",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Generalizes autoresearch with constructed metrics and an explicit goal specification."
+    },
+    {
+      "github_repo": "sierra-research/tau-bench",
+      "title": "tau-bench",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": "- Tool–agent–user interaction in policy-constrained domains."
+    },
+    {
+      "github_repo": "anative-lab/awesome-self-evolving-agents",
+      "title": "ANative-Lab/Awesome-Self-Evolving-Agents",
+      "source": "vicfei",
+      "year": "",
+      "summary": "— self-evolving agents survey companion"
+    },
+    {
+      "github_repo": "lee1003-lee/awesome-rsi-research",
+      "title": "Lee1003-lee/Awesome-RSI-Research",
+      "source": "vicfei",
+      "year": "",
+      "summary": "— companion to *Towards AI That Improves Itself*, with a 6-component loop framework"
+    },
+    {
+      "github_repo": "picrew/awesome-rsi",
+      "title": "Picrew/awesome-rsi",
+      "source": "vicfei",
+      "year": "",
+      "summary": "— data-driven catalog including company research blogs"
+    },
+    {
+      "github_repo": "vicfei/awesome-agentic-ml",
+      "title": "awesome-agentic-ml",
+      "source": "vicfei",
+      "year": "",
+      "summary": "— sibling list: agents building models & data (training runs, distillation, synthetic data)"
+    },
+    {
+      "github_repo": "vicfei/awesome-weight-editing",
+      "title": "awesome-weight-editing",
+      "source": "vicfei",
+      "year": "",
+      "summary": "— sibling list: the editing operator in depth · [modifyllm](https://github.com/vicfei/modifyllm) — the toolkit that practices these maps: transactional edit / finetune / distill with receipts"
+    },
+    {
+      "github_repo": "cocacola-lab/awesome-embodied-rsi",
+      "title": "cocacola-lab/awesome-embodied-rsi",
+      "source": "vicfei",
+      "year": "",
+      "summary": "— embodied/robot RSI"
+    },
+    {
+      "github_repo": "fendouai/awesome-rsi-zh",
+      "title": "fendouai/awesome-rsi-zh",
+      "source": "vicfei",
+      "year": "",
+      "summary": "— 中文版 RSI 列表"
+    }
+  ]
+}

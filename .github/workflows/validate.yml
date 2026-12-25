@@ -1,0 +1,33 @@
+name: Validate
+on:
+  pull_request:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Check README format
+        run: python scripts/validate_readme.py
+      - name: Check for duplicates (near-dup = warn only)
+        run: python scripts/dedup_check.py
+      - name: Restore link cache
+        uses: actions/cache@v4
+        with:
+          path: .link-check-cache.json
+          key: link-cache-${{ hashFiles('README.md') }}
+          restore-keys: link-cache-
+      - name: Check links
+        run: python scripts/check_links.py README.md --timeout 15 --workers 4 --ttl-days 7
+      - name: Run tests (fail on real errors)
+        run: python -m pytest scripts/tests/ -v --tb=short

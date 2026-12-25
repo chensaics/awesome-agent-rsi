@@ -1,0 +1,54 @@
+name: Discover Projects (GitHub)
+on:
+  schedule:
+    - cron: '0 3 * * 3'  # 每周三 UTC 03:00
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'Max results per query'
+        type: number
+        default: 30
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: discover-projects-${{ github.repository }}
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Discover projects from GitHub
+        env:
+          LIMIT: ${{ inputs.limit || 30 }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/discover_github.py \
+            --limit "$LIMIT" \
+            --output data/issues/github-candidates-$(date +%Y-%m-%d).json \
+            --create-issues
+      - name: Commit discovery results
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/*.json config/ 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: update project discovery state [skip ci]"
+            git pull --rebase origin "${{ github.event.repository.default_branch }}" || true
+            git push
+          fi
