@@ -335,6 +335,9 @@ cands += new_source.search("agent self-improvement", limit=10)
 ✅ validate_readme / dedup_check 退出码 0；全部脚本 py_compile 通过；5 个 YAML 语法通过
 ```
 
+> 注：验证用的 approve（reviewer=closing-check）不作为收录决定——验证后该条目已归还
+> pending_review（审计留痕），README 保持 409 条不变；是否收录由维护者正常审核决定。
+
 ### 8.4 仍为可选增强（P2，明确不做）
 
 向量语义去重、引用图滚雪球、学习式个性化排序、Web UI、Postgres 集成测试、

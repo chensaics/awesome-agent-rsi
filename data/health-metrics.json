@@ -3,8 +3,7 @@
     "2026-W53": {
       "total": 593,
       "states": {
-        "approved": 1,
-        "pending_review": 585,
+        "pending_review": 586,
         "rejected": 7
       },
       "license_classes": {

@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-29T07:54:16.550766+00:00",
+  "generated_at": "2026-12-29T08:35:30.370717+00:00",
   "total": 593,
   "states": {
-    "approved": 1,
-    "pending_review": 585,
+    "pending_review": 586,
     "rejected": 7
   },
   "license_classes": {
@@ -16,6 +15,15 @@
   "out_of_scope": 0,
   "failed": 0,
   "pending_top": [
+    {
+      "id": "gh:wkqdzkd/awesome-reliable-self-evolving-agents",
+      "title": "Awesome Reliable Self-Evolving Agents",
+      "url": "https://github.com/wkqdzkd/awesome-reliable-self-evolving-agents",
+      "chapter": "自我修改智能体与代码自我改进",
+      "license_class": "unknown",
+      "score": 0,
+      "scope_reason": "curated-reference"
+    },
     {
       "id": "gh:xmudeeplit/awesome-self-evolving-agents",
       "title": "Awesome Self-Evolving Agents",
@@ -93,15 +101,6 @@
       "title": "Self-Play Meets Skill Evolution: Self-Evolving Search Agents that Pose, Solve, and Remember",
       "url": "https://arxiv.org/abs/2607.29468",
       "chapter": "训练与蒸馏",
-      "license_class": "unknown",
-      "score": 0,
-      "scope_reason": "curated-reference"
-    },
-    {
-      "id": "gh:evermind-ai/raven",
-      "title": "Raven",
-      "url": "https://github.com/evermind-ai/raven",
-      "chapter": "多智能体协作与共同进化",
       "license_class": "unknown",
       "score": 0,
       "scope_reason": "curated-reference"
