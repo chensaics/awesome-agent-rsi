@@ -32,9 +32,9 @@ VALID_STRENGTH = {"递归", "持久", "支撑", "强度"}
 TEMPLATE_VALUES = {"名称", "主链接", "年份", "类型", "开源状态", "强度"}
 
 
-def check_readme() -> list[str]:
+def check_readme(path: Path | None = None) -> list[str]:
     errors: list[str] = []
-    lines = README.read_text(encoding="utf-8").splitlines()
+    lines = (path or README).read_text(encoding="utf-8").splitlines()
 
     entries = []
     last_h2 = ""

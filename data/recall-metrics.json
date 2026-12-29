@@ -1,0 +1,12 @@
+{
+  "days": {
+    "2026-12-29": {
+      "reference": 500,
+      "missed": 0,
+      "never_fetched": 0,
+      "excluded": 0,
+      "borderline_rejected": 0,
+      "pending_review": 500
+    }
+  }
+}

@@ -124,6 +124,20 @@ def enrich_item(item: dict, store: StateStore | None = None, offline: bool = Fal
         except Exception as e:  # noqa: BLE001
             LOG.debug("GitHub enrich failed for %s: %s", item.get("id", ""), e)
 
+    # --- LICENSE 文件内容匹配（licensee 式；API 许可证未知时回退）---
+    if gh_repo and classify_license(item.get("license_name")) == "unknown":
+        try:
+            import license_match
+            det = license_match.detect_repo_license(gh_repo)
+            if det.get("spdx") and det.get("confidence", 0) >= 0.7:
+                item["license_name"] = det["spdx"]
+                item["license_class"] = classify_license(det["spdx"])
+                meta["license_confidence"] = det["confidence"]
+                meta["license_matched_via"] = det["matched_via"]
+                enriched = True
+        except Exception as e:  # noqa: BLE001
+            LOG.debug("license content match failed for %s: %s", item.get("id", ""), e)
+
     # --- Auto-establish relationships ---
     if store and enriched:
         iid = item.get("id", "")

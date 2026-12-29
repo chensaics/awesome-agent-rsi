@@ -46,3 +46,9 @@ def test_classify_sets_fields():
     it = classify({"title": "A Survey of Self-Evolving Agents", "summary": ""})
     assert it["chapter"]
     assert isinstance(it["tags"], list)
+
+
+def test_quality_hf_upvotes_bonus():
+    base = {"citationCount": 10}
+    assert quality_score({**base, "upvotes": 100}, "paper") > quality_score(base, "paper")
+    assert quality_score({**base, "upvotes": 0}, "paper") == quality_score(base, "paper")

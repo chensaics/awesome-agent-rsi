@@ -1,0 +1,5276 @@
+[
+  {
+    "id": "gh:wkqdzkd/awesome-reliable-self-evolving-agents",
+    "title": "Awesome Reliable Self-Evolving Agents",
+    "chapter": "自我修改智能体与代码自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:xmudeeplit/awesome-self-evolving-agents",
+    "title": "Awesome Self-Evolving Agents",
+    "chapter": "记忆与经验积累",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:frontisai/awesome-self-improving-agents",
+    "title": "FrontisAI Awesome Self-Improving Agents",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.01687",
+    "title": "CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.09629",
+    "title": "Rethinking Self-Evolving Agents: Do We Still Need Prescribed Optimization Pipelines?",
+    "chapter": "自我修改智能体与代码自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.08988",
+    "title": "SEA-Eval: A Benchmark for Evaluating Self-Evolving Agents Beyond Episodic Assessment",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.12254",
+    "title": "Self-Aware Recursively Self-Improving Agents for Personal Singularity: A Goal-, Scope-, Tool-, and Benchmark-Driven Multi-Agent Architecture",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.18104",
+    "title": "Self-Evolving Agents as Dynamic Graph Transformation: A Survey and New Perspective",
+    "chapter": "自我修改智能体与代码自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:natnew/awesome-recursive-self-improvement",
+    "title": "Awesome Recursive Self-Improvement",
+    "chapter": "记忆与经验积累",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.29468",
+    "title": "Self-Play Meets Skill Evolution: Self-Evolving Search Agents that Pose, Solve, and Remember",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.17352",
+    "title": "Self-Modifying Lean Proof Agents with Verifier-Grounded Benchmark Coevolution",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:evermind-ai/raven",
+    "title": "Raven",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:d2i-ai/awesome-recursive-self-improving-agents",
+    "title": "awesome-recursive-self-improving-agents",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:vicfei/awesome-self-improving-coding-agents",
+    "title": "Awesome Self-Improving Coding Agents",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2601.12538",
+    "title": "A Survey of Agentic Reasoning for LLMs: Towards Recursively Self-Improving and Collective Agents",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.23075",
+    "title": "Safety in Self-Evolving LLM Agent Systems: Threats, Amplification, and Case Studies",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:leezythu/awesome-harness-self-improvement",
+    "title": "Awesome-Harness-Self-Improvement",
+    "chapter": "自我修改智能体与代码自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:gentel-lab/origene",
+    "title": "OriGene: A Self-Evolving Virtual Disease Biologist Automating Therapeutic Target Discovery",
+    "chapter": "自我修改智能体与代码自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:LO/0309048",
+    "title": "Godel machines: Self-referential universal problem solvers making provably optimal self-improvements",
+    "chapter": "自我修改智能体与代码自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.28251",
+    "title": "Self-Evolving Learning for Embodied AI with Criticality Model",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2509.15155",
+    "title": "Self-Improving Embodied Foundation Models",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2303.01488",
+    "title": "Self-improving robots: End-to-end autonomous visuomotor reinforcement learning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.29632",
+    "title": "An Empirical Study of Multi-Agent Collaboration for Automated Research",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.05179",
+    "title": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.12735",
+    "title": "CREAM: Consistency Regularized Self-Rewarding Language Models",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.18073",
+    "title": "Continually self-improving AI",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.08127",
+    "title": "EvoScientist: Towards Multi-Agent Evolving AI Scientists for End-to-End Scientific Discovery",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.19592",
+    "title": "Knowledge-Centric Self-Improvement",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2601.05280",
+    "title": "Large Language Models are Shannon Lossy Compressors Not Solomonoff Induction Estimators: Self-improvement and Singularity Are Not Near Without Symbolic Model Synthesis",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.09206",
+    "title": "MM-Zero: Self-Evolving Multi-Model Vision Language Models From Zero Data",
+    "chapter": "自我修改智能体与代码自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2412.02674",
+    "title": "Mind the Gap: Examining the Self-Improvement Capabilities of Large Language Models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2503.03746",
+    "title": "Process-based Self-Rewarding Language Models",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2407.05013",
+    "title": "Progress or Regress? Self-Improvement Reversal in Post-training",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2510.02665",
+    "title": "Self-Improvement in Multimodal Large Language Models: A Survey",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.25681",
+    "title": "Self-Improvement of Large Language Models: A Technical Overview and Future Outlook",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.02139",
+    "title": "Self-Improving Large Language Models via Progressive Experience Evolution",
+    "chapter": "记忆与经验积累",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.01612",
+    "title": "Self-Improving Transformers Overcome Easy-to-Hard and Length Generalization Challenges",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:omni-scientist/awesome-ai-scientist",
+    "title": "Awesome AI Scientist",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:zzatpku/agentfactory",
+    "title": "AgentFactory",
+    "chapter": "自我修改智能体与代码自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:e2b-dev/awesome-ai-agents",
+    "title": "Awesome AI Agents",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:openags/awesome-ai-scientist-papers",
+    "title": "Awesome AI Scientist Papers",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1703.05407",
+    "title": "Intrinsic motivation and automatic curricula via asymmetric self-play",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2510.23045",
+    "title": "A Survey of AI Scientists",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2408.01072",
+    "title": "A Survey on Self-play Methods in Reinforcement Learning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.01372",
+    "title": "AI Scientists Fail Without Strong Implementation Capability",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.05550",
+    "title": "AutoSOTA: An End-to-End Automated Research System for State-of-the-Art AI Model Discovery",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2508.14029",
+    "title": "Beyond Pass@1: Self-Play with Variational Problem Synthesis Sustains RLVR",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.28631",
+    "title": "Can AI Evaluate AI Scientists? A Benchmarking Study of Autonomous Research Generation Systems Using Automated Multi-Model Review",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2411.00816",
+    "title": "CycleResearcher: Improving Automated Research via Automated Review",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.14297",
+    "title": "Evaluating Sakana's AI Scientist: Bold Claims, Mixed Results, and a Promising Future?",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.09959",
+    "title": "G-Zero: Self-Play for Open-Ended Generation from Zero Data",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2511.04583",
+    "title": "Jr. AI Scientist and Its Risk Report: Autonomous Scientific Exploration from a Baseline Paper",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2509.07414",
+    "title": "Language Self-Play For Data-Free Training",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.14948",
+    "title": "Learning to Solve and Verify: A Self-Play Framework for Code and Test Generation",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.03441",
+    "title": "No Time Like the Present: Agentic Test-Time Training for LLM Agents",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.26587",
+    "title": "One Run Is Not an Idea: The Implementation Lottery in Automated Research",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.16727",
+    "title": "PopuLoRA: Co-Evolving LLM Populations for Reasoning Self-Play",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.23175",
+    "title": "Position: Correct Answer, Wrong Mechanism — When AI Scientists Defend General Claims Their Own Data Contradicts",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2512.18160",
+    "title": "Propose, Solve, Verify: Self-Play Through Formal Verification",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1909.13788",
+    "title": "Revisiting Self-Training for Neural Sequence Generation",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.31433",
+    "title": "SCOPE: Self-Play via Co-Evolving Policies for Open-Ended Tasks",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2504.19162",
+    "title": "SPC: Evolving Self-Play Critic via Adversarial Games for LLM Reasoning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2510.24684",
+    "title": "SPICE: Self-Play In Corpus Environments Improves Reasoning",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.00212",
+    "title": "STP: Self-play LLM Theorem Provers with Iterative Conjecturing and Proving",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2411.00062",
+    "title": "Scalable Reinforcement Post-Training Beyond Static Human Prompts: Evolving Alignment via Asymmetric Self-Play",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.10246",
+    "title": "SciIntegrity-Bench: A Benchmark for Evaluating Academic Integrity in AI Scientist Systems",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.20347",
+    "title": "SeRL: Self-Play Reinforcement Learning for Large Language Models with Limited Data",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.02218",
+    "title": "Self-Play Only Evolves When Self-Synthetic Pipeline Ensures Learnable Information Gain",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2405.00675",
+    "title": "Self-Play Preference Optimization for Language Model Alignment",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2406.13542",
+    "title": "Self-play with Execution Feedback: Improving Instruction-following Capabilities of Large Language Models",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2404.10642",
+    "title": "Self-playing Adversarial Language Game Enhances LLM Reasoning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.22529",
+    "title": "Skill Self-Play: Pushing the Frontier of LLM Capability with Co-Evolving Skills",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.22217",
+    "title": "Survive or Collapse: The Asymmetric Roles of Data Gating and Reward Grounding in Self-Play RL",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:lobehub/awesome-rsi",
+    "title": "LobeHub Awesome RSI",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:cherish0925/beforersi",
+    "title": "BeforeRSI",
+    "chapter": "自我修改智能体与代码自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1811.11682",
+    "title": "Experience replay for continual learning",
+    "chapter": "记忆与经验积累",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1706.08840",
+    "title": "Gradient episodic memory for continual learning",
+    "chapter": "记忆与经验积累",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2602.10503",
+    "title": "Towards long-lived robots: Continual learning vla models via reinforcement fine-tuning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.03608",
+    "title": "Exploiting Verification-Generation Gap: Test-Time Reinforcement Learning with Confidence-Conditioned Verification",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2601.19897",
+    "title": "Self-Distillation Enables Continual Learning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:gloriaameng/awesome-agent-harness",
+    "title": "Awesome-Agent-Harness",
+    "chapter": "自我修改智能体与代码自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:anative-lab/evoagentx",
+    "title": "EvoAgentX / Evolution Algorithms",
+    "chapter": "提示词与工作流自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:pic-ai-robotic-chemistry/chemagents",
+    "title": "A Multiagent-Driven Robotic AI Chemist Enabling Autonomous Chemical Research On Demand",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:advancedphotonsource/calms",
+    "title": "Operating advanced scientific instruments with AI agents that learn on the job",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:trae1oung/posttrainbench0",
+    "title": "PostTrainBench⁰: Can LLM Agents Automate LLM Post-Training Without Gradients?",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:alibaba/atrex-kernel-agent",
+    "title": "Atrex Kernel Agent",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:dagroup-pku/researchboost-agent",
+    "title": "ResearchBoost-Agent × G-STAR",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:youngdubbydu/llm-agent-optimization",
+    "title": "Awesome LLM Agent Optimization",
+    "chapter": "记忆与经验积累",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:kevincl16/awesome-longitudinal-ai-agents",
+    "title": "Awesome Longitudinal AI Agents",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:vicfei/awesome-agentic-ml",
+    "title": "awesome-agentic-ml",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1705.06366",
+    "title": "Automatic goal generation for reinforcement learning agents",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2401.12963",
+    "title": "Autort: Embodied foundation models for large scale orchestration of robotic agents",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1909.07528",
+    "title": "Emergent tool use from multi-agent autocurricula",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.11951",
+    "title": "From reaction to anticipation: Proactive failure recovery through agentic task graph for robotic manipulation",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2404.14394",
+    "title": "A Multimodal Automated Interpretability Agent",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2507.02554",
+    "title": "AI Research Agents for Machine Learning: Search, Exploration, and Generalization in MLE-bench",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2609.11975",
+    "title": "AI-Research Agents in the Wild. From GitHub and arXiv to Regularities and Gaps",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.14455",
+    "title": "AIBuildAI: An AI Agent for Automatically Building AI Models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2501.04227",
+    "title": "Agent Laboratory: Using LLM Agents as Research Assistants",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.18292",
+    "title": "Agent-World: Scaling Real-World Environment Synthesis for Evolving General Agent Intelligence",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2406.12708",
+    "title": "AgentReview: Exploring Peer Review Dynamics with LLM Agents",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2503.18102",
+    "title": "AgentRxiv: Towards Collaborative Autonomous Research",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.07984",
+    "title": "Agentic Neural Architecture Search",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2602.22425",
+    "title": "ArchAgent: Agentic AI-driven Computer Architecture Discovery",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2510.21652",
+    "title": "AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2509.07506",
+    "title": "Astra: A Multi-Agent System for GPU Kernel Performance Optimization",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.20424",
+    "title": "AutoKaggle: A Multi-Agent Framework for Autonomous Data Science Competitions",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.02958",
+    "title": "AutoML-Agent: A Multi-Agent LLM Framework for Full-Pipeline AutoML",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.10974",
+    "title": "AutoMind: Adaptive Knowledgeable Agent for Automated Data Science",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.09858",
+    "title": "Automated Hypothesis Validation with Agentic Sequential Falsifications",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2511.20693",
+    "title": "A²Flow: Automating Agentic Workflow Generation via Self-Adaptive Abstraction Operators",
+    "chapter": "提示词与工作流自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2510.15624",
+    "title": "Build Your Personalized Research Group: A Multiagent Framework for Continual and Interactive Science Automation",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.20518",
+    "title": "CANN Bench: Benchmarking Agent Generated Kernels against Real NPU and Algorithmic Limits",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2409.11363",
+    "title": "CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2602.24286",
+    "title": "CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.04261",
+    "title": "Can Generalist Agents Automate Data Curation?",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.10299",
+    "title": "Co-Evolution in Agentic Systems: Toward Self-Directed Evolution Beyond Human Design",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2609.26261",
+    "title": "Coding Agents are Strong Prompt Optimizers",
+    "chapter": "提示词与工作流自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2511.01884",
+    "title": "CudaForge: An Agent Framework with Hardware Feedback for CUDA Kernel Optimization",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.18679",
+    "title": "Data Interpreter: An LLM Agent For Data Science",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2602.16928",
+    "title": "Discovering Multiagent Learning Algorithms with Large Language Models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.10113",
+    "title": "Dynamic Agent Skills: A Lifecycle Survey and Taxonomy of Evolving Skill Libraries",
+    "chapter": "工具创造与环境交互",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.07196",
+    "title": "EMAS: Stabilizing Multi-Agent System Evolution through Evidence-Guided Revision",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.01236",
+    "title": "Eliciting Language Model Behaviors with Investigator Agents",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.18703",
+    "title": "EnvFactory: Scaling Tool-Use Agents via Executable Environments Synthesis and Robust RL",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2601.05808",
+    "title": "EnvScaler: Scaling Tool-Interactive Environments for LLM Agent via Programmatic Synthesis",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.14312",
+    "title": "Envs-FORGE: Frontier-Optimized Reward-Grounded Environment Synthesis for Agent RL",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2507.02825",
+    "title": "Establishing Best Practices for Building Rigorous Agentic Benchmarks",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2511.15534",
+    "title": "Exploring the use of AI authors and reviewers at Agents4Science",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2510.10472",
+    "title": "FML-bench: Benchmarking Machine Learning Agents for Scientific Research",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2504.15257",
+    "title": "FlowReasoner: Reinforcing Query-Level Meta-Agents",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.19724",
+    "title": "From Reproduction to Replication: Evaluating Research Agents with Progressive Code Masking",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.13874",
+    "title": "GEAR: Genetic AutoResearch for Agentic Code Evolution",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2507.23194",
+    "title": "Geak: Introducing Triton Kernel AI Agent & Evaluation Benchmarks",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.08960",
+    "title": "Hardening Agent Benchmarks with Adversarial Hacker-Fixer Loops",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.22330",
+    "title": "Hypothesis-Driven Skill Optimization for LLM Agents",
+    "chapter": "工具创造与环境交互",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.20468",
+    "title": "InferenceBench: A Benchmark for Open-Ended LLM Inference Optimization by AI Agents",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2510.27598",
+    "title": "InnovatorBench: Evaluating Agents' Ability to Conduct Innovative LLM Research",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.16938",
+    "title": "InternAgent: When Agent Becomes the Scientist – Building Closed-Loop System from Hypothesis to Verification",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.02611",
+    "title": "KernelBrain: Coarse-to-Fine, Budget-Aware Search for Agentic GPU Kernel Optimization",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2512.23236",
+    "title": "KernelEvolve: Scaling Agentic Kernel Coding for Heterogeneous AI Accelerators at Meta",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2507.20534",
+    "title": "Kimi K2: Open Agentic Intelligence",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2411.03562",
+    "title": "Kolb-Based Experiential Learning for Generalist Agents with Human-Level Kaggle Data Science Performance",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.17335",
+    "title": "LMR-BENCH: Evaluating LLM Agent's Ability on Reproducing Language Modeling Research",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2508.02744",
+    "title": "Large Language Model-based Data Science Agent: A Survey",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.12469",
+    "title": "Levels of Autonomy for AI Agents",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.01995",
+    "title": "Long-Horizon Autonomous Architecture Research with a Language-Model Agent: A Behavioural Case Study",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2401.04259",
+    "title": "MARG: Multi-Agent Review Generation for Scientific Papers",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.14996",
+    "title": "MAS-ZERO: Designing Multi-Agent Systems with Zero Supervision",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.23723",
+    "title": "ML-Agent: Reinforcing LLM Agents for Autonomous Machine Learning Engineering",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.07782",
+    "title": "MLE-Dojo: Interactive Environments for Empowering LLM Agents in Machine Learning Engineering",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.15692",
+    "title": "MLE-STAR: Machine Learning Engineering Agent via Search and Targeted Refinement",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2510.07307",
+    "title": "MLE-Smith: Scaling MLE Tasks with Automated Multi-Agent Pipeline",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.14499",
+    "title": "MLGym: A New Framework and Benchmark for Advancing AI Research Agents",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.19955",
+    "title": "MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2408.14033",
+    "title": "MLR-Copilot: Autonomous Machine Learning Research based on Large Language Models Agents",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2504.09702",
+    "title": "MLRC-Bench: Can Language Agents Solve Machine Learning Research Challenges?",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2510.23595",
+    "title": "Multi-Agent Evolve: LLM Self-Improve through Co-evolution",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2501.05707",
+    "title": "Multiagent Finetuning: Self Improvement with Diverse Reasoning Chains",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.24530",
+    "title": "NatureBench: Can Coding Agents Match the Published SOTA of Nature-Family Papers?",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.09915",
+    "title": "Position: Academic Conferences are Potentially Facing Denominator Gaming Caused by Fully Automated Scientific Agents",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2609.28850",
+    "title": "RECLAIM: Can Agents Reproduce the Claims of Machine Learning Papers?",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2404.07738",
+    "title": "ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2406.10291",
+    "title": "ResearchArena: Benchmarking LLMs' Ability to Collect and Organize Information as Research Agents",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.02964",
+    "title": "Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.03544",
+    "title": "SAGE: A Quantitative Evaluation of Socialized Evolution in Agent Ecosystems",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2508.02085",
+    "title": "SE-Agent: Self-Evolution Trajectory Optimization in Multi-Step Reasoning with LLM-Based Agents",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.15740",
+    "title": "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2504.21798",
+    "title": "SWE-smith: Scaling Data for Software Engineering Agents",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2602.06820",
+    "title": "ScaleEnv: Scaling Environment Synthesis from Scratch for Generalist Interactive Tool-Use Agent Training",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2504.00255",
+    "title": "SciReplicate-Bench: Benchmarking LLMs in Agent-driven Algorithmic Reproduction from Research Papers",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.05080",
+    "title": "ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.01716",
+    "title": "Self-Challenging Language Model Agents",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2504.07079",
+    "title": "SkillWeaver: Web Agents can Self-Improve by Discovering and Honing Skills",
+    "chapter": "工具创造与环境交互",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2509.24726",
+    "title": "Socratic-Zero: Bootstrapping Reasoning via Data-Free Agent Co-evolution",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.26064",
+    "title": "The Age of AI Agents Demands A New Scientific Paradigm To Sustain Trustworthy Science",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:chchenhui/fabscore",
+    "title": "FabScore: Fine-Grained Evaluation of Fabrications in Automated AI Research",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:alejandroll10/zeropaper",
+    "title": "ZeroPaper: An Autonomous Research System",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:apple-aiml-research/ml-rsi-inference-bench",
+    "title": "Apple RSI-Inference Bench",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:infinigence/apxinf",
+    "title": "EngineTailor",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:humanityslastsystem/hls",
+    "title": "Humanity’s Last System",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:jcaip/sglang-fork",
+    "title": "InferenceForge",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:open-agent-infra/rsinfer",
+    "title": "RSInfer",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:skydiscover-ai/jitengine",
+    "title": "SkySynth / JITEngine",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:eigenformai/habitat",
+    "title": "Habitat",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:liubendou/harness-distill",
+    "title": "HarnessDistill",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:mnemoverse/mcp-memory-server",
+    "title": "Mnemoverse Memory",
+    "chapter": "记忆与经验积累",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:openamer/openamer",
+    "title": "OpenAmer",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:openai/frontier-evals",
+    "title": "PaperBench",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:metaevo-ai/harness-zero",
+    "title": "harness-zero",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:davebcn87/pi-autoresearch",
+    "title": "Pi Autoresearch",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:benchflow-ai/skillsbench",
+    "title": "SkillsBench",
+    "chapter": "工具创造与环境交互",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:sierra-research/tau-bench",
+    "title": "tau-bench",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:tsinghuac3i/awesome-rl-for-lrms",
+    "title": "Awesome-RL-for-LRMs",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:gyoukchu/j-zero",
+    "title": "J-Zero",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:tansey-lab/batchie",
+    "title": "A Bayesian active learning platform for scalable combination drug screens",
+    "chapter": "工具创造与环境交互",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:zhang21mit/crest",
+    "title": "A multimodal robotic platform for multi-element electrocatalyst discovery",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:velikov-mihail/ai-powered-scholarship",
+    "title": "AI-Powered (Finance) Scholarship",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:jsunn-y/alde",
+    "title": "Active learning-assisted directed evolution",
+    "chapter": "工具创造与环境交互",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:abolhasanilab/alphaflow",
+    "title": "AlphaFlow: autonomous discovery and optimization of multi-step chemistry using a self-driven fluidic lab guided by reinforcement learning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:ipads-x/autodna",
+    "title": "An AI-native experimental laboratory for autonomous biomolecular operations",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:metaeconomics/aidataeditorworkflow",
+    "title": "An LLM Workflow That Reproduces, Improves, and Extends Published Economics Research",
+    "chapter": "提示词与工作流自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:ur-whitelab/chemcrow-public",
+    "title": "Augmenting large language models with chemistry tools",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:jensenlab/bacterai",
+    "title": "BacterAI maps microbial metabolism without prior knowledge",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:croningp/chem_oracle",
+    "title": "Digitizing chemical discovery with a Bayesian explorer for interpreting reactivity data",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:socialcatalystlab/ape-papers",
+    "title": "Evaluating the first 1,000 APE papers",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:bowenli-lab/lumi-lab",
+    "title": "LUMI-lab: A foundation model-driven autonomous platform enabling discovery of ionizable lipid designs for mRNA delivery",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:ac-rad/organa",
+    "title": "ORGANA: A robotic assistant for automated chemistry experimentation and characterization",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:kusnenist/cameo_ncomm",
+    "title": "On-the-fly closed-loop materials discovery via Bayesian active learning",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:kist-csrc/spaceship",
+    "title": "SPACESHIP: Autonomous Mapping of Hardware-Dependent Synthesizable Space in Solution-Phase Gold Nanomaterials",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:thuonelab/sr-llm",
+    "title": "SR-LLM: An incremental symbolic regression framework driven by LLM-based retrieval-augmented generation",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:google-deepmind/alphageometry",
+    "title": "Solving olympiad geometry without human demonstrations",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:intologyai/zochi",
+    "title": "Zochi Technical Report",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:infermatrixlab/inferrsi",
+    "title": "InferRSI",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:openrsi-foundation/openrsi-index",
+    "title": "OpenRSI Index / RSI-Harness",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:sgl-project/sglang-omni",
+    "title": "OpenRSI × SGLang-Omni",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:hibayesian/awesome-automl-papers",
+    "title": "Awesome AutoML Papers",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:l4rp7/ns-rsi",
+    "title": "NS-RSI",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:sunghunkwag/rsi-bench",
+    "title": "RSI-Bench",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:sakanaai/ale-bench",
+    "title": "ALE-Bench",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:stonybrooknlp/appworld",
+    "title": "AppWorld",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:mutable-state-inc/autoresearch-at-home",
+    "title": "Autoresearch at Home",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:webfuse-com/awesome-autoresearch",
+    "title": "Awesome Autoresearch",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:wannabeyourfriend/awesome-harness-evolution",
+    "title": "Awesome Harness Evolution",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:uditgoenka/autoresearch",
+    "title": "Claude Autoresearch",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:leo-lilinxiao/codex-autoresearch",
+    "title": "Codex Autoresearch",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:scaleapi/mcp-atlas",
+    "title": "MCP-Atlas",
+    "chapter": "工具创造与环境交互",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:fucheng1245/rsi-observatory",
+    "title": "RSI Observatory",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:junjunjunbong/research-loop",
+    "title": "Research Loop",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:yuchong-w/sip_bench",
+    "title": "SIP-Bench",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:harbor-framework/terminal-bench",
+    "title": "Terminal-Bench",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:seeleai/thoth",
+    "title": "Thoth",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:jmilinovich/goal-md",
+    "title": "goal.md",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:lee1003-lee/awesome-rsi-research",
+    "title": "Lee1003-lee/Awesome-RSI-Research",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:vicfei/awesome-weight-editing",
+    "title": "awesome-weight-editing",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:cocacola-lab/awesome-embodied-rsi",
+    "title": "cocacola-lab/awesome-embodied-rsi",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "gh:fendouai/awesome-rsi-zh",
+    "title": "fendouai/awesome-rsi-zh",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2403.03954",
+    "title": "3d diffusion policy: Generalizable visuomotor policy learning via simple 3d representations",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2405.14093",
+    "title": "A survey on vision--language--action models for embodied ai",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2602.01067",
+    "title": "A systematic study of data modalities and strategies for co-training large behavior models for robot manipulation",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2512.23541",
+    "title": "Act2goal: From world model to general goal-conditioned policy",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2509.22195",
+    "title": "Actions as language: Fine-tuning vlms into vlas without catastrophic forgetting",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.09486",
+    "title": "Actsafe: Active exploration with safety constraints for reinforcement learning",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2503.06669",
+    "title": "Agibot world colosseo: A large-scale manipulation platform for scalable and intelligent embodied systems",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2401.17583",
+    "title": "Agile but safe: Learning collision-free high-speed legged locomotion",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.00371",
+    "title": "Aha: A vision-language-model for detecting and reasoning over failures in robotic manipulation",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2503.24278",
+    "title": "Autoeval: Autonomous evaluation of generalist robot manipulation policies in the real world",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2407.20635",
+    "title": "Autonomous improvement of instruction following skills via foundation models",
+    "chapter": "工具创造与环境交互",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2503.05652",
+    "title": "Behavior robot suite: Streamlining real-world whole-body manipulation for everyday household activities",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.24018",
+    "title": "Betting for Sim-to-Real Performance Evaluation",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2308.12952",
+    "title": "Bridgedata v2: A dataset for robot learning at scale",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2303.05479",
+    "title": "Cal-ql: Calibrated offline rl pre-training for efficient online fine-tuning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2112.03227",
+    "title": "Calvin: A benchmark for language-conditioned policy learning for long-horizon robot manipulation tasks",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2503.08558",
+    "title": "Can we detect failures without failure data? uncertainty-aware runtime failure detection for imitation learning policies",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2209.07753",
+    "title": "Code as policies: Language model programs for embodied control",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.05450",
+    "title": "Conrft: A reinforced fine-tuning method for vla models via consistency policy",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1705.10528",
+    "title": "Constrained policy optimization",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2409.20568",
+    "title": "Continuously improving mobile manipulation with autonomous real-world rl",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2406.13636",
+    "title": "Contrast sets for evaluating language-guided robot policies",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.16211",
+    "title": "Controlvla: Few-shot object-centric adaptation for pre-trained vision-language-action models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.19121",
+    "title": "Cupid: Curating data your robot loves with influence functions",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2509.01657",
+    "title": "Data retrieval with importance weights for few-shot imitation learning",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2206.14176",
+    "title": "Daydreamer: World models for physical robot learning",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1706.03741",
+    "title": "Deep reinforcement learning from human preferences",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2209.13085",
+    "title": "Defining and characterizing reward gaming",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.16932",
+    "title": "Demogen: Synthetic demonstration generation for data-efficient visuomotor policy learning",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.17768",
+    "title": "Diffusion meets dagger: Supercharging eye-in-hand imitation learning",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2303.04137",
+    "title": "Diffusion policy: Visuomotor policy learning via action diffusion",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2508.03645",
+    "title": "Diwa: Diffusion policy adaptation with world models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2204.01691",
+    "title": "Do as i can, not as i say: Grounding language in robotic affordances",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1703.06907",
+    "title": "Domain randomization for transferring deep neural networks from simulation to the real world",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2403.12945",
+    "title": "Droid: A large-scale in-the-wild robot manipulation dataset",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2403.05110",
+    "title": "Efficient data collection for robotic manipulation via compositional generalization",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2302.02948",
+    "title": "Efficient online reinforcement learning with offline data",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.07607",
+    "title": "Egoverse: An egocentric human dataset for robot learning from around the world",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2509.17750",
+    "title": "EigenSafe: A Spectral Framework for Learning-Based Probabilistic Safety Assessment",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2012.02096",
+    "title": "Emergent complexity and zero-shot transfer via unsupervised environment design",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2412.10349",
+    "title": "Ensuring force safety in vision-guided robotic manipulation via implicit tactile calibration",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2405.05941",
+    "title": "Evaluating real-world robot manipulation policies in simulation",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2405.14712",
+    "title": "Evolution and learning in differentiable robots",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2406.02983",
+    "title": "FREA: Feasibility-guided generation of safety-critical scenarios with reasonable adversariality",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2509.01746",
+    "title": "Fail2progress: Learning from real-world robot failures with stein variational inference",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.15395",
+    "title": "Foundation models in robotics: A comprehensive review of methods, models, datasets, challenges and future research directions",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.01828",
+    "title": "From foresight to forethought: Vlm-in-the-loop policy steering via latent alignment",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2509.19597",
+    "title": "From space to time: Enabling adaptive safety with learned value functions via disturbance recasting",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2508.19172",
+    "title": "From tabula rasa to emergent abilities: Discovering robot skills via real-world unsupervised quality-diversity",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2405.00846",
+    "title": "Gameplay filters: Robust zero-shot safety through adversarial imagination",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2509.19958",
+    "title": "Generalist robot manipulation beyond action labeled data",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.00935",
+    "title": "Generalizing safety beyond collision-avoidance via latent-space reachability analysis",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.25459",
+    "title": "Gs-playground: A high-throughput photorealistic simulator for vision-informed robot learning",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2508.01539",
+    "title": "Halo: Human preference aligned offline reward learning for robot navigation",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2403.10506",
+    "title": "Humanoidbench: Simulated humanoid benchmark for whole-body locomotion and manipulation",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2311.02198",
+    "title": "Imitation bootstrapped reinforcement learning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2207.05608",
+    "title": "Inner monologue: Embodied reasoning through planning with language models",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.08546",
+    "title": "Interactive world simulator for robot policy training and evaluation",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1711.02827",
+    "title": "Inverse reward design",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2503.10966",
+    "title": "Is your imitation learning policy better than mine? policy comparison with near-optimal stopping",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.25788",
+    "title": "KinDER: A Physical Reasoning Benchmark for Robot Learning and Planning",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.12084",
+    "title": "Learning What Matters: Adaptive Information-Theoretic Objectives for Robot Exploration",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2602.10111",
+    "title": "Learning agile quadrotor flight in the real world",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2404.02887",
+    "title": "Learning deployable locomotion control via differentiable simulation",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2304.13705",
+    "title": "Learning fine-grained bimanual manipulation with low-cost hardware",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1903.01973",
+    "title": "Learning latent plans from play",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.11450",
+    "title": "Learning to learn faster from human feedback with language model predictive control",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1611.03824",
+    "title": "Learning to learn without gradient descent by gradient descent",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.09163",
+    "title": "Learning to walk from three minutes of real-world data with semi-structured dynamics models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2002.08550",
+    "title": "Learning to walk in the real world with minimal human effort",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2602.22818",
+    "title": "Lerobot: An open-source library for end-to-end robot learning",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1912.01588",
+    "title": "Leveraging procedural generation to benchmark reinforcement learning",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2306.03310",
+    "title": "Libero: Benchmarking knowledge transfer for lifelong robot learning",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2306.00958",
+    "title": "Liv: Language-image representations and rewards for robotic control",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.09698",
+    "title": "Manipbench: Benchmarking vision-language models for low-level robot manipulation",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2302.04659",
+    "title": "Maniskill2: A unified benchmark for generalizable manipulation skills",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2504.16923",
+    "title": "Meta-learning online dynamics model adaptation in off-road autonomous driving",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.19693",
+    "title": "Miles: Making imitation learning easy with self-supervision",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2310.17596",
+    "title": "Mimicgen: A data generation system for scalable robot learning using human demonstrations",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1703.03400",
+    "title": "Model-agnostic meta-learning for fast adaptation of deep networks",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2405.12213",
+    "title": "Octo: An open-source generalist robot policy",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.11479",
+    "title": "Offline Policy Evaluation for Manipulation Policies via Discounted Liveness Formulation",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2306.13649",
+    "title": "On-policy distillation of language models: Learning from self-generated mistakes",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.31993",
+    "title": "OopsieVerse: A Safety Benchmark with Damage-Aware Simulation for Robot Manipulation",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2406.09246",
+    "title": "Openvla: An open-source vision-language-action model",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.00490",
+    "title": "Optimal interactive learning on the job via facility location planning",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1612.00796",
+    "title": "Overcoming catastrophic forgetting in neural networks",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2403.13297",
+    "title": "POLICEd RL: Learning closed-loop robot control policies with provable satisfaction of hard constraints",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2512.16881",
+    "title": "Polaris: Scalable real-to-sim evaluations for generalist robot policies",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.21845",
+    "title": "Precise and dexterous robotic manipulation via human-in-the-loop reinforcement learning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2010.03934",
+    "title": "Prioritized level replay",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2411.17764",
+    "title": "Progressor: A perceptually guided reward estimator with self-supervised online refinement",
+    "chapter": "工具创造与环境交互",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.19432",
+    "title": "Pushing the limits of cross-embodiment learning for manipulation and navigation",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2510.08547",
+    "title": "R2rgen: Real-to-real 3d data generation for spatially generalized manipulation",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2203.12601",
+    "title": "R3m: A universal visual representation for robot manipulation",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.11564",
+    "title": "RIO: Flexible Real-Time Robot I/O for Cross-Embodiment Robot Learning",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2408.14037",
+    "title": "Re-mix: Optimizing data mixtures for large scale imitation learning",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.17300",
+    "title": "ReSteer: Quantifying and Refining the Steerability of Multitask Robot Policies",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.10547",
+    "title": "Real-time out-of-distribution failure prevention via multi-modal reasoning",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.09601",
+    "title": "Real2render2real: Scaling robot data without dynamics simulation or robot hardware",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2010.15920",
+    "title": "Recovery rl: Safe reinforcement learning with learned recovery zones",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2405.12424",
+    "title": "Rethinking robustness assessment: Adversarial attacks on learning-based quadrupedal locomotion controllers",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.10911",
+    "title": "Rewind: Language-guided rewards teach robot policies without new demonstrations",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2508.02062",
+    "title": "Ricl: Adding in-context adaptability to pre-trained vision-language-action models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1909.12271",
+    "title": "Rlbench: The robot learning benchmark & learning environment",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2412.09858",
+    "title": "Rldg: Robotic generalist policy distillation via reinforcement learning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2107.04034",
+    "title": "Rma: Rapid motor adaptation for legged robots",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2406.02523",
+    "title": "RoboCasa: Large-scale simulation of household tasks for generalist robots",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.18123",
+    "title": "Roboarena: Distributed real-world evaluation of generalist robot policies",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2509.08820",
+    "title": "Robochemist: Long-horizon and safety-compliant robotic chemical experimentation",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.15487",
+    "title": "Roboexp: Action-conditioned scene graph via interactive exploration for robotic manipulation",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2311.01455",
+    "title": "Robogen: Towards unleashing infinite data for automated robot learning via generative simulation",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.09860",
+    "title": "Robolab: A high-fidelity simulation benchmark for analysis of task generalist policies",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.02115",
+    "title": "Robometer: Scaling general-purpose robotic reward models via trajectory comparisons",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2412.13877",
+    "title": "Robomind: Benchmark on multi-embodiment intelligence normative data for robot manipulation",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1910.11215",
+    "title": "Robonet: Large-scale multi-robot learning",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2601.00675",
+    "title": "Roboreward: General-purpose vision-language reward models for robotics",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.08623",
+    "title": "Robot data curation with mutual information estimators",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2412.01770",
+    "title": "Robot learning with super-linear scaling",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2508.12252",
+    "title": "Robot trains robot: Automatic real-world policy adaptation and learning for humanoids",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.22986",
+    "title": "Robots That Know What to Ask: Recovering Misaligned Rewards through Targeted Explanations",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1407.3501",
+    "title": "Robots that can adapt like animals",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.18088",
+    "title": "Robotwin 2.0: A scalable data generator and benchmark with strong domain randomization for robust bimanual robotic manipulation",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2504.13059",
+    "title": "Robotwin: Dual-arm robot benchmark with generative digital twins",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2512.02729",
+    "title": "Robowheel: A data engine from real-world human demonstrations for cross-embodiment robotic learning",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2212.06817",
+    "title": "Rt-1: Robotics transformer for real-world control at scale",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2307.15818",
+    "title": "Rt-2: Vision-language-action models transfer web knowledge to robotic control",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1806.10293",
+    "title": "Scalable deep reinforcement learning for vision-based robotic manipulation",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2602.08167",
+    "title": "Self-Supervised Bootstrapping of Action-Predictive Embodied Reasoning",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2401.16013",
+    "title": "Serl: A software suite for sample-efficient robotic reinforcement learning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.01865",
+    "title": "Set-Supervised Diffusion Policy: Learning Action-Chunking Diffusion through Corrections",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2508.06426",
+    "title": "Shortcut learning in generalist robot policies: The role of dataset diversity and fragmentation",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.20396",
+    "title": "Sim-to-real reinforcement learning for vision-based dexterous manipulation on humanoids",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1710.06537",
+    "title": "Sim-to-real transfer of robotic control with dynamics randomization",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.15759",
+    "title": "Simulation distillation: Pretraining world models in simulation for rapid real-world adaptation",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2411.01813",
+    "title": "So you think you can scale up autonomous robot data collection?",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.01195",
+    "title": "TAIL-Safe: Task-Agnostic Safety Monitoring for Imitation Learning Policies",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2310.16828",
+    "title": "Td-mpc2: Scalable, robust world models for continuous control",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.08191",
+    "title": "The colosseum: A benchmark for evaluating generalization for robotic manipulation",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2609.03927",
+    "title": "Toward Unified Robot Learning: Bridging Representation, Vision-Language-Action, and World Models",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2508.05634",
+    "title": "Towards generalizable safety in crowd navigation via conformal uncertainty handling",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2405.10315",
+    "title": "Transic: Sim-to-real policy transfer by learning from online correction",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.02523",
+    "title": "Tune to learn: How controller gains shape robot policy learning",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2602.07837",
+    "title": "USER: A unified and extensible system for online real-world policy learning in embodied AI",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.00779",
+    "title": "Uncertainty-aware latent safety filters for avoiding out-of-distribution failures",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2411.14499",
+    "title": "Understanding world or predicting future? a comprehensive survey of world models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.10329",
+    "title": "Universal manipulation interface: In-the-wild robot teaching without in-the-wild robots",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.04640",
+    "title": "Unpacking failure modes of generative policies: Runtime monitoring of consistency and progress",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2210.00030",
+    "title": "Vip: Towards universal visual reward and representation via value-implicit pre-training",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.23001",
+    "title": "Vision-Language-Action in Robotics: A Survey of Datasets, Benchmarks, and Data Engines",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2303.07280",
+    "title": "Vision-language models as success detectors",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.18247",
+    "title": "Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2307.05973",
+    "title": "Voxposer: Composable 3d value maps for robotic manipulation with language models",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2108.03298",
+    "title": "What matters in learning from offline human demonstrations for robot manipulation",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.05172",
+    "title": "When Life Gives You BC, Make Q-functions: Extracting Q-values from Behavior Cloning for On-Robot Reinforcement Learning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2403.12910",
+    "title": "Yell at your robot: Improving on-the-fly from language corrections",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.09789",
+    "title": "Zero-Shot Sim-to-Real Robot Learning: A Dexterous Manipulation Study on Reactive Catching",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.12954",
+    "title": "A Note on Shumailov et al. (2024): 'AI Models Collapse When Trained on Recursively Generated Data'",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.07043",
+    "title": "A Tale of Tails: Model Collapse as a Change of Scaling Laws",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.18865",
+    "title": "A Theoretical Perspective: How to Prevent Model Collapse in Self-consuming Training Loops",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2504.14191",
+    "title": "AI Idea Bench 2025: AI Research Idea Generation Benchmark",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.03338",
+    "title": "AI Researchers' Views on Automating AI R&D and Intelligence Explosions",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.18661",
+    "title": "AI for Auto-Research: Roadmap & User Guide",
+    "chapter": "工具创造与环境交互",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2305.17493",
+    "title": "AI models collapse when trained on recursively generated data (arXiv version: The Curse of Recursion: Training on Generated Data Makes Models Forget)",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.13940",
+    "title": "AI-Assisted Peer Review at Scale: The AAAI-26 AI Review Pilot",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.18705",
+    "title": "AI-Researcher: Autonomous Scientific Innovation",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2507.01903",
+    "title": "AI4Research: A Survey of Artificial Intelligence for Scientific Research",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.29640",
+    "title": "ASI-Evolve: AI Accelerates AI",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2602.20133",
+    "title": "AdaEvolve: Adaptive LLM Driven Zeroth-Order Optimization",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.24177",
+    "title": "Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy",
+    "chapter": "提示词与工作流自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2507.15887",
+    "title": "AlgoTune: Can Language Models Speed Up General-Purpose Numerical Programs?",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.16487",
+    "title": "All That Glitters is Not Novel: Plagiarism in AI Generated Research",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.01462",
+    "title": "An Enigma of Artificial Reason: Investigating the Production-Evaluation Gap in Large Reasoning Models",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2302.11014",
+    "title": "An Updated Assessment of Reinforcement Learning for Macro Placement",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2412.01708",
+    "title": "Are We There Yet? Revealing the Risks of Utilizing Large Language Models in Scholarly Peer Review",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.16286",
+    "title": "Auditing Sabotage Bench: Detecting and Fixing Research Sabotage in ML Codebases",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2503.10965",
+    "title": "Auditing language models for hidden objectives",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2407.08351",
+    "title": "AutoBencher: Towards Declarative Benchmark Construction",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2306.08107",
+    "title": "AutoML in the Age of Large Language Models: Current Challenges, Future Opportunities and Risks",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.20662",
+    "title": "AutoReproduce: Automatic AI Experiment Reproduction with Paper Lineage",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.23204",
+    "title": "AutoResearch AI: Towards AI-Powered Research Automation for Scientific Discovery",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.20025",
+    "title": "AutoResearchClaw: Self-Reinforcing Autonomous Research with Human-AI Collaboration",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2406.10252",
+    "title": "AutoSurvey: Large Language Models Can Automatically Write Surveys",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2507.05687",
+    "title": "AutoTriton: Automatic Triton Programming with Reinforcement Learning in LLMs",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.06390",
+    "title": "Automated alignment is harder than you think",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.13928",
+    "title": "Automatically Interpreting Millions of Features in Large Language Models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2404.17605",
+    "title": "Autonomous LLM-driven research from data to human-verifiable research papers",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2412.17256",
+    "title": "B-STaR: Monitoring and Balancing Exploration and Exploitation in Self-Taught Reasoners",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2510.06189",
+    "title": "Barbarians at the Gate: How AI is Upending Systems Research",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2504.15416",
+    "title": "Bare Minimum Mitigations for Autonomous AI Development",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2609.05947",
+    "title": "Beyond Final Decisions: A Process-Centric Benchmark for Transparent AI-Assisted Peer Review",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2406.07515",
+    "title": "Beyond Model Collapse: Scaling Up with Synthesized Data Requires Verification",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2406.09760",
+    "title": "Bootstrapping Language Models with DPO Implicit Rewards",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.14118",
+    "title": "Budgeted Subset Refinement for Execution-Aware LLM Research Ideation",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2511.09904",
+    "title": "CTRL-ALT-DECEIT: Sabotage Evaluations for Automated AI R&D",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2507.14111",
+    "title": "CUDA-L1: Improving CUDA Optimization via Contrastive Reinforcement Learning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2304.10970",
+    "title": "Can GPT-4 Perform Neural Architecture Search?",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2504.09737",
+    "title": "Can LLM feedback enhance review quality? A randomized study of 20K reviews at ICLR 2025",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2409.04109",
+    "title": "Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2507.21184",
+    "title": "Can Language Models Discover Scaling Laws?",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.21444",
+    "title": "Can Large Reasoning Models Self-Train?",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2310.01783",
+    "title": "Can large language models provide useful feedback on research papers? A large-scale empirical analysis",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.03136",
+    "title": "Co-Evolving LLM Coder and Unit Tester via Reinforcement Learning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2503.22708",
+    "title": "CodeScientist: End-to-End Semi-Automated Scientific Discovery with Code-based Experimentation",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.16713",
+    "title": "Collapse or Thrive? Perils and Promises of Synthetic Data in a Self-Generating World",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.04450",
+    "title": "CommBench: Can LLMs Write Correct and Efficient GPU Communication Code?",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2601.13761",
+    "title": "DARC: Decoupled Asymmetric Reasoning Curriculum for LLM Evolution",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2406.11794",
+    "title": "DataComp-LM: In search of the next generation of training sets for language models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2503.08569",
+    "title": "DeepReview: Improving LLM-based Paper Review with Human-like Deep Thinking Process",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2405.14333",
+    "title": "DeepSeek-Prover: Advancing Theorem Proving in LLMs through Large-Scale Synthetic Data",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.03300",
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.02502",
+    "title": "DemoPSD: Disagreement-Modulated Policy Self-Distillation",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.13295",
+    "title": "Demonstrating specification gaming in reasoning models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2210.05639",
+    "title": "Discovered Policy Optimisation",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.14555",
+    "title": "Discovering KV Cache Eviction Policies via LLM-Guided Program Evolution",
+    "chapter": "工具创造与环境交互",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2212.09251",
+    "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2007.08794",
+    "title": "Discovering Reinforcement Learning Algorithms",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.05828",
+    "title": "Discovering Temporally-Aware Reinforcement Learning Algorithms",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2407.01725",
+    "title": "DiscoveryBench: Towards Data-Driven Discovery with Large Language Models",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2504.13837",
+    "title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.24785",
+    "title": "EXP-Bench: Can AI Conduct AI Research Experiments?",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2212.14392",
+    "title": "Eliminating Meta Optimization Through Self-Referential Meta Learning",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2003.08536",
+    "title": "Enhanced POET: Open-Ended Reinforcement Learning through Unbounded Invention of Learning Challenges and their Solutions",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2412.17596",
+    "title": "Evaluating LLMs' Divergent Thinking Capabilities for Scientific Idea Generation with Minimal Context",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2510.03760",
+    "title": "EvoEngineer: Mastering Automated CUDA Kernel Code Evolution with Large Language Models",
+    "chapter": "自我修改智能体与代码自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2302.14838",
+    "title": "EvoPrompting: Language Models for Code-Level Neural Architecture Search",
+    "chapter": "提示词与工作流自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2609.29016",
+    "title": "EvoTreeNAD: Genealogy-Guided Evolution for LLM-Driven Neural Architecture Discovery",
+    "chapter": "工具创造与环境交互",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.29082",
+    "title": "Evolution Fine-Tuning: Learning to Discover Across 371 Optimization Tasks",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2511.19492",
+    "title": "Forecasting AI Time Horizon Under Compute Slowdowns",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2202.01344",
+    "title": "Formal Mathematics Statement Curriculum Learning",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.12683",
+    "title": "From AGI to ASI",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.13259",
+    "title": "From Automation to Autonomy: A Survey on Large Language Models in Scientific Discovery",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2602.10531",
+    "title": "From Collapse to Improvement: Statistical Perspectives on the Evolutionary Dynamics of Iterative Training on Contaminated Sources",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2412.04984",
+    "title": "Frontier Models are Capable of In-context Scheming",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2310.01361",
+    "title": "GenSim: Generating Robotic Simulation Tasks via Large Language Models",
+    "chapter": "具身与物理自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.30322",
+    "title": "Gram: Assessing sabotage propensities via automated alignment auditing",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2503.17354",
+    "title": "HCAST: Human-Calibrated Autonomy Software Tasks",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.16112",
+    "title": "Harmonizing AI Safety Thresholds",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2507.06185",
+    "title": "Hidden Prompts in Manuscripts Exploit AI-Assisted Peer Review",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.19156",
+    "title": "How Far Are We From True Auto-Research?",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.08660",
+    "title": "How Far Can Unsupervised RLVR Scale LLM Training?",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2412.14689",
+    "title": "How to Synthesize Text Data without Model Collapse?",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2409.14634",
+    "title": "Human-LLM Compound System for Scientific Ideation through Facet Recombination and Novelty Evaluation",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2504.16728",
+    "title": "IRIS: Interactive Research Ideation System for Accelerating Scientific Discovery",
+    "chapter": "自动化 AI 研发与科学发现",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2411.02429",
+    "title": "IdeaBench: Benchmarking Large Language Models for Research Idea Generation",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2602.21012",
+    "title": "International AI Safety Report 2026",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2404.01413",
+    "title": "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.19614",
+    "title": "Is Your Paper Being Reviewed by an LLM? Benchmarking AI Text Detection in Peer Review",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.01130",
+    "title": "Iterative Finetuning is Mostly Idempotent",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2404.19733",
+    "title": "Iterative Reasoning Preference Optimization",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2609.23264",
+    "title": "Judging a Review by its Cover: A Reliability Analysis of LLM-based Peer Review Evaluation Metrics",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2602.19128",
+    "title": "K-Search: LLM Kernel Generation via Co-Evolving Intrinsic World Model",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.16241",
+    "title": "KernelBench-Verified: Do LLM-Generated Kernels Actually Beat PyTorch?",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.10517",
+    "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2507.11948",
+    "title": "Kevin: Multi-Turn RL for Generating CUDA Kernels",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2501.12599",
+    "title": "Kimi k1.5: Scaling Reinforcement Learning with LLMs",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2412.14626",
+    "title": "LDC: Learning to Generate Research Idea with Dynamic Control",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2404.13076",
+    "title": "LLM Evaluators Recognize and Favor Their Own Generations",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2306.01102",
+    "title": "LLMatic: Neural Architecture Search via Large Language Models and Quality Diversity Optimization",
+    "chapter": "开放式探索与进化搜索",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2406.16253",
+    "title": "LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.11784",
+    "title": "Language Generation with Replay: A Learning-Theoretic View of Model Collapse",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.20249",
+    "title": "Language Modeling by Language Models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.03979",
+    "title": "Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories",
+    "chapter": "自我修改智能体与代码自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.15669",
+    "title": "Large Discovery Models: Empirically-grounded Model-Based Open-Ended Search",
+    "chapter": "开放式探索与进化搜索",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2502.11193",
+    "title": "Large Language Models Penetration in Scholarly Writing and Peer Review",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2311.16822",
+    "title": "Large Language Models Suffer From Their Own Output: An Analysis of the Self-Consuming Training Loop",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2411.10478",
+    "title": "Large Language Models for Constructing and Optimizing Machine Learning Workflows: A Survey",
+    "chapter": "提示词与工作流自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.13040",
+    "title": "Latent On-Policy Self-Distillation",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.17043",
+    "title": "Learning from Synthetic Data without Model Collapse in Iterative Instruction Tuning",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2601.15468",
+    "title": "Learning from Synthetic Data: Limitations of ERM",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2311.02462",
+    "title": "Levels of AGI for Operationalizing Progress on the Path to AGI",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.22026",
+    "title": "Literature-Grounded Novelty Assessment of Scientific Ideas",
+    "chapter": "开放式探索与进化搜索",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2307.09288",
+    "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.16499",
+    "title": "ML-Master: Towards AI-for-AI via Integration of Exploration and Reasoning",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.16616",
+    "title": "MLReplicate: Benchmarking Autonomous Research Systems for Machine Learning Reproducibility",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2601.21096",
+    "title": "Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with AlphaEvolve",
+    "chapter": "提示词与工作流自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2404.01268",
+    "title": "Mapping the Increasing Use of LLMs in Scientific Papers",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.03992",
+    "title": "Measuring AI R&D Automation",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2507.09089",
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "chapter": "记忆与经验积累",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2407.02524",
+    "title": "Meta Large Language Model Compiler: Foundation Models of Compiler Optimization",
+    "chapter": "提示词与工作流自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.07712",
+    "title": "Model Collapse Demystified: The Case of Regression",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2403.07183",
+    "title": "Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.20908",
+    "title": "Multi-turn RL with Structural and Performance Aware Rewards for CUDA Kernel Generation",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2406.11704",
+    "title": "Nemotron-4 340B Technical Report",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1611.01578",
+    "title": "Neural Architecture Search with Reinforcement Learning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.17219",
+    "title": "No Free Lunch: Rethinking Internal Feedback for LLM Reasoning",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.14255",
+    "title": "Nova: An Iterative Planning and Search Approach to Enhance Novelty and Diversity of LLM Generated Ideas",
+    "chapter": "开放式探索与进化搜索",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2405.15568",
+    "title": "OMNI-EPIC: Open-endedness via Models of human Notions of Interestingness with Environments Programmed in Code",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.08115",
+    "title": "On the Self-Verification Limitations of Large Language Models on Reasoning and Planning Tasks",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2310.00429",
+    "title": "On the Stability of Iterative Retraining of Generative Models on their own Data",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2412.11948",
+    "title": "OpenReviewer: A Specialized Large Language Model for Generating Critical Scientific Paper Reviews",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2609.25848",
+    "title": "Optimizing the Score, Losing Sight of the Task: Reward Hacking Across Weights, Selection, and Prompts",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.17379",
+    "title": "PTXBench: Benchmarking and Adapting LLMs for GPU Kernel Optimization with Architecture-specific PTX",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2504.17192",
+    "title": "Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2603.20450",
+    "title": "Policies Permitting LLM Use for Polishing Peer Reviews Are Currently Not Enforceable",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1711.09846",
+    "title": "Population Based Training of Neural Networks",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2503.03150",
+    "title": "Position: Model Collapse Does Not Mean What You Think",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2406.04268",
+    "title": "Position: Open-Endedness is Essential for Artificial Superhuman Intelligence",
+    "chapter": "开放式探索与进化搜索",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.00794",
+    "title": "Predicting Empirical AI Research Outcomes with Language Models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1411.2664",
+    "title": "Preserving Statistical Validity in Adaptive Data Analysis",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.11436",
+    "title": "Pride and Prejudice: LLM Amplifies Self-Bias in Self-Refinement",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2602.04942",
+    "title": "Privileged Information Distillation for Language Models",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.09228",
+    "title": "Privileged Solutions or Context-Induced Teacher Behavior? Dissecting On-Policy Self-Distillation",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2512.11183",
+    "title": "Progress over Points: Reframing LM Benchmarks Around Scientific Objectives",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.09739",
+    "title": "QuRating: Selecting High-Quality Data for Training Language Models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2505.24760",
+    "title": "REASONING GYM: Reasoning Environments for Reinforcement Learning with Verifiable Rewards",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2511.07317",
+    "title": "RLVE: Scaling Up Reinforcement Learning for Language Models with Adaptive Verifiable Environments",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.16822",
+    "title": "Rainbow Teaming: Open-Ended Generation of Diverse Adversarial Prompts",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2402.01145",
+    "title": "ReEvo: Large Language Models as Hyper-Heuristics with Reflective Evolution",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2507.10532",
+    "title": "Reasoning or Memorization? Unreliable Results of Reinforcement Learning Due to Data Contamination",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2202.03286",
+    "title": "Red Teaming Language Models with Language Models",
+    "chapter": "多智能体协作与共同进化",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1802.01548",
+    "title": "Regularized Evolution for Image Classifier Architecture Search",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2601.20802",
+    "title": "Reinforcement Learning via Self-Distillation",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.19321",
+    "title": "ResearchArena: Evaluating Sabotage and Monitoring in Automated AI R&D",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2503.21248",
+    "title": "ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2606.07591",
+    "title": "ResearchClawBench: A Benchmark for End-to-End Autonomous Scientific Research",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.02314",
+    "title": "ResearchCodeBench: Benchmarking LLMs on Implementing Novel Machine Learning Research Code",
+    "chapter": "基准、数据集与环境",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2607.05184",
+    "title": "Rethinking On-Policy Self-Distillation for Thinking Models",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2608.18271",
+    "title": "Rethinking Privileged Information in On-Policy Self-Distillation",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2306.00622",
+    "title": "ReviewerGPT? An Exploratory Study on Using Large Language Models for Paper Reviewing",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2309.10312",
+    "title": "Rigorously Assessing Natural Language Explanations of Neurons",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.24966",
+    "title": "Risk Reporting for Developers' Internal AI Model Use",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2411.17800",
+    "title": "STAR: Synthesis of Tailored Architectures",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.21514",
+    "title": "Sabotage Evaluations for Frontier Models",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2210.10760",
+    "title": "Scaling Laws for Reward Model Overoptimization",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2308.01825",
+    "title": "Scaling Relationship on Learning Mathematical Reasoning with Large Language Models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2305.14259",
+    "title": "SciMON: Scientific Inspiration Machines Optimized for Novelty",
+    "chapter": "开放式探索与进化搜索",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2308.06259",
+    "title": "Self-Alignment with Instruction Backtranslation",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2411.04109",
+    "title": "Self-Consistency Preference Optimization",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.07076",
+    "title": "Self-Consolidating Language Models: Continual Knowledge Incorporation from Context",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2307.01850",
+    "title": "Self-Consuming Generative Models Go MAD",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2604.22273",
+    "title": "Self-Correction as Feedback Control: Error Dynamics, Stability Thresholds, and Prompt Interventions in LLMs",
+    "chapter": "提示词与工作流自我改进",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.21819",
+    "title": "Self-Preference Bias in LLM-as-a-Judge",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2508.03682",
+    "title": "Self-Questioning Language Models",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.21713",
+    "title": "Sem-Detect: Semantic Level Detection of AI Generated Peer-Reviews",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2506.10947",
+    "title": "Spurious Rewards: Rethinking Training Signals in RLVR",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2605.03202",
+    "title": "Stop Automating Peer Review Without Rigorous Evaluation",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2510.09686",
+    "title": "Stop DDoS Attacking the Research Community with AI-Generated Survey Papers",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2509.15541",
+    "title": "Stress Testing Deliberative Alignment for Anti-Scheming Training",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2410.04840",
+    "title": "Strong Model Collapse",
+    "chapter": "安全、对齐与内省",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:1810.08575",
+    "title": "Supervising strong learners by amplifying weak experts",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2503.04629",
+    "title": "SurveyForge: On the Outline Heuristics, Memory-Driven Generation, and Multi-dimensional Evaluation for Automated Survey Writing",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2302.06675",
+    "title": "Symbolic Discovery of Optimization Algorithms",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2403.04642",
+    "title": "Teaching Large Language Models to Reason with Reinforcement Learning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2503.10619",
+    "title": "Tempest: Autonomous Multi-Turn Jailbreaking of Large Language Models with Tree Search",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2309.11489",
+    "title": "Text2Reward: Reward Shaping with Language Models for Reinforcement Learning",
+    "chapter": "训练与蒸馏",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2306.11644",
+    "title": "Textbooks Are All You Need",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2411.10053",
+    "title": "That Chip Has Sailed: A Critique of Unfounded Skepticism Around AI for Chip Design",
+    "chapter": "综述与理论方法",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  },
+  {
+    "id": "arxiv:2405.02150",
+    "title": "The AI Review Lottery: Widespread AI-Assisted Peer Reviews Boost Paper Scores and Acceptance Rates",
+    "chapter": "自动评测与反馈",
+    "license_class": "unknown",
+    "score": 0,
+    "in_scope": true,
+    "scope_reason": "curated-reference"
+  }
+]

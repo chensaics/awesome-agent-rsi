@@ -1,15 +1,94 @@
 # 自动化运行说明
 
-本项目包含四组 GitHub Actions 工作流，用于自动化维护 awesome-agent-rsi 清单。
+本项目包含五组 GitHub Actions 工作流，用于自动化维护 awesome-agent-rsi 清单。
+核心流水线为 `discover → dedup → classify → enrich → summarize → review → publish`，
+状态与审计持久化在 `data/state.db`（SQLite）。**机器只提议，人工批准后才写入 README。**
 
 ## 工作流一览
 
 | 工作流 | 触发方式 | 说明 |
 | --- | --- | --- |
+| **Watch Repos & Pipeline** | 每日 UTC 04:17（错峰）+ 手动 | 浅克隆参考仓库 → fetch 更新 → 监控 watched_repos 的 Release/Commit/Issue → gap 落库 → 跑完整流水线 → `docs/radar.md` 每日摘要 → 召回反馈 + `docs/dashboard.md` 健康仪表盘 |
 | **Discover Papers** | 每周一 UTC 02:30 + 手动 | 从 arXiv API 搜索 Agent RSI 相关论文，创建 Candidate Issue |
 | **Discover Projects** | 每周三 UTC 03:00 + 手动 | 从 GitHub 搜索 Agent RSI 相关开源仓库，创建 Candidate Issue |
-| **Validate** | PR / Push to main / 手动 | 格式校验 + 链接检查 + 单元测试 |
+| **Validate** | PR / Push to main / 手动 | 格式校验 + 去重 + 链接检查 + 单元测试 |
 | **Check Links** | 每周日 UTC 06:00 + 手动 | 全量链接有效性检查，失败时自动创建 Issue |
+
+## 完整流水线（pipeline.py）
+
+```bash
+python scripts/pipeline.py run --stage all --offline   # 离线验证（仅参考仓库）
+python scripts/pipeline.py run --stage all --issues    # 线上发现 + 建 candidate Issue（限量 20）
+python scripts/pipeline.py review --approve <id> --reviewer 名字   # 人工批准
+python scripts/pipeline.py review --approve <id> --force-scope     # 批准范围外条目（显式越权，留审计）
+python scripts/pipeline.py review --reject <id> --reason "..."     # 人工拒绝
+python scripts/pipeline.py review --move <id> --chapter "章节名"   # 人工改判章节
+python scripts/pipeline.py run --stage publish --apply # 真正写入 README（自动备份）
+python scripts/pipeline.py status                      # 各状态计数
+python scripts/pipeline.py retry                       # 失败重试（指数退避）
+python scripts/promote.py                              # PR 式晋升提案（暂存校验，不直改 README）
+python scripts/recall.py                               # 召回反馈 + 关键词建议
+python scripts/health.py                               # 周健康指标 + docs/dashboard.md
+```
+
+阶段说明：
+- **discover**：参考仓库提取 + 9 连接器（arxiv/s2/openalex/crossref/dblp/doaj/github/gitlab/hf）。
+  arXiv export API 对 CI 数据中心 IP 可能返回 406，此时自动回退抓取 `/list/<cat>/new` HTML。
+- **dedup**：5 层去重（精确键 → 标题 slug → 模糊 → 版本感知 → 代码镜像）。
+- **classify**：规则映射 13 章节 + 10 细粒度标签。
+- **enrich**：从 S2/OpenAlex/Crossref/GitHub 补全被引数、venue、许可证、OA、`has_code`/`has_dataset`。
+- **summarize**：规则摘要 + 可选 LLM 总结 + **LLM-judge**（见下）。
+- **review**：置 pending_review；**scope 范围门控**显式判定 in_scope/out_of_scope，
+  仅对范围内按综合分 top 20 建 candidate Issue；范围外单列 ledger 供人工裁决。
+- **publish**：默认仅生成 staged markdown；`--apply` 才按章节插入 README（人工闸门，不可绕过）。
+  out_of_scope 条目即使 approved 也跳过，除非 `review --approve --force-scope` 显式越权。
+
+## LLM-judge feed（配置门控）
+
+借鉴 adongwanai/follow-rsi 的 judge + 证据守卫设计：
+- **仅当 `RSI_ENABLE_LLM=1` 且 `LLM_API_KEY` 时启用**；未配置则完全回退规则打分，行为不变。
+- 仅用摘要（abstract-only），严格 JSON 输出 + 字段校验。
+- **证据守卫**：LLM 必须给出摘要原文引用；引用对不上 → 降级 `borderline`、`verified=False`、强制人工审核，绝不采信其分数。
+- 提示缓存（`data/judge-cache.json`）避免重复调用；标注「自动判断，未核实」。
+- judge verified 时才融合进排序分（`judge.effective_score`）。
+- **RSI 结构化证据维度**（judge-v2，借鉴 guard.py）：`code_released / held_out_eval /
+  benchmark_named / cross_model` 四个布尔维度随结果记录，标注「LLM 声称，未核实」，
+  仅供人工复核参考，**不参与打分、不影响 verified**。
+
+## 发布范围门控（scope.py）
+
+借鉴 adongwanai scope.py 的方向判定：review 前显式判定 in_scope/out_of_scope
+（judge 排除 > 策展参考来源 > judge 纳入 > 关键词信号 ≥2.0 > mechanism 标签）。
+范围外不建 Issue、publish 跳过，但**不自动拒绝**——人工 `--force-scope` 可越权批准（留审计）。
+
+## PR 式晋升提案（promote.py）
+
+借鉴 adongwanai promote.py + Renovate/Dependabot 提议模型：approved 条目生成
+「提议版 README」，在**临时目录对提议版的确切字节**跑完整 validate_readme 校验，
+产出 `build/promotions/<date>/{README.proposed.md, staged-entries.md, pr-body.md, proposal.json}`。
+**绝不直改 README**；`--create-pr` 才通过 gh 开 PR（对外动作，默认关闭）。
+
+## 召回反馈（recall.py）
+
+借鉴 adongwanai recall_check.py：以 gap-report 为参照集，把漏判分类为
+never_fetched / excluded / borderline_rejected，从漏判标题自动建议新关键词
+（供人工采纳，不自动改词表），纵向指标累积到 `data/recall-metrics.json`。
+
+## 健康仪表盘（health.py）
+
+借鉴 adongwanai health.py + Renovate Dependency Dashboard 单一入口：
+`data/health-metrics.json` 按 ISO 周累积核心指标（保留 52 周）；
+`docs/dashboard.md` 汇总状态总览 / 待审 Top10 / 范围外待裁决 / 失败重试 / 召回反馈 / 周趋势。
+
+## 每日雷达摘要（radar.py）
+
+借鉴 vicfei radar 的滚动归档：`docs/radar.md` 汇总最近新增论文/项目 + 仓库动态，
+保留最近 21 天归档段，比只建 Issue 更易读。`python scripts/radar.py --selftest` 可离线冒烟。
+
+## 参考仓库（fetch_refs.py）
+
+20 个第三方参考仓库不随本项目分发（`.gitignore`），CI 运行时由 `fetch_refs.py`
+按 `config/sources.yaml` 的 HTTPS URL 浅克隆；本地已存在则跳过。
 
 ## 本地运行
 
@@ -84,9 +163,24 @@ python -m pytest scripts/tests/ -v
 
 ```
 data/
+├── state.db              # 状态机 + 审计 + 版本 + 关系（需提交，跨 run 保持状态）
 ├── issues/               # 自动发现快照（不提交到 Git）
 ├── arxiv-cache.json      # arXiv 去重缓存（需提交）
-└── github-cache.json     # GitHub 去重缓存（需提交）
+├── github-cache.json     # GitHub 去重缓存（需提交）
+├── gap-report.json       # 参考仓库交叉对比缺口报告
+├── judge-cache.json      # LLM-judge 提示缓存
+├── review-ledger.json    # 审核台账（含 scope 判定）
+├── recall-report.json    # 召回反馈报告
+├── recall-metrics.json   # 召回纵向指标（按日）
+├── health-report.json    # 健康快照
+├── health-metrics.json   # 健康纵向指标（按周，保留 52 周）
+├── pipeline-report.json  # 最近一次流水线报告
+├── staged-entries.md     # publish 暂存条目
+└── README.backup.md      # publish --apply 前的 README 备份
+docs/
+├── radar.md              # 每日发现雷达（保留 21 天）
+└── dashboard.md          # 健康仪表盘（单一入口）
+build/promotions/         # PR 式晋升提案产物（不提交）
 ```
 
 ## 故障排查
@@ -106,7 +200,8 @@ arXiv API 有频率限制。脚本内置退避重试；持续失败时减小 `--
 
 ### "No tests found"
 
-这是正常的——当前只有基础模块测试。运行 `python -m pytest scripts/tests/ -v` 即可。
+运行 `python -m pytest scripts/tests/ -v`（当前 86 个单元测试，全部离线可跑）。
+若提示找不到测试，确认从仓库根目录运行且 `scripts/tests/conftest.py` 存在。
 
 ### 缓存污染
 
@@ -117,3 +212,30 @@ rm data/arxiv-cache.json data/github-cache.json
 echo '{}' > data/arxiv-cache.json
 echo '{}' > data/github-cache.json
 ```
+
+## 相关工作流参考（先例）
+
+本设计借鉴了以下先例。其中本地参考仓库（`开源项目参考/`，CI 运行时浅克隆）自带可直接对照的工作流：
+
+| 先例 | 借鉴点 | 对应模块 |
+| --- | --- | --- |
+| **adongwanai/follow-rsi** `arxiv_watch.py` + `feed/judge.py` | 「候选即 Issue，绝不自动改数据」闸门；证据守卫 LLM-judge；限量 15 | `discover_arxiv.py` / `judge.py` / review 闸门 |
+| **adongwanai/follow-rsi** `feed/promote.py` | PR 式提案 + 临时目录暂存校验，绝不直改种子数据 | `promote.py` |
+| **adongwanai/follow-rsi** `feed/recall_check.py` | 漏判原因分类 + 从漏判标题建议关键词 + 召回率 | `recall.py` |
+| **adongwanai/follow-rsi** `feed/guard.py` / `scope.py` / `health.py` / `review.py` | 结构化证据维度；发布范围门控；周纵向指标；审核 move | `judge.py`(evidence) / `scope.py` / `health.py` / `pipeline.py review --move` |
+| **vicfei/...coding-agents** `radar.py` + `radar.yml` | 错峰 cron；`/list/new` HTML 抓取（export API 对 CI 返回 406）；滚动归档摘要 | `radar.py` / `connectors/arxiv.py:search_listing` |
+| **ThreeSR/...Inference-Time-Scaling** `fetch_arxiv.py` + `fetch_semantic_info.py` | arXiv → Semantic Scholar 元数据富化 | `enrich.py` |
+| **Picrew/awesome-rsi** `sync_github_metadata.py` + `render_readme.py` | catalog → README 渲染 + GitHub 元数据同步 | `generate_catalog.py` / `watch_repos.py` |
+| **Kunlun-Zhu/...AI4AI** `normalize.py` / `verify.py` / `build_readme.py` | 规范化 + 校验 + 构建 | `common.py` / `validate_readme.py` |
+| **lobehub/awesome-rsi** `lint.yml` / `link-check.yml` / `check-order.yml` | awesome 清单 lint / 链接 / 排序检查 | `validate.yml` |
+
+业界知名先例（遵循其模式）：
+- **arxiv-sanity-lite**（Karpathy）：arXiv 每日抓取 + 排序 + Web UI → 发现 + rank 原型
+  （学习式个性化排序与 Web UI 属可选增强，未实现）
+- **Papers with Code**：paper↔code↔dataset 关联 → `has_code`/`has_dataset` relationships
+  （注：PWC 站点已于 2025 年关闭，其策展职能由 HF Daily Papers 等承接；本项目不依赖 PWC API）
+- **Hugging Face Daily Papers**：每日论文策展 + upvotes 热度信号 → hf 连接器 + rank 社区热度奖励
+- **Renovate / Dependabot**：定时扫描 → 提 PR/Issue → 人工批准 → 合并；Dependency Dashboard
+  单一入口 → 「提议 + 人工闸门」模型 + `promote.py` + `docs/dashboard.md`
+- **awesome-lint / licensee(SPDX)**：清单校验 + 许可证识别 → validate + spdx_parse +
+  `license_match.py`（LICENSE 文件内容指纹匹配 + 置信度，licensee 式轻量实现）

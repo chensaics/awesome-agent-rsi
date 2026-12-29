@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-29T07:53:47.259688+00:00",
+  "results": [
+    {
+      "stage": "publish",
+      "approved": 1,
+      "staged": 1,
+      "published": 0,
+      "skipped_out_of_scope": 0,
+      "apply": false
+    }
+  ],
+  "all_ok": true
+}

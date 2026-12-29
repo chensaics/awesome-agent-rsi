@@ -4,13 +4,15 @@
 用法:
   python scripts/pipeline.py run --stage discover [--offline]
   python scripts/pipeline.py run --stage all [--offline] [--apply]
-  python scripts/pipeline.py review --approve <item_id> [--reviewer name]
+  python scripts/pipeline.py review --approve <item_id> [--reviewer name] [--force-scope]
   python scripts/pipeline.py review --reject <item_id> --reason "..."
+  python scripts/pipeline.py review --move <item_id> --chapter "章节名"
   python scripts/pipeline.py status
   python scripts/pipeline.py retry
 
 状态与审计全部落 SQLite (data/state.db)。人工审核节点 = review 子命令 / GitHub Issue。
 publish 默认只生成 staged markdown；加 --apply 才真正写入 README 并置 published。
+范围门控(scope.py): out_of_scope 不建 Issue、publish 跳过，除非 --force-scope 人工越权。
 """
 from __future__ import annotations
 
@@ -20,12 +22,13 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from common import (ROOT, get_logger, get_queries, get_github_queries, load_existing_ids,
-                    save_json, setup_logging)
+                    save_json, setup_logging, format_readme_entry)
 from state import StateStore, make_item_id
 import dedup as dedup_mod
 import classify as classify_mod
 import enrich as enrich_mod
 import rank as rank_mod
+import scope as scope_mod
 import notify
 
 LOG = get_logger("rsi.pipeline")
@@ -37,11 +40,24 @@ def _connectors_discover(offline: bool) -> list[dict]:
     if offline:
         return cands
     from connectors import arxiv, github as gh, gitlab, hf, dblp, doaj
+    arxiv_count = 0
     for name, q in get_queries().items():
         try:
-            cands += arxiv.search(q, max_results=30)
+            res = arxiv.search(q, max_results=30)
+            cands += res
+            arxiv_count += len(res)
         except Exception as e:  # noqa: BLE001
             LOG.warning("arxiv %s failed: %s", name, e)
+    # 回退：export API 对 CI 数据中心 IP 可能 406 → 抓 /list/new HTML
+    if arxiv_count == 0:
+        try:
+            kw = (r"self-improv|self-evolv|recursive self-improvement|self-modif|"
+                  r"self-reward|self-play|gödel|godel|reflexion|tool creation|"
+                  r"ai scientist|automated research")
+            cands += arxiv.search_listing(kw)
+            LOG.info("arxiv export API empty; used /list/new fallback")
+        except Exception as e:  # noqa: BLE001
+            LOG.warning("arxiv listing fallback failed: %s", e)
     for q in get_github_queries():
         try:
             cands += gh.search_repos(q, limit=20)
@@ -150,45 +166,63 @@ def stage_enrich(store: StateStore, offline: bool = False) -> dict:
 def stage_summarize(store: StateStore) -> dict:
     items = store.items_in_state("enriched")
     for it in items:
-        llm = classify_mod.llm_classify(it)
-        if llm and llm.get("summary"):
-            it["summary"] = llm["summary"]
+        llm_res = classify_mod.llm_classify(it)
+        if llm_res and llm_res.get("summary"):
+            it["summary"] = llm_res["summary"]
         elif not it.get("summary"):
             it["summary"] = (it.get("meta", {}) or {}).get("abstract", "")[:300]
+    # LLM-judge feed（配置门控；未启用则 no-op，完全回退规则打分）
+    import judge as judge_mod
+    judged = judge_mod.judge_batch(items)
+    for it in items:
         store.upsert_item(it, actor="pipeline:summarize")
         store.transition(it["id"], "summarized")
-    return {"stage": "summarize", "processed": len(items)}
+    return {"stage": "summarize", "processed": len(items), "judged": judged}
 
 
 def stage_review(store: StateStore, create_issues: bool = False, max_issues: int = 20) -> dict:
     items = store.items_in_state("summarized")
     ledger = []
+    in_scope_n = oos_n = 0
     for it in items:
+        # 发布范围门控：显式方向判定，out_of_scope 单列供人工裁决（不自动拒绝）
+        sc = scope_mod.assess(it)
+        meta = it.get("meta", {}) or {}
+        meta["scope"] = sc
+        it["meta"] = meta
+        store.upsert_item(it, actor="pipeline:scope")
         store.transition(it["id"], "pending_review")
+        in_scope_n += int(sc["in_scope"])
+        oos_n += int(not sc["in_scope"])
         ledger.append({"id": it["id"], "title": it["title"], "chapter": it["chapter"],
-                       "license_class": it["license_class"], "score": it.get("score", 0)})
+                       "license_class": it["license_class"], "score": it.get("score", 0),
+                       "in_scope": sc["in_scope"], "scope_reason": sc["reason"]})
     notify.write_ledger(ledger)
     created = 0
     if create_issues and items:
         import os
+        import judge as judge_mod
         repo = os.environ.get("GITHUB_REPOSITORY", "")
-        # 按综合分降序，仅对 top N 建 Issue，避免首次运行刷屏
-        top = sorted(items, key=lambda x: -x.get("score", 0))[:max_issues]
+        # 按综合分降序（judge verified 时融合 judge 分），仅对范围内 top N 建 Issue
+        eligible = [i for i in items if (i.get("meta", {}) or {}).get("scope", {}).get("in_scope")]
+        top = sorted(eligible, key=lambda x: -judge_mod.effective_score(x))[:max_issues]
         for it in top:
             ok = notify.gh_issue(repo, f"[candidate] {it['title'][:70]}",
                                  json.dumps(it, ensure_ascii=False, indent=2), ["candidate"])
             created += int(ok)
     return {"stage": "review", "pending": len(items), "ledger": len(ledger),
-            "issues_created": created}
+            "in_scope": in_scope_n, "out_of_scope": oos_n, "issues_created": created}
 
 
 def stage_publish(store: StateStore, apply: bool = False) -> dict:
-    items = store.items_in_state("approved")
+    approved = store.items_in_state("approved")
+    # 范围门控：out_of_scope 即使 approved 也跳过，除非人工 --force-scope 越权
+    items, skipped = scope_mod.publishable(approved)
+    for it in skipped:
+        LOG.warning("publish skip out-of-scope (use --force-scope to override): %s", it["id"])
     staged: list[dict] = []
     for it in items:
-        line = (f"- **[{it['title']}]({it['url']})** `{it.get('year','?')}` "
-                f"`{it.get('kind','论文')}` `{it.get('license_class','unknown')}` "
-                f"`持久` — {it.get('summary','')[:120]}")
+        line = format_readme_entry(it)
         chapter = it.get("chapter", "综述与理论方法")
         staged.append({"chapter": chapter, "line": line, "id": it["id"]})
 
@@ -206,36 +240,10 @@ def stage_publish(store: StateStore, apply: bool = False) -> dict:
 
     published = 0
     if apply:
-        # 按章节插入到 README
+        from common import insert_entries_by_chapter
         readme = ROOT / "README.md"
         text = readme.read_text(encoding="utf-8")
-        for chapter, entries in by_chapter.items():
-            # 查找章节锚点：## 章节名 或 ### 章节名
-            anchor = f"# {chapter}"
-            idx = text.find(anchor)
-            if idx < 0:
-                anchor = f"## {chapter}"
-                idx = text.find(anchor)
-            if idx < 0:
-                # 回退：查找任何包含章节名的二级标题
-                import re as _re
-                m = _re.search(rf"^#{{2,3}}\s+{_re.escape(chapter)}", text, _re.M)
-                idx = m.start() if m else -1
-            if idx < 0:
-                continue
-            # 找到章节末尾（下一个同级的 ## / ### 或 <a name=）
-            section_start = idx
-            next_section = _re.search(
-                r"\n(?=##\s|\<a\s+name=|\*\*Table of Contents\*\*)",
-                text[section_start + len(anchor):]
-            )
-            insert_point = (section_start + len(anchor) + next_section.start()
-                           if next_section else len(text))
-            # 在该章节下插入条目
-            entry_text = "\n" + "\n".join(entries) + "\n"
-            text = text[:insert_point] + entry_text + text[insert_point:]
-            published += len(entries)
-
+        text, published = insert_entries_by_chapter(text, by_chapter)
         # 备份原 README
         import shutil
         shutil.copy2(readme, ROOT / "data" / "README.backup.md")
@@ -243,8 +251,8 @@ def stage_publish(store: StateStore, apply: bool = False) -> dict:
         for s in staged:
             store.transition(s["id"], "published", actor="pipeline:publish")
 
-    return {"stage": "publish", "approved": len(items), "staged": len(staged),
-            "published": published, "apply": apply}
+    return {"stage": "publish", "approved": len(approved), "staged": len(staged),
+            "published": published, "skipped_out_of_scope": len(skipped), "apply": apply}
 
 
 def stage_retry(store: StateStore) -> dict:
@@ -252,6 +260,46 @@ def stage_retry(store: StateStore) -> dict:
     for it in due:
         store.transition(it["id"], "discovered", reason="retry")
     return {"stage": "retry", "retried": len(due)}
+
+
+# -- 人工审核动作（可单测；全部留审计） --------------------------------------
+
+def do_approve(store: StateStore, iid: str, reviewer: str, reason: str = "",
+               force_scope: bool = False) -> None:
+    it = store.get_item(iid)
+    if it is None:
+        raise KeyError(iid)
+    if force_scope:
+        meta = it.get("meta", {}) or {}
+        sc = meta.get("scope") or {"in_scope": False, "reason": "human-override",
+                                   "direction": it.get("chapter", "")}
+        sc["override"] = True
+        meta["scope"] = sc
+        it["meta"] = meta
+        store.upsert_item(it, actor=f"human:{reviewer}")
+    store.add_review(iid, reviewer, "approve",
+                     reason + (" [force-scope]" if force_scope else ""))
+    store.transition(iid, "approved", actor=f"human:{reviewer}")
+
+
+def do_reject(store: StateStore, iid: str, reviewer: str, reason: str = "") -> None:
+    store.add_review(iid, reviewer, "reject", reason)
+    store.transition(iid, "rejected", actor=f"human:{reviewer}", reason=reason)
+
+
+def do_move(store: StateStore, iid: str, chapter: str, reviewer: str) -> None:
+    """人工改判章节（借鉴 adongwanai review.py 的 move）；published 条目需先归档。"""
+    valid = [c for c, _ in classify_mod.CHAPTER_RULES] + ["开源框架与基础设施"]
+    if chapter not in valid:
+        raise ValueError(f"unknown chapter: {chapter}")
+    it = store.get_item(iid)
+    if it is None:
+        raise KeyError(iid)
+    if it.get("state") == "published":
+        raise ValueError("published item; archive it before moving")
+    it["chapter"] = chapter
+    store.upsert_item(it, actor=f"human:{reviewer}")
+    store.add_review(iid, reviewer, "move", f"→ {chapter}")
 
 
 def run_stage(store: StateStore, stage: str, **kw) -> dict:
@@ -280,6 +328,10 @@ def main():
     rv = sub.add_parser("review")
     rv.add_argument("--approve")
     rv.add_argument("--reject")
+    rv.add_argument("--move", help="人工改判章节的条目 ID")
+    rv.add_argument("--chapter", help="配合 --move 的目标章节名")
+    rv.add_argument("--force-scope", action="store_true",
+                    help="批准范围外条目（显式人工越权，留审计）")
     rv.add_argument("--reason", default="")
     rv.add_argument("--reviewer", default="maintainer")
     sub.add_parser("status")
@@ -292,12 +344,15 @@ def main():
         return
     if args.cmd == "review":
         if args.approve:
-            store.add_review(args.approve, args.reviewer, "approve", args.reason)
-            store.transition(args.approve, "approved", actor=f"human:{args.reviewer}")
+            do_approve(store, args.approve, args.reviewer, args.reason, args.force_scope)
         elif args.reject:
-            store.add_review(args.reject, args.reviewer, "reject", args.reason)
-            store.transition(args.reject, "rejected", actor=f"human:{args.reviewer}",
-                             reason=args.reason)
+            do_reject(store, args.reject, args.reviewer, args.reason)
+        elif args.move:
+            if not args.chapter:
+                ap.error("--move requires --chapter")
+            do_move(store, args.move, args.chapter, args.reviewer)
+        else:
+            ap.error("review requires --approve / --reject / --move")
         print(json.dumps(store.counts_by_state(), ensure_ascii=False))
         return
 

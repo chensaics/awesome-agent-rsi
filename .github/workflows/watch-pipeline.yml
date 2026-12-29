@@ -1,7 +1,7 @@
 name: Watch Repos & Pipeline
 on:
   schedule:
-    - cron: '0 4 * * *'   # 每日 UTC 04:00
+    - cron: '17 4 * * *'   # 每日 UTC 04:17（错峰，避开整点高峰）
   workflow_dispatch:
     inputs:
       stage:
@@ -38,6 +38,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/watch_repos.py --pull --watch --diff
+      - name: Sync gap report into state
+        run: python scripts/sync_gap.py
       - name: Run pipeline
         env:
           GH_TOKEN: ${{ github.token }}
@@ -48,6 +50,12 @@ jobs:
           OFFLINE_FLAG=""
           if [ "${{ inputs.offline }}" = "true" ]; then OFFLINE_FLAG="--offline"; fi
           python scripts/pipeline.py run --stage "${{ inputs.stage || 'all' }}" $OFFLINE_FLAG --issues --max-issues 20
+      - name: Generate daily radar digest
+        run: python scripts/radar.py --days 1
+      - name: Recall feedback + health dashboard
+        run: |
+          python scripts/recall.py --top 8
+          python scripts/health.py
       - name: Commit state
         if: always()
         env:
@@ -55,11 +63,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/*.json data/state.db config/ 2>/dev/null || true
+          git add data/*.json data/state.db config/ docs/radar.md docs/dashboard.md 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "chore: watch + pipeline state [skip ci]"
+            git commit -m "chore: watch + pipeline + radar [skip ci]"
             git pull --rebase origin "${{ github.event.repository.default_branch }}" || true
             git push
           fi

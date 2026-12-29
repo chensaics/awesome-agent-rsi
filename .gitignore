@@ -7,6 +7,9 @@
 # 自动化发现结果快照（仅本地参考，无需提交）
 data/issues/
 
+# PR 式晋升提案产物（本地生成，不提交）
+build/
+
 # Python
 __pycache__/
 *.pyc

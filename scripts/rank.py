@@ -140,6 +140,11 @@ def quality_score(meta: dict, kind: str = "paper", venue: str = "") -> float:
         authors = m.get("authors", [])
         if authors:
             sig += min(len(authors) / 20.0, 1.0) * 0.07
+
+        # HF Daily Papers 社区热度（upvotes，对数归一化；借鉴 HF 策展信号）
+        up = m.get("upvotes", 0) or 0
+        if up > 0:
+            sig += min(math.log(up + 1) / math.log(1001), 1.0) * 0.05
     else:
         # 项目
         stars = m.get("stars", m.get("stargazers_count", 0)) or 0

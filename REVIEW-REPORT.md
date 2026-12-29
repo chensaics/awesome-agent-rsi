@@ -299,3 +299,44 @@ cands += new_source.search("agent self-improvement", limit=10)
 ---
 
 *报告自动生成，覆盖代码库 `/scripts/` 下全部 23 个 Python 文件 + 5 个 GitHub Actions 工作流。*
+
+---
+
+## 八、收尾增补（2026-12-29 第二轮）
+
+第一轮报告后新增 judge/radar/promote/recall/license_match 五个模块；本轮审计确认其落地状态，
+并补齐剩余对标缺口。**所有「建议实现」级缺口已关闭。**
+
+### 8.1 本轮新关闭的缺口
+
+| # | 缺口（对标先例） | 实现 | 验证 |
+|---|------|------|------|
+| 1 | 周纵向健康指标 + 单一仪表盘（adongwanai health.py / Renovate Dashboard） | `health.py`：`data/health-metrics.json` 按 ISO 周累积（保留 52 周）+ `docs/dashboard.md`（状态/待审 Top10/范围外/失败/召回/周趋势） | test_scope_health 2 项 |
+| 2 | 发布范围门控（adongwanai scope.py） | `scope.py`：in_scope/out_of_scope 显式判定；review 仅对范围内建 Issue；publish 跳过范围外，`--force-scope` 人工越权留审计 | test_scope_health 7 项 + test_pipeline_review 门控 3 项 |
+| 3 | 审核 move / 结构化证据（adongwanai review.py / guard.py） | `pipeline.py review --move <id> --chapter`（published 拒绝改判）；judge-v2 增加 `code_released/held_out_eval/benchmark_named/cross_model` 证据维度（仅记录 LLM 声称，不参与打分） | test_pipeline_review 3 项 + test_judge 2 项 |
+| 4 | HF upvotes 热度信号（HF Daily Papers） | `rank.py` 论文质量分增加 upvotes 对数归一化奖励（≤0.05） | test_rank_classify 1 项 |
+| 5 | recall/health/sync_gap 未接 CI | `watch-pipeline.yml` 增加 gap 落库 + 召回反馈 + 健康仪表盘步骤，提交 `docs/dashboard.md` | YAML 语法通过 |
+
+### 8.2 本轮发现并修复的真实缺陷
+
+| 缺陷 | 影响 | 修复 |
+|------|------|------|
+| `insert_entries_by_chapter` 只匹配无编号标题，而 README 实际为 `## 5. 章节名` | **publish --apply 与 promote 永远插入 0 条**（静默失败） | 正则兼容可选编号前缀 `(?:\d+[\.、]\s*)?`；新增编号标题插入测试 |
+| `scope.assess` 信任库中 relevance=0 默认值 | 未经 rank 的条目被误判范围外 | relevance 为 falsy 时按标题/摘要重算 |
+
+### 8.3 最终验证
+
+```
+✅ 86 单元测试全部通过（66 基线 + 20 新增）
+✅ 离线流水线: 593 发现 → 586 新 / 7 合并 → 586 待审（in_scope 586 / out_of_scope 0）
+✅ 人工 approve → publish 暂存 1 条；promote 提案 valid=true（提议版 716 行 / 410 条目 / 0 问题）
+✅ 沙箱验证 publish --apply: published=1 + README.backup.md 生成 + 校验通过（真 README 未动）
+✅ recall: 参照 500 篇，漏判 0；health/dashboard/radar 产物生成
+✅ validate_readme / dedup_check 退出码 0；全部脚本 py_compile 通过；5 个 YAML 语法通过
+```
+
+### 8.4 仍为可选增强（P2，明确不做）
+
+向量语义去重、引用图滚雪球、学习式个性化排序、Web UI、Postgres 集成测试、
+SPDX License List API 自动更新、GitLab 监控扩展。理由见第五节；规则去重 + 人工闸门
+已覆盖当前规模，新增数据源只需一个返回统一 candidate 的连接器。

@@ -362,3 +362,92 @@ def save_json(data: Any, path: Path) -> Path:
 
 def load_json(path: Path) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+# ---------------------------------------------------------------------------
+# README 条目格式化（单一事实来源；与 validate_readme.ENTRY_RE 严格对齐）
+# 格式: - **[名称](链接)** `年份` `类型` `开源状态` `强度` — 描述
+# ---------------------------------------------------------------------------
+KIND_TO_TYPE = {
+    "paper": "论文", "project": "项目", "dataset": "数据集", "benchmark": "基准",
+    "survey": "综述", "tool": "工具", "blog": "博客", "talk": "演讲", "list": "清单",
+}
+
+
+def entry_year(item: dict) -> str:
+    """取 4 位年份；缺失时从 arXiv ID(YYMM) 推断，再回退当前年。"""
+    y = (item.get("year") or "")[:4]
+    if y.isdigit() and 1950 <= int(y) <= 2030:
+        return y
+    m = re.match(r"(\d{2})\d{2}\.", item.get("arxiv_id", "") or "")
+    if m:
+        yy = int(m.group(1))
+        return str(2000 + yy if yy < 70 else 1900 + yy)
+    from datetime import datetime
+    return str(datetime.now().year)
+
+
+def openness_label(item: dict) -> str:
+    meta = item.get("meta", {}) or {}
+    if isinstance(meta, str):
+        try:
+            meta = json.loads(meta)
+        except Exception:  # noqa: BLE001
+            meta = {}
+    if item.get("github_repo") or meta.get("has_code"):
+        return "✅ 开源"
+    if item.get("license_class") in ("permissive", "copyleft"):
+        return "🔓 部分开源"
+    return "❔ 未确认"
+
+
+def strength_label(item: dict) -> str:
+    meta = item.get("meta", {}) or {}
+    if isinstance(meta, str):
+        try:
+            meta = json.loads(meta)
+        except Exception:  # noqa: BLE001
+            meta = {}
+    s = item.get("strength") or meta.get("strength") or "持久"
+    return s if s in ("递归", "持久", "支撑") else "持久"
+
+
+def _sanitize_title(title: str) -> str:
+    t = (title or "?").replace("\n", " ").strip()
+    t = t.replace("[", "(").replace("]", ")").replace("`", "'")
+    return t or "?"
+
+
+def format_readme_entry(item: dict) -> str:
+    """生成符合 validate_readme 严格格式的单行条目。"""
+    title = _sanitize_title(item.get("title", "?"))
+    url = item.get("url", "") or ""
+    year = entry_year(item)
+    etype = KIND_TO_TYPE.get(item.get("kind", "paper"), "论文")
+    openness = openness_label(item)
+    strength = strength_label(item)
+    summary = (item.get("summary", "") or title).replace("\n", " ").strip()[:120]
+    summary = summary.replace("`", "'") or title
+    return f"- **[{title}]({url})** `{year}` `{etype}` `{openness}` `{strength}` — {summary}"
+
+
+def insert_entries_by_chapter(text: str, by_chapter: dict) -> tuple[str, int]:
+    """把 {章节: [条目行]} 插入 README 对应章节末尾（下一个同级标题前）。
+
+    用行首正则定位标题，避免 find('# 章节') 误匹配 '## 章节'。返回 (新文本, 插入数)。
+    """
+    inserted = 0
+    for chapter, entries in by_chapter.items():
+        if not entries:
+            continue
+        # 兼容带编号标题（如 "## 5. 自我修改智能体与代码自我改进"）
+        m = re.search(rf"^(#{{2,3}})\s+(?:\d+[\.、]\s*)?{re.escape(chapter)}\s*$", text, re.M)
+        if not m:
+            continue
+        heading_end = m.end()
+        nxt = re.search(r"^#{2,3}\s+", text[heading_end:], re.M)
+        insert_point = heading_end + nxt.start() if nxt else len(text)
+        block = "\n" + "\n".join(entries) + "\n"
+        text = text[:insert_point] + block + text[insert_point:]
+        inserted += len(entries)
+    return text, inserted
