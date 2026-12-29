@@ -1,0 +1,23 @@
+{
+  "https://github.com/lobehub/awesome-rsi": "LobeHub-maintained panoramic RSI list organized by model/memory/harness/embodied/safety directions; active community, continuously updated.",
+  "https://github.com/fendouai/awesome-rsi-zh": "Chinese enhanced edition of the lobehub list, adding substantial Chinese resources and recent work; good entry point for Chinese readers.",
+  "https://github.com/Omni-Scientist/Awesome-RSI": "Paper list whose inclusion criterion is \"the improving loop also changes the thing doing the improving\", organized by inner loop (act-evaluate-modify-retain) and outer loop (improving the improver).",
+  "https://github.com/Persdre/awesome-recursive-self-improvement": "RSI papers and resources covering foundations, self-modifying agents, evaluation and safety.",
+  "https://github.com/pinkbubblebubble/awesome-rsi": "High-signal RSI index: foundations, self-modifying agents, evaluation and safety, with an evaluation-and-rollback perspective.",
+  "https://github.com/Picrew/awesome-rsi": "Bilingual RSI research map: 32 first-party blog posts + 49 papers + 14 active projects; structured YAML data for programmatic consumption.",
+  "https://github.com/Prism-Shadow/awesome-rsi": "RSI list with a companion website and the Penguin Harness experimental substrate; method entries are directly reproducible.",
+  "https://github.com/RZRZ-Q/awesome-rsi-resources": "\"From research papers to working improvement loops\": Learn/Build/Evaluate three-stage resource list, bilingual.",
+  "https://github.com/Valen-Team/Awesome-RSI": "RSI papers/code/benchmarks/models organized in three layers — experience → systems → models; bilingual.",
+  "https://github.com/adongwanai/follow-rsi": "Paper library of the harness self-evolution survey (114 papers); structured data + human review workflow, bilingual.",
+  "https://github.com/Kunlun-Zhu/Awesome-RSI-AI4AI": "One of the largest AI4AI paper collections (603 papers): self-play, limits theory, AI scientists, kernel optimization, safety failures and benchmarks.",
+  "https://github.com/TaoJinkai/Awesome-RSI4Science": "RSI in scientific discovery (520 entries), organized by L1–L4 autonomous-research levels, including benchmarks, risks and theory.",
+  "https://github.com/Junzhou-Chen/Awesome-Physical-RSI": "Companion list of the physical/embodied RSI survey (214 papers, 149 with code), organized by functional taxonomy and tracing digital precedents.",
+  "https://github.com/cocacola-lab/awesome-embodied-rsi": "Human-reviewed embodied RSI list covering self-improvement of robot policies, skills and world models; bilingual.",
+  "https://github.com/theseus-labs-rsi/awesome-rsi": "565 papers + an L1–L5 self-improvement taxonomy, with companion survey [arXiv:2609.11873](https://arxiv.org/abs/2609.11873).",
+  "https://github.com/fan1997/awesome-infra-rsi": "Infrastructure RSI: inference engines, GPU kernels, training systems, organized around three questions — what changes / who verifies / where the gain shows up; bilingual.",
+  "https://github.com/vicfei/awesome-self-improving-coding-agents": "Auto-refreshed map of RSI for software engineering; a radar workflow continuously tracks new papers and projects.",
+  "https://github.com/ThreeSR/Awesome-Inference-Time-Scaling": "Comprehensive inference-time scaling paper list with a \"Self-Improvement and RSI\" section; this list mainly draws on that section.",
+  "https://github.com/MdMahadiHasan1/Awesome-Medical-Recursive-Self-Improvement": "Self-improving medical AI: papers, datasets, models, environments, evaluators and resources.",
+  "https://github.com/EvoAgentX/Awesome-Self-Evolving-Agents": "Continuously maintained companion paper list of \"A Comprehensive Survey of Self-Evolving AI Agents\" ([§1](#sec-1)).",
+  "https://github.com/selfimproving-agent/awesome-Self-Improving-Agents": "Companion list of \"Self-Improvements in Modern Agentic Systems: A Survey\" ([§1](#sec-1))."
+}

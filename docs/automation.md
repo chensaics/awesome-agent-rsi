@@ -23,7 +23,7 @@ python scripts/pipeline.py review --approve <id> --reviewer 名字   # 人工批
 python scripts/pipeline.py review --approve <id> --force-scope     # 批准范围外条目（显式越权，留审计）
 python scripts/pipeline.py review --reject <id> --reason "..."     # 人工拒绝
 python scripts/pipeline.py review --move <id> --chapter "章节名"   # 人工改判章节
-python scripts/pipeline.py run --stage publish --apply # 真正写入 README（自动备份）
+python scripts/pipeline.py run --stage publish --apply # 写入数据源并重渲染双语 README（自动备份）
 python scripts/pipeline.py status                      # 各状态计数
 python scripts/pipeline.py retry                       # 失败重试（指数退避）
 python scripts/promote.py                              # PR 式晋升提案（暂存校验，不直改 README）
@@ -40,7 +40,9 @@ python scripts/health.py                               # 周健康指标 + docs/
 - **summarize**：规则摘要 + 可选 LLM 总结 + **LLM-judge**（见下）。
 - **review**：置 pending_review；**scope 范围门控**显式判定 in_scope/out_of_scope，
   仅对范围内按综合分 top 20 建 candidate Issue；范围外单列 ledger 供人工裁决。
-- **publish**：默认仅生成 staged markdown；`--apply` 才按章节插入 README（人工闸门，不可绕过）。
+- **publish**：默认仅生成 staged markdown；`--apply` 才把条目插入数据源
+  `data/readme-content.json`（按章节、年份倒序），再重渲染 `README.md`（英文）与
+  `README.zh-CN.md`（中文）（人工闸门，不可绕过）。新条目缺英文翻译时英文渲染回退中文并告警。
   out_of_scope 条目即使 approved 也跳过，除非 `review --approve --force-scope` 显式越权。
 
 ## LLM-judge feed（配置门控）
@@ -63,10 +65,25 @@ python scripts/health.py                               # 周健康指标 + docs/
 
 ## PR 式晋升提案（promote.py）
 
-借鉴 adongwanai promote.py + Renovate/Dependabot 提议模型：approved 条目生成
-「提议版 README」，在**临时目录对提议版的确切字节**跑完整 validate_readme 校验，
-产出 `build/promotions/<date>/{README.proposed.md, staged-entries.md, pr-body.md, proposal.json}`。
-**绝不直改 README**；`--create-pr` 才通过 gh 开 PR（对外动作，默认关闭）。
+借鉴 adongwanai promote.py + Renovate/Dependabot 提议模型：approved 条目插入
+数据源副本后**双语渲染**出「提议版 README」，在内存中对提议版的确切字节跑
+完整 validate_readme 校验（英文 + 中文），产出
+`build/promotions/<date>/{README.proposed.md, README.zh-CN.proposed.md, staged-entries.md, pr-body.md, proposal.json}`。
+**绝不直改 README / 数据源**；`--create-pr` 才通过 gh 开 PR（对外动作，默认关闭）。
+
+## 双语表格渲染（render_readme.py）
+
+README 为**生成产物**，单一事实源是 `data/readme-content.json`（中文权威内容）
++ `data/en/meta.json`（英文章节/标签）+ `data/en/entries-*.json`（英文简介，按 URL 键控）
++ `data/frontmatter.{zh,en}.md`（头尾模板）。
+
+```bash
+python scripts/render_readme.py          # 重渲染 README.md (EN) + README.zh-CN.md
+python scripts/render_readme.py --check  # CI：校验渲染产物与数据源一致
+```
+
+英文简介缺失时回退中文原文并计数告警；`validate_readme.py` 同时校验双语文件
+的表格格式、标签合法性、主链接去重与双语条目集合一致性。
 
 ## 召回反馈（recall.py）
 
@@ -176,7 +193,12 @@ data/
 ├── health-metrics.json   # 健康纵向指标（按周，保留 52 周）
 ├── pipeline-report.json  # 最近一次流水线报告
 ├── staged-entries.md     # publish 暂存条目
-└── README.backup.md      # publish --apply 前的 README 备份
+├── readme-content.json   # 中文权威内容（双语渲染单一事实源，需提交）
+├── en/                   # 英文 overlay：meta.json + entries-*.json（需提交）
+├── frontmatter.zh.md     # 中文头尾模板（需提交）
+├── frontmatter.en.md     # 英文头尾模板（需提交）
+├── README.backup.md      # publish --apply 前的 README 备份
+└── readme-content.backup.json  # publish --apply 前的数据源备份
 docs/
 ├── radar.md              # 每日发现雷达（保留 21 天）
 └── dashboard.md          # 健康仪表盘（单一入口）

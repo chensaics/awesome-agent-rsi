@@ -1,0 +1,4210 @@
+{
+  "chapters": [
+    {
+      "num": 1,
+      "title": "综述与理论方法",
+      "intro": "领域地图、形式化定义、经典自指机器，以及「自我改进何时有效、何时到达极限」的理论分析。",
+      "sections": [
+        {
+          "title": "综述",
+          "entries": [
+            {
+              "title": "Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops",
+              "url": "https://arxiv.org/abs/2607.07663",
+              "year": "2026",
+              "type": "综述",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "按更新目标与闭环程度综述近期工作，明确区分有界精炼与开放式 RSI。**机制**：loop closure 分类。**贡献**：给出「哪些步骤仍依赖人」的判据。"
+            },
+            {
+              "title": "Self-Improvements in Modern Agentic Systems: A Survey",
+              "url": "https://arxiv.org/abs/2607.13104",
+              "year": "2026",
+              "type": "综述",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "从系统级视角统一「基础模型更新」与「脚手架更新」两条路线。**机制**：冻结参数下的模型/外壳二分。**贡献**：强调独立评估与组件对照。[清单](https://github.com/selfimproving-agent/awesome-Self-Improving-Agents)"
+            },
+            {
+              "title": "Self-Evolving Agent Harness（Harness Self-Evolution）",
+              "url": "https://arxiv.org/abs/2610.18813",
+              "year": "2026",
+              "type": "综述",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "66 页综述：固定基座模型下，执行经验如何成为持久外壳状态；含更新机制、进化搜索、continual PAC 分析与证据审计。**机制**：解释型/可执行型更新目标二分 + 选择/激活/归因/改进四类证据。**贡献**：对 93 组已报告对比做了证据分级。[仓库](https://github.com/zgcagi/Harness-RSI)"
+            },
+            {
+              "title": "Safety in Self-Evolving Agents: A Survey",
+              "url": "https://arxiv.org/abs/2610.00093",
+              "year": "2026",
+              "type": "综述",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "把安全重构为「性质能否在经验积累与跨上下文复用中存活」。**机制**：transition-centered 分析框架。**贡献**：发现「入口拦截」证据强、「后代修复」证据弱。另见 [§13](#sec-13)。"
+            },
+            {
+              "title": "Self-evolving Embodied AI",
+              "url": "https://arxiv.org/abs/2602.04411",
+              "year": "2026",
+              "type": "综述",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "定义自我进化具身 AI 范式：记忆自更新、任务自切换、环境自预测、具身自适应、模型自进化。**机制**：五组件分类。**贡献**：具身方向的系统地图。另见 [§11](#sec-11)。"
+            },
+            {
+              "title": "A Survey on Self-Improving Test-Time Intelligence",
+              "url": "https://arxiv.org/abs/2609.01679",
+              "year": "2026",
+              "type": "综述",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "综述推理阶段的反馈驱动适应、学习与扩展。**机制**：adapt/learn/scale 三分。**贡献**：连接测试时计算与持久自我改进。"
+            },
+            {
+              "title": "Recursive Self-Improvement of Large Language Models: A Meta-Analysis",
+              "url": "https://arxiv.org/abs/2612.14864",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "对 55 项研究、720 条权重自更新结果序列做元分析。**机制**：跨研究效应量汇总。**贡献**：报告首轮三轮平均收益递减——对「无限加速」叙事的重要约束。"
+            },
+            {
+              "title": "A Survey of Self-Evolving Agents: On Path to Artificial Super Intelligence",
+              "url": "https://arxiv.org/abs/2507.21046",
+              "year": "2025",
+              "type": "综述",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "按「进化什么/何时/如何/在哪」系统综述基础模型智能体的自我进化（TMLR 2026）。**机制**：跨模型、记忆、工具、架构四维分类。**贡献**：领域引用最广的入门地图。"
+            },
+            {
+              "title": "A Comprehensive Survey of Self-Evolving AI Agents",
+              "url": "https://arxiv.org/abs/2508.07407",
+              "year": "2025",
+              "type": "综述",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "以反馈回路为核心组织智能体进化方法，覆盖更新目标、领域应用、评估与安全。**机制**：优化器反馈视角的统一框架。**贡献**：配套持续维护的论文清单。[清单](https://github.com/EvoAgentX/Awesome-Self-Evolving-Agents)"
+            },
+            {
+              "title": "A Survey on Self-Evolution of Large Language Models",
+              "url": "https://arxiv.org/abs/2404.14387",
+              "year": "2024",
+              "type": "综述",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "提出「经验获取—精炼—更新—评估」四阶段自我进化分类法。**机制**：迭代循环抽象。**贡献**：早期系统性框架，被后续综述广泛引用。"
+            }
+          ]
+        },
+        {
+          "title": "经典与形式化理论",
+          "entries": [
+            {
+              "title": "Generalized Agent Iteration",
+              "url": "https://arxiv.org/abs/2609.13406",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "用一对轴统一迭代策略改进与 RSI：改进机制是否属于智能体、评估标准是否外部接地。**机制**：形式化二维框架。**贡献**：为「算不算 RSI」提供可操作判据。"
+            },
+            {
+              "title": "Task-centric Self-Improvement",
+              "url": "https://arxiv.org/abs/2602.10014",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "对「在奖励验证输出上微调」的迭代自改进做有限样本分析（ICML 2026）。**机制**：反馈回路中数据接受率随能力上升。**贡献**：证明由易到难课程优于固定任务混合的条件。"
+            },
+            {
+              "title": "The Economics of Recursive Self-Improvement",
+              "url": "https://elasticity.institute/rsi-paper.pdf",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "将「AI 能力→AI 研发→更强能力」建模为弹性网络，推导自我维持加速的条件。**机制**：弹性网络建模。**贡献**：给出可检验的加速判据（Elasticity Institute）。"
+            },
+            {
+              "title": "On the Statistical Limits of Self-Improving Agents",
+              "url": "https://arxiv.org/abs/2510.04399",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "证明分布无关可学习性在自修改下存活的充要条件，并给出「验证+容量上限」护栏（TMLR 2026）。**机制**：VC 理论 + 策略可达族容量约束。**贡献**：自我改进的统计极限定理。"
+            },
+            {
+              "title": "Will Compute Bottlenecks Prevent an Intelligence Explosion?",
+              "url": "https://arxiv.org/abs/2507.23181",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "区分思考速度、算法质量与任务成绩，分析算力瓶颈对智能爆炸的约束。**机制**：瓶颈分解建模。**贡献**：RSI 宏观经济学的实证化讨论。"
+            },
+            {
+              "title": "Self-Improvement in Language Models: The Sharpening Mechanism",
+              "url": "https://arxiv.org/abs/2412.01951",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "把自我改进形式化为「将验证器引导的搜索摊销进更锐利的策略」（ICLR 2025）。**机制**：sharpening 理论 + 覆盖度依赖极限。**贡献**：解释自训练何时有收益、何时退化。"
+            },
+            {
+              "title": "Socratic Learning",
+              "url": "https://arxiv.org/abs/2411.16905",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "立场论文：封闭系统内通过语言游戏递归学习的条件。**机制**：反馈质量/经验覆盖/资源三要素分解。**贡献**：给出闭环学习的假设清单。"
+            },
+            {
+              "title": "A Formulation of Recursive Self-Improvement and Its Possible Efficiency",
+              "url": "https://arxiv.org/abs/1805.06610",
+              "year": "2018",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "受限 RSI 系统的形式化定义与可计算性分析。**机制**：递归改进的形式化。**贡献**：早期严格定义之一。"
+            },
+            {
+              "title": "From Seed AI to Technological Singularity via Recursively Self-Improving Software",
+              "url": "https://arxiv.org/abs/1502.06512",
+              "year": "2015",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "定义 RSI 软件，综述既有方法，提出收敛概念与计算极限。**机制**：种子 AI 谱系分析。**贡献**：RSI 软件工程的早期系统论述。"
+            },
+            {
+              "title": "Bounded Recursive Self-Improvement",
+              "url": "https://arxiv.org/abs/1312.6764",
+              "year": "2013",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "一个已实现的目标导向系统，通过显式有界自我建模循环改进行为。**机制**：有界自指循环。**贡献**：前 LLM 时代的可实现 RSI 案例。"
+            },
+            {
+              "title": "Intelligence Explosion Microeconomics",
+              "url": "https://intelligence.org/files/IEM.pdf",
+              "year": "2013",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "建模决定递归改进加速/平台/爆炸的回报与瓶颈（MIRI 技术报告）。**机制**：微观经济学建模。**贡献**：Yudkowsky 的优化能力-回报分析。"
+            },
+            {
+              "title": "The Singularity: A Philosophical Analysis",
+              "url": "https://consc.net/papers/singularity.pdf",
+              "year": "2010",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "对智能爆炸论证的严格哲学检视（Journal of Consciousness Studies）。**机制**：假设-后果分析。**贡献**：Chalmers 的经典批判性框架。"
+            },
+            {
+              "title": "Optimal Ordered Problem Solver",
+              "url": "https://arxiv.org/abs/cs/0207097",
+              "year": "2004",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "渐近最优程序搜索，复用已有解加速后续求解（Machine Learning）。**机制**：增量程序搜索。**贡献**：自改进搜索的早期最优性结果。"
+            },
+            {
+              "title": "Gödel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements",
+              "url": "https://arxiv.org/abs/cs/0309048",
+              "year": "2003",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "完全自指机器：仅在证明某项重写能提升期望效用后才执行自改写。**机制**：证明引导的自重写。**贡献**：RSI 的理论原型，DGM 等经验化系统的思想源头。"
+            },
+            {
+              "title": "Evolutionary Principles in Self-Referential Learning（1987 毕业论文）",
+              "url": "https://people.idsia.ch/~juergen/diploma1987ocr.pdf",
+              "year": "1987",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "递归改进学习方法的元进化与自指学习机制。**机制**：meta-meta-…-hook。**贡献**：Schmidhuber 的自指学习起点。"
+            },
+            {
+              "title": "Speculations Concerning the First Ultraintelligent Machine",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0065245808604180",
+              "year": "1965",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "智能爆炸论证的源头：能改进机器设计的机器将触发加速的能力增长（Advances in Computers）。**机制**：思想实验。**贡献**：I. J. Good 的原始表述。"
+            }
+          ]
+        }
+      ],
+      "toc": "领域地图、形式化定义、经典自指机器与极限分析"
+    },
+    {
+      "num": 2,
+      "title": "记忆与经验积累",
+      "intro": "更新对象是**文本态知识**：情景记忆、跨任务经验、上下文手册、Markdown 技能文档，以及记忆架构本身。可执行代码技能见 [§4](#sec-4)，编码领域专属经验库见 [§5](#sec-5)。",
+      "sections": [
+        {
+          "title": "反思与经验库",
+          "entries": [
+            {
+              "title": "ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory",
+              "url": "https://arxiv.org/abs/2509.25140",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "从成功与失败轨迹中蒸馏可泛化的推理策略，存入记忆库并注入后续任务指令（ICLR 2026）。**机制**：策略级记忆 + 记忆感知测试时扩展。**贡献**：Google 提出的「推理记忆」范式，WebArena 等长程任务验证。"
+            },
+            {
+              "title": "EvolveR: Self-Evolving LLM Agents through an Experience-Driven Lifecycle",
+              "url": "https://arxiv.org/abs/2510.16079",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "把交互轨迹蒸馏为战略原则，检索复用并在闭环中强化策略（ICML 2026）。**机制**：经验蒸馏→检索→策略强化生命周期。**贡献**：经验闭环与 RL 结合的代表框架。[代码](https://github.com/KnowledgeXLab/EvolveR)"
+            },
+            {
+              "title": "A-MEM: Agentic Memory for LLM Agents",
+              "url": "https://arxiv.org/abs/2502.12110",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "动态链接的笔记网络，组织结构随新经验积累而演化（NeurIPS 2025）。**机制**：Zettelkasten 式记忆 + 自主链接生成与记忆进化。**贡献**：智能体记忆组织的代表设计。[代码](https://github.com/agiresearch/A-mem)"
+            },
+            {
+              "title": "Agent KB: Leveraging Cross-Domain Experience for Agent Problem Solving",
+              "url": "https://arxiv.org/abs/2507.06229",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "跨领域经验知识库，top-k 检索注入后续运行。**机制**：师生双阶段经验构建 + 检索增强。**贡献**：跨任务/跨框架经验迁移的实证。"
+            },
+            {
+              "title": "Agent Workflow Memory",
+              "url": "https://arxiv.org/abs/2409.07429",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "从轨迹中归纳可复用的子目标工作流，离线或在线积累（ICML 2025）。**机制**：工作流归纳 + 示例检索。**贡献**：WebArena 上显著提升成功率与效率。[代码](https://github.com/zorazrw/agent-workflow-memory)"
+            },
+            {
+              "title": "ExpeL: LLM Agents Are Experiential Learners",
+              "url": "https://arxiv.org/abs/2308.10144",
+              "year": "2023",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "从成功/失败轨迹池提取跨任务洞察，支持增删改投票式策展（AAAI 2024）。**机制**：经验抽取 + 洞察库 + 检索。**贡献**：无需权重更新的跨任务经验学习奠基作。[代码](https://github.com/LeapLabTHU/ExpeL)"
+            },
+            {
+              "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+              "url": "https://arxiv.org/abs/2303.11366",
+              "year": "2023",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "将任务反馈转化为言语自我反思存入情景记忆，下次尝试加载（NeurIPS 2023）。**机制**：言语强化 + 情景记忆。**贡献**：经验记忆类方法奠基；决策/编码/推理广泛适用。[代码](https://github.com/noahshinn/reflexion)"
+            },
+            {
+              "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+              "url": "https://arxiv.org/abs/2305.10250",
+              "year": "2023",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "维护并有选择地遗忘长期交互记忆，使响应随时间适应用户（AAAI 2024）。**机制**：艾宾浩斯遗忘曲线式记忆更新。**贡献**：长期陪伴/个性化场景的早期记忆系统。[代码](https://github.com/zhongwanjun/MemoryBank-SiliconFriend)"
+            },
+            {
+              "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+              "url": "https://arxiv.org/abs/2304.03442",
+              "year": "2023",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "记忆流 + 反思 + 规划的架构，使 25 个智能体涌现可信社会行为（UIST 2023）。**机制**：观察-反思-检索循环。**贡献**：反思式记忆架构的源头之一。[代码](https://github.com/joonspk-research/generative_agents)"
+            },
+            {
+              "title": "MemGPT: Towards LLMs as Operating Systems",
+              "url": "https://arxiv.org/abs/2310.08560",
+              "year": "2023",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "用操作系统式分层内存管理让 LLM 自主调度上下文内外信息。**机制**：主/外存分页 + 自编辑记忆。**贡献**：Letta 的前身，记忆基础设施范式。[代码](https://github.com/letta-ai/letta) · 另见 [§14](#sec-14)"
+            }
+          ]
+        },
+        {
+          "title": "上下文工程与技能文档",
+          "entries": [
+            {
+              "title": "Trace2Skill: Distill Trajectory-Local Lessons into Transferable Agent Skills",
+              "url": "https://arxiv.org/abs/2603.25158",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "把执行轨迹中的局部教训蒸馏为技能补丁，聚合成可复用技能文档。**机制**：轨迹→补丁→验证聚合。**贡献**：解决手工技能无法规模化的问题。"
+            },
+            {
+              "title": "SkillOpt: Executive Strategy for Self-Evolving Agent Skills",
+              "url": "https://arxiv.org/abs/2605.23904",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "把单一技能文档作为冻结智能体的外部状态，独立优化器提出有界编辑，仅在严格留出验证增益下接受。**机制**：文档级优化 + 验证门控。**贡献**：微软 AgentOpt 系列之一。[系列](https://microsoft.github.io/SkillOpt/agentopt/) · [轻量版代码](https://github.com/EvolvingLMMs-Lab/SkillOpt-Lite)"
+            },
+            {
+              "title": "WikiSkill: Compiling Agent Experience into Persistent Knowledge for Skill Evolution",
+              "url": "https://arxiv.org/abs/2608.27454",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "把智能体经验编译为可持久维护的知识条目，作为技能持续进化的基底。**机制**：经验→wiki 化知识编译。**贡献**：技能文档的知识库化路线。"
+            },
+            {
+              "title": "SE-GoS: Self-Evolving Graph-of-Skills for Skill Library at Scale",
+              "url": "https://arxiv.org/abs/2609.08228",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "从执行轨迹更新技能图拓扑、边权与检索描述，技能内容与模型冻结。**机制**：图结构技能库进化。**贡献**：大规模技能库的组织与检索方案。"
+            },
+            {
+              "title": "Recuris: Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses",
+              "url": "https://arxiv.org/abs/2608.24876",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "用验证状态与结构化失败反馈进化工作记忆与经验技能。**机制**：双层记忆递归进化。**贡献**：长程任务的工作记忆管理。[代码](https://github.com/Gen-Verse/Recuris)"
+            },
+            {
+              "title": "Metis: Bridging Text and Code Memory for Self-Evolving Agents",
+              "url": "https://arxiv.org/abs/2606.24151",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "在文本记忆与代码记忆之间架桥，以更可执行的形式复用经验。**机制**：双形态记忆桥接。**贡献**：记忆表示形态的系统比较。"
+            },
+            {
+              "title": "Token-Efficient Agent Skill Evolution (Skill-SEC)",
+              "url": "https://arxiv.org/abs/2612.20695",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "自适应经验选择 + 经验收敛判据，削减技能进化的 token 开销。**机制**：样本/过程冗余消除。**贡献**：技能进化成本问题的针对性方案。"
+            },
+            {
+              "title": "Memento-Skills: Let Agents Design Agents",
+              "url": "https://arxiv.org/abs/2603.18743",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "通过反思学习生长可复用 Markdown 技能，冻结骨干 + 学习型技能路由。**机制**：反思式技能生长 + 路由。**贡献**：技能即「智能体设计」的轻量路线。[代码](https://github.com/Memento-Teams/Memento-Skills)"
+            },
+            {
+              "title": "Agentic Context Engineering (ACE)",
+              "url": "https://arxiv.org/abs/2510.04618",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "通过生成-反思-策展把上下文进化为结构化「操作手册」，增量 delta 更新避免上下文坍缩（ICLR 2026）。**机制**：playbook + 增量策展。**贡献**：上下文工程代表作，AppWorld/金融任务验证。[代码](https://github.com/ace-agent/ace)"
+            },
+            {
+              "title": "Dynamic Cheatsheet: Test-Time Learning with Adaptive Memory",
+              "url": "https://arxiv.org/abs/2504.07952",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "测试时维护自适应策略备忘录，跨题复用解题技巧（EACL 2026）。**机制**：测试时记忆策展。**贡献**：AIME 等推理任务上翻倍级提升的轻量方案。"
+            }
+          ]
+        },
+        {
+          "title": "记忆架构的元进化",
+          "entries": [
+            {
+              "title": "Meta Context Engineering via Agentic Skill Evolution",
+              "url": "https://arxiv.org/abs/2601.21557",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "递归",
+              "desc": "双层框架：外层进化「上下文工程技能」，内层用技能产出上下文制品（ICML 2026）。**机制**：技能-制品共同进化。**贡献**：把上下文工程本身变成可进化对象。[代码](https://github.com/metaevo-ai/meta-context-engineering)"
+            },
+            {
+              "title": "Learning to Continually Learn via Meta-learning Agentic Memory Designs (ALMA)",
+              "url": "https://arxiv.org/abs/2602.07755",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "递归",
+              "desc": "元智能体发现可执行的记忆模式与检索/更新机制，从经验中持续改进。**机制**：记忆设计的元学习。**贡献**：记忆架构自动发现。[代码](https://github.com/zksha/alma)"
+            },
+            {
+              "title": "MemEvolve: Meta-Evolution of Agent Memory Systems",
+              "url": "https://arxiv.org/abs/2512.18746",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "联合进化经验知识与「编码-存储-检索-管理」记忆架构本身。**机制**：记忆系统元进化。**贡献**：把记忆机制纳入改进对象。"
+            }
+          ]
+        },
+        {
+          "title": "记忆维护与失败模式",
+          "entries": [
+            {
+              "title": "Library Drift: Diagnosing and Fixing Silent Drift in Self-Evolving Skill Libraries",
+              "url": "https://arxiv.org/abs/2605.19576",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "诊断技能库「静默漂移」，周期性退役低贡献技能并设容量上限。**机制**：贡献审计 + 退役策略。**贡献**：技能库长期健康维护的实证研究。[代码](https://github.com/amazon-science/Self-Evolving-Agents-Ratchet)"
+            },
+            {
+              "title": "Useful Memories Become Faulty When Continuously Updated by LLMs",
+              "url": "https://arxiv.org/abs/2605.12978",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "实证：LLM 持续整合记忆反而使其劣化，保留原始 episode 更稳。**机制**：记忆更新策略对照实验。**贡献**：对「记忆越改越好」直觉的重要反例。[代码](https://github.com/DylanZSZ/Memory-Collapse-Eval)"
+            }
+          ]
+        }
+      ],
+      "toc": "反思、经验库、上下文工程、技能文档与记忆架构"
+    },
+    {
+      "num": 3,
+      "title": "提示词与工作流自我改进",
+      "intro": "优化提示词/指令、以文本反馈驱动「梯度」、搜索工作流图与多智能体拓扑。改进器修改自身代码的工作见 [§5](#sec-5)。",
+      "sections": [
+        {
+          "title": "提示词优化",
+          "entries": [
+            {
+              "title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+              "url": "https://arxiv.org/abs/2507.19457",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "用执行轨迹反思进化提示词，Pareto 选择保留互补候选（ICLR 2026 Oral）。**机制**：反思式变异 + Pareto 档案。**贡献**：以远少于 GRPO 的 rollout 超过 RL，样本效率标杆。[代码](https://github.com/gepa-ai/gepa)"
+            },
+            {
+              "title": "metaTextGrad",
+              "url": "https://arxiv.org/abs/2505.18524",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "优化「优化器自身的提示」，仅在验证集改进时接受更新。**机制**：元级文本梯度。**贡献**：改进器自我改进的提示级实例。"
+            },
+            {
+              "title": "TextGrad: Automatic \"Differentiation\" via Text",
+              "url": "https://arxiv.org/abs/2406.07496",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "把文本批评沿 LLM 调用图反向传播，优化提示、代码等任意文本变量（Nature 2025）。**机制**：文本梯度。**贡献**：复合 AI 系统优化的通用框架。[代码](https://github.com/zou-group/textgrad)"
+            },
+            {
+              "title": "Trace: A Comprehensive Benchmark for Generative Optimization",
+              "url": "https://arxiv.org/abs/2406.16218",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "把执行轨迹当作计算图，用生成式优化器从丰富反馈中产生编辑（NeurIPS 2024）。**机制**：轨迹图 + 生成式优化。**贡献**：超越标量分数的优化信息利用。[项目](https://microsoft.github.io/Trace/)"
+            },
+            {
+              "title": "Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution",
+              "url": "https://arxiv.org/abs/2309.16797",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "同时进化任务提示与生成变异的「变异提示」（ICML 2024）。**机制**：自指突变 + 适应度选择。**贡献**：提示层递归自我改进的经典。"
+            },
+            {
+              "title": "Large Language Models as Optimizers (OPRO)",
+              "url": "https://arxiv.org/abs/2309.03409",
+              "year": "2023",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "把历史指令与分数喂给优化器模型，迭代提出更优候选（ICLR 2024）。**机制**：分数轨迹上下文优化。**贡献**：「LLM 即优化器」范式开端。[代码](https://github.com/google-deepmind/opro)"
+            },
+            {
+              "title": "EvoPrompt: Connecting LLMs with Evolutionary Algorithms Yields Powerful Prompt Optimizers",
+              "url": "https://arxiv.org/abs/2309.08532",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "用 GA/DE 等进化算子在离散提示空间迭代搜索。**机制**：进化算法 + LLM 变异。**贡献**：进化式提示优化代表。"
+            },
+            {
+              "title": "Automatic Prompt Optimization with \"Gradient Descent\" and Beam Search (ProTeGi)",
+              "url": "https://arxiv.org/abs/2305.03495",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "把任务错误转成自然语言「梯度」，束搜索编辑提示（EMNLP 2023）。**机制**：文本梯度 + 束搜索。**贡献**：无需模型参数的提示优化早期代表。"
+            },
+            {
+              "title": "Large Language Models Are Human-Level Prompt Engineers (APE)",
+              "url": "https://arxiv.org/abs/2211.01910",
+              "year": "2022",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "从输入输出示范生成候选指令，模型自评分筛选（ICLR 2023）。**机制**：指令生成 + 打分选择。**贡献**：自动提示工程奠基作。[项目](https://sites.google.com/view/automatic-prompt-engineer)"
+            },
+            {
+              "title": "Eliciting Knowledge from Language Models Using Automatically Generated Prompts (AutoPrompt)",
+              "url": "https://arxiv.org/abs/2010.15980",
+              "year": "2020",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "自动生成触发词从预训练模型抽取知识（EMNLP 2020）。**机制**：梯度引导的离散提示搜索。**贡献**：「让模型自己写提示」的早期工作。[代码](https://github.com/ucinlp/autoprompt)"
+            }
+          ]
+        },
+        {
+          "title": "工作流与拓扑搜索",
+          "entries": [
+            {
+              "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
+              "url": "https://arxiv.org/abs/2612.16328",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "双时间尺度：任务时按证据选择执行器与组件，轮间按失败机制提出模型/外壳/联合修订并验证准入。**机制**：类型化 Living Pool + 执行验证门控。**贡献**：首遇迁移与批内进化分开评测的严格协议。"
+            },
+            {
+              "title": "Multi-agent Architecture Search via Agentic Supernet (MaAS)",
+              "url": "https://arxiv.org/abs/2502.04180",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "从智能体超网中按查询采样架构（ICML 2025）。**机制**：agentic supernet + 条件采样。**贡献**：查询自适应的多智能体架构。"
+            },
+            {
+              "title": "EvoAgentX: An Automated Framework for Evolving Agentic Workflows",
+              "url": "https://arxiv.org/abs/2507.03616",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "统一工作流生成、执行、评估与进化优化，内置 AFlow/TextGrad/MIPRO 等算法。**机制**：多算法进化框架。**贡献**：工作流进化的工程化平台。[代码](https://github.com/EvoAgentX/EvoAgentX)"
+            },
+            {
+              "title": "AFlow: Automating Agentic Workflow Generation",
+              "url": "https://arxiv.org/abs/2410.10762",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "把工作流表示为算子组合代码，MCTS 在可执行空间搜索结构与提示（ICLR 2025）。**机制**：代码化工作流 + 树搜索。**贡献**：工作流自动生成的代表作。[代码](https://github.com/FoundationAgents/AFlow)"
+            },
+            {
+              "title": "AgentSquare: Automatic LLM Agent Search in Modular Design Space",
+              "url": "https://arxiv.org/abs/2410.06153",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "在模块化设计空间搜索模块组合，并生成新模块实现（ICLR 2025）。**机制**：模块演化 + 性能预测器。**贡献**：模块化智能体自动设计。[代码](https://github.com/tsinghua-fib-lab/AgentSquare)"
+            },
+            {
+              "title": "Language Agents as Optimizable Graphs (GPTSwarm)",
+              "url": "https://arxiv.org/abs/2402.16823",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "把智能体间连接变为可学习边，优化通信图（ICML 2024）。**机制**：图优化 + 自组织。**贡献**：多智能体拓扑学习的早期代表。[代码](https://github.com/metauto-ai/gptswarm)"
+            },
+            {
+              "title": "Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs (MIPRO)",
+              "url": "https://arxiv.org/abs/2406.11695",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "多阶段 LM 程序的指令与示范联合优化（EMNLP 2024）。**机制**：贝叶斯代理搜索 + 信用分配。**贡献**：DSPy 核心优化器。[代码](https://github.com/stanfordnlp/dspy)"
+            },
+            {
+              "title": "Symbolic Learning Enables Self-Evolving Agents",
+              "url": "https://arxiv.org/abs/2406.18532",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "以语言损失反向传播联合修订流水线结构、提示与工具（AI Open 2025）。**机制**：符号「梯度」+ 网络级更新。**贡献**：把整个智能体网络当作可训练对象。[代码](https://github.com/aiwaves-cn/agents)"
+            },
+            {
+              "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+              "url": "https://arxiv.org/abs/2310.03714",
+              "year": "2023",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "声明式 LM 程序按用户指标编译，优化提示与示范（ICLR 2024）。**机制**：模块化程序 + teleprompter 优化器。**贡献**：LM 程序化优化的事实标准。[代码](https://github.com/stanfordnlp/dspy)"
+            }
+          ]
+        }
+      ],
+      "toc": "提示优化、文本梯度、工作流与拓扑搜索"
+    },
+    {
+      "num": 4,
+      "title": "工具创造与环境交互",
+      "intro": "合成**可执行**的工具与代码技能、生成/改造训练环境、在计算机与 GUI 操作中积累能力。文本态技能文档见 [§2](#sec-2)。",
+      "sections": [
+        {
+          "title": "",
+          "entries": [
+            {
+              "title": "CASCADE: Cumulative Agentic Skill Creation through Autonomous Development and Evolution",
+              "url": "https://www.nature.com/articles/s42256-026-01350-5",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "从「LLM+工具使用」走向「LLM+技能习得」：通过持续学习与自反思两个元技能掌握复杂外部工具并沉淀可执行技能（Nature Machine Intelligence）。**机制**：web 搜索/代码抽取/记忆 + 知识图谱反思。**贡献**：SciSkillBench 116 个材料/化学任务上技能跨模型复用。[代码](https://github.com/CederGroupHub/CASCADE)"
+            },
+            {
+              "title": "FlowEvo: Compiling Successful Workflows into Validated Callable Artifacts",
+              "url": "https://arxiv.org/abs/2607.21596",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "把成功工作流编译为验证过的可调用技能，供执行或供工作流生成参考。**机制**：工作流→技能编译。**贡献**：过程性经验的代码化沉淀。[代码](https://github.com/DEFENSE-SEU/FlowEvo)"
+            },
+            {
+              "title": "VideoResearcher: Self-Improving Tool Design for Long-Video Understanding",
+              "url": "https://arxiv.org/abs/2609.19664",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "求解与进化双循环：读工具使用轨迹、构建并验证可执行视频工具、复用于后续推理。**机制**：工具设计自改进。**贡献**：长视频理解的工具进化。"
+            },
+            {
+              "title": "AnchorGUI: Asymmetric Memory for Dual-Scale Learning in GUI Navigation",
+              "url": "https://arxiv.org/abs/2609.15457",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "把意外 GUI 结果转为即时纠正的视觉证据与跨尝试复用的策略（ECCV 2026）。**机制**：双尺度非对称记忆。**贡献**：GUI 导航中的经验复用。"
+            },
+            {
+              "title": "EnvHarness: Awakening Static Worlds for Agent Learning",
+              "url": "https://arxiv.org/abs/2608.19880",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "从智能体失败轨迹合成可编程插件组件包裹静态环境，支持策略与环境共同进化。**机制**：失败驱动的环境插件化。**贡献**：让静态世界变成可学习课程。"
+            },
+            {
+              "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+              "url": "https://arxiv.org/abs/2611.31198",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "多模态搜索智能体从自身失败中生成新工具并复用，13 个基准一致提升（Findings of EMNLP 2026）。**机制**：失败驱动工具生成 + 复用。**贡献**：工具自生成的规模化验证。[代码](https://github.com/uclanlp/OpenVLHarness)"
+            },
+            {
+              "title": "Learning from Failure: Inference-Time Self-Improvement for Computer-Use Agents",
+              "url": "https://arxiv.org/abs/2606.31270",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "计算机操作智能体从失败中积累经验，推理时自改进。**机制**：失败案例→经验积累。**贡献**：GUI/计算机操作场景的测试时自改进。"
+            },
+            {
+              "title": "Alita-G: Self-Evolving Generative Agent for Agent Generation",
+              "url": "https://arxiv.org/abs/2510.23601",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "从成功轨迹生成、抽象并策展可复用 MCP 工具，把通才智能体变成领域专家。**机制**：轨迹→MCP 工具蒸馏。**贡献**：工具自生成的可扩展路线。"
+            },
+            {
+              "title": "Alita: Generalist Agent Enabling Scalable Agentic Reasoning with Minimal Predefinition and Maximal Self-Evolution",
+              "url": "https://arxiv.org/abs/2505.20286",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "最小预定义、最大自进化：按需自生成 MCP 工具而非预置工具集。**机制**：工具按需合成 + 复用。**贡献**：GAIA 上以极简脚手架取得强结果。"
+            },
+            {
+              "title": "Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?",
+              "url": "https://arxiv.org/abs/2511.13646",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "从最小 bash 脚手架出发，解题过程中即时创建并修订自己的工具。**机制**：运行时工具合成。**贡献**：工具随任务即时进化（容器内持久性有限）。[代码](https://github.com/OpenAutoCoder/live-swe-agent)"
+            },
+            {
+              "title": "PolySkill: Inducing Polymorphic Skill Abstractions",
+              "url": "https://arxiv.org/abs/2510.15863",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "归纳多态技能抽象，使学到的技能泛化到原始场景之外。**机制**：多态技能抽象。**贡献**：技能跨站点泛化。[代码](https://github.com/simonucl/PolySkill)"
+            },
+            {
+              "title": "OS-Copilot: Towards Generalist Computer Agents with Self-Improvement",
+              "url": "https://arxiv.org/abs/2402.07456",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "通用计算机操作智能体 FRIDAY，通过积累交互经验与工具持续提升任务能力。**机制**：自定向学习 + 工具库积累。**贡献**：操作系统级自我改进智能体。[代码](https://github.com/OS-Copilot/OS-Copilot)"
+            },
+            {
+              "title": "EnvGen: Generating and Adapting Environments via LLMs for Training Embodied Agents",
+              "url": "https://arxiv.org/abs/2403.12014",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "LLM 生成并自适应调整训练环境，缓解固定环境过拟合。**机制**：环境生成 + 难度适配。**贡献**：训练环境自动化的代表。"
+            },
+            {
+              "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+              "url": "https://arxiv.org/abs/2305.16291",
+              "year": "2023",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "Minecraft 中的终身学习智能体：自动课程 + 迭代提示 + 不断生长的可执行技能库（TMLR 2024）。**机制**：自验证程序入库 + 技能组合检索。**贡献**：技能库范式奠基，被后续大量工作复用。[代码](https://github.com/MineDojo/Voyager) · 另见 [§9](#sec-9)、[§11](#sec-11)"
+            },
+            {
+              "title": "Large Language Models as Tool Makers (LATM)",
+              "url": "https://arxiv.org/abs/2305.17126",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "强模型制造可复用工具（函数），弱模型调用工具解题（ICLR 2024）。**机制**：工具制造-使用分工。**贡献**：工具合成降低成本的代表方案。"
+            },
+            {
+              "title": "CREATOR: Tool Creation for Disentangling Abstract and Concrete Reasoning",
+              "url": "https://arxiv.org/abs/2305.14318",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "通过文档创建工具，解耦抽象设计与具体执行。**机制**：文档→工具创建。**贡献**：工具创造范式的早期对照。"
+            }
+          ]
+        }
+      ],
+      "toc": "可执行技能库、工具合成、环境生成、计算机操作"
+    },
+    {
+      "num": 5,
+      "title": "自我修改智能体与代码自我改进",
+      "intro": "智能体**改写自身实现/控制逻辑**并将改动延续到后续轮次——RSI 的核心谱系；以及软件工程领域的经验复用与修复训练。",
+      "sections": [
+        {
+          "title": "自指与自我修改系统",
+          "entries": [
+            {
+              "title": "Harness²: Recursive Agent Harnessing for an Open World",
+              "url": "https://arxiv.org/abs/2610.14224",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "递归",
+              "desc": "在当前任务上提出并探测外壳编辑，再把经验用于修订「改进外壳」本身。**机制**：任务级+改进级双层递归。**贡献**：Google Research 的开放世界外壳递归。[代码](https://github.com/google-research/harness2)"
+            },
+            {
+              "title": "MetaRSI / RSI²: A Meta-Recursive Self-Improving System for RSI Systems Themselves",
+              "url": "https://arxiv.org/abs/2609.06396",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "把数据/外壳/模型改进组合为受调度算子，元策略跨周期修订调度本身。**机制**：元递归调度。**贡献**：「改进自我改进的过程」的系统化尝试。"
+            },
+            {
+              "title": "Ouroboros: A Self-Developing Frontier Coding Agent with Reviewed Core Evolution",
+              "url": "https://arxiv.org/abs/2608.08311",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "前沿编码智能体自我开发，核心修改经评审后落地，附运行清单与公开逐任务轨迹。**机制**：评审门控的核心进化。**贡献**：可审计的自我开发流程。"
+            },
+            {
+              "title": "Mendel Gödel Machine: Recursive Self-Improving Coding Agents via Comparative Evolution",
+              "url": "https://arxiv.org/abs/2608.07645",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "递归",
+              "desc": "从档案而非单次失败推导自修改，跨任务比较 + 跨谱系杂交。**机制**：比较进化 + 反应范变异。**贡献**：DGM 谱系的比较式扩展。[代码](https://github.com/RealLcz/MGM)"
+            },
+            {
+              "title": "Metaⁿ: Recursive Self-Improvement through Emergent Depth",
+              "url": "https://arxiv.org/abs/2608.24735",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "固定元操作反复作用于不断生长的求解器栈，生成预处理代码与可复用助手。**机制**：层级递归 + 档案保留。**贡献**：有限深度内逐层抬升视角（元操作本身固定）。[代码](https://github.com/minnesotanlp/meta-n)"
+            },
+            {
+              "title": "MOSS: Self-Evolution through Source-Level Rewriting in Autonomous Agent Systems",
+              "url": "https://arxiv.org/abs/2605.22794",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "递归",
+              "desc": "重写路由/钩子/状态管理/分发代码，健康检查 + 人工授权后切换容器。**机制**：源码级重写 + 晋级门控。**贡献**：生产级自修改的安全流程。[代码](https://github.com/hkgai-official/Moss)"
+            },
+            {
+              "title": "MetaSkill-Evolve: RSI of LLM Agents via Two-Timescale Meta-Skill Evolution",
+              "url": "https://arxiv.org/abs/2607.05297",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "快循环进化任务技能，慢循环进化 Analyzer/Retriever/Allocator/Proposer/Evolver 的元技能。**机制**：双时间尺度元技能进化。**贡献**：改进管线自身的可进化化。"
+            },
+            {
+              "title": "Meta-Harness: End-to-End Optimization of Model Harnesses",
+              "url": "https://arxiv.org/abs/2603.28052",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "外部编码智能体从历史候选源码、分数与轨迹生成完整外壳程序（COLM 2026）。**机制**：整程序搜索。**贡献**：把整个可执行外壳作为优化对象。[代码](https://github.com/stanford-iris-lab/meta-harness)"
+            },
+            {
+              "title": "Hyperagents",
+              "url": "https://arxiv.org/abs/2603.19461",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "递归",
+              "desc": "任务智能体与可编辑元智能体合为一个程序，改进任务行为与产生改进的机制。**机制**：元级自修改 + 跨域迁移。**贡献**：Meta FAIR 的自指框架，附实验日志。[代码](https://github.com/facebookresearch/HyperAgents)"
+            },
+            {
+              "title": "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses",
+              "url": "https://arxiv.org/abs/2609.24972",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "编辑预算退火 + 泄漏检查 + 噪声调整准入，防止外壳自改进记住进化任务。**机制**：正则化程序搜索。**贡献**：OOD 增益保持的严格协议。[代码](https://github.com/google-research/rrsi)"
+            },
+            {
+              "title": "Self-Harness: Harnesses That Improve Themselves",
+              "url": "https://arxiv.org/abs/2606.09498",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "识别失败模式→提出模型专属外壳修改→回归验证保留。**机制**：失败驱动编辑 + 双split回归。**贡献**：外壳自改进的轻量闭环。[代码](https://github.com/qzzqzzb/Self-Harness)"
+            },
+            {
+              "title": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
+              "url": "https://arxiv.org/abs/2505.22954",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "递归",
+              "desc": "编码智能体修改自身代码，在基准上验证后代，开放式档案支持多谱系分支（ICLR 2026）。**机制**：经验验证替代证明 + 档案进化。**贡献**：Gödel Machine 的经验化里程碑；SWE-bench 20→50%。[代码](https://github.com/jennyzzt/dgm) · [博客](https://sakana.ai/dgm/)"
+            },
+            {
+              "title": "Huxley-Gödel Machine (HGM)",
+              "url": "https://arxiv.org/abs/2510.21614",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "递归",
+              "desc": "指出「自身分数≠元生产力」错配，用后代聚合的 Clade Meta Productivity 指导谱系扩展。**机制**：CMP 估计 + Thompson 采样预算分配。**贡献**：以「产生更好后代的能力」为选择目标。[代码](https://github.com/metauto-ai/HGM)"
+            },
+            {
+              "title": "A Self-Improving Coding Agent (SICA)",
+              "url": "https://arxiv.org/abs/2504.15228",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "递归",
+              "desc": "让档案中最佳智能体修订自己的多文件 Python 代码库（工具、子智能体、控制流）。**机制**：自编辑 + 基准回归。**贡献**：SWE-bench Verified 上的自改进实证。[代码](https://github.com/MaximeRobeyns/self_improving_coding_agent)"
+            },
+            {
+              "title": "Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement",
+              "url": "https://arxiv.org/abs/2410.04444",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "递归",
+              "desc": "智能体在运行时检查并重写自身决策逻辑、动作空间与修改例程（ACL 2025）。**机制**：monkey-patch 式自指修改。**贡献**：不依赖固定优化例程的自指框架。[代码](https://github.com/Arvid-pku/Godel_Agent)"
+            },
+            {
+              "title": "Automated Design of Agentic Systems (ADAS)",
+              "url": "https://arxiv.org/abs/2408.08435",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "元智能体用代码发明新智能体架构，评估后存入档案供后续设计参考（ICLR 2025）。**机制**：元级编程搜索 + 档案。**贡献**：「智能体设计自动化」命名之作。[代码](https://github.com/ShengranHu/ADAS)"
+            },
+            {
+              "title": "Self-Taught Optimizer (STOP)",
+              "url": "https://arxiv.org/abs/2310.02304",
+              "year": "2023",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "递归",
+              "desc": "LLM 编写的脚手架程序改进「负责产生进一步改进的程序」（COLM 2024）。**机制**：改进器自改进。**贡献**：递归自我改进代码生成的早期实证（基模冻结）。[代码](https://github.com/microsoft/stop)"
+            }
+          ]
+        },
+        {
+          "title": "外壳工程与失败诊断",
+          "entries": [
+            {
+              "title": "SoL-Pi: Recursively Scaling Auto-Research Loops for Efficient Agent Harness",
+              "url": "https://arxiv.org/abs/2609.20519",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "跨多环境规模化外壳搜索，保留通过选择的四个效率机制，token 流量降约 45–49%。**机制**：大规模自动研究循环。**贡献**：效率导向的外壳进化。[代码](https://github.com/NVlabs/SoL-Pi)"
+            },
+            {
+              "title": "PluginRSI: Recursive Improvement of Agent Harnesses with Reusable Plugins",
+              "url": "https://arxiv.org/abs/2609.32423",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "外壳原子化为插件，单插件变异入共享库，跨迭代重组工作流。**机制**：插件变异 + 重组。**贡献**：细粒度可复用外壳进化。[代码](https://github.com/syr-cn/PluginRSI)"
+            },
+            {
+              "title": "Evolving Agents in the Dark (RHO)",
+              "url": "https://arxiv.org/abs/2606.05922",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "无真值评分下用任务回放与自我偏好筛选外壳更新。**机制**：回顾式自偏好优化。**贡献**：无验证器场景的外壳改进。[代码](https://github.com/wbopan/retro-harness)"
+            },
+            {
+              "title": "HarnessFix: Diagnosing and Repairing Harness Flaws from Failed Trajectories",
+              "url": "https://arxiv.org/abs/2606.06324",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "以失败轨迹诊断外壳缺陷，修复仅在验证集评估通过后准入。**机制**：故障诊断 + 验证门控。**贡献**：把排障变成进化信号。"
+            },
+            {
+              "title": "Continual Harness: Online Adaptation for Self-Improving Foundation Agents",
+              "url": "https://arxiv.org/abs/2605.09998",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "单一连续轨迹内在线精炼提示、子智能体、技能与记忆，可扩展到权重共学。**机制**：无重置在线适应。**贡献**：长时程部署场景的持续适应。[代码](https://github.com/sethkarten/continual-harness)"
+            },
+            {
+              "title": "Agentic Harness Engineering (AHE)",
+              "url": "https://arxiv.org/abs/2604.25850",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "可观测性驱动：每次编辑声明预期轨迹特征，在后续任务中验证。**机制**：可观测编辑 + 预测验证。**贡献**：外壳编辑的可审计性。"
+            },
+            {
+              "title": "HarnessBank: Semantic Gene-Bank Search with Gated Verification",
+              "url": "https://arxiv.org/abs/2607.13683",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "按「修改位置×失败病理」索引外壳基因库，三重门控过滤候选。**机制**：语义基因库 + 门控筛查。**贡献**：七基准稳定提升 5.1–15.4%（作者报告）。"
+            },
+            {
+              "title": "AutoHarness: Improving LLM Agents by Automatically Synthesizing a Code Harness",
+              "url": "https://arxiv.org/abs/2603.03329",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "从环境反馈合成并迭代精炼可执行外壳，145 个 TextArena 游戏消除非法动作。**机制**：代码外壳合成。**贡献**：约束满足式外壳自动化。"
+            }
+          ]
+        },
+        {
+          "title": "软件工程经验与修复",
+          "entries": [
+            {
+              "title": "Learning from Repair Experience (EvoRepair)",
+              "url": "https://arxiv.org/abs/2605.30105",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "质量评分的漏洞修复经验库，跨长程修复复用（ICSE 2027）。**机制**：经验评分 + 检索复用。**贡献**：安全修复领域的经验积累。[代码](https://github.com/iSEngLab/Learn-from-Repair-Experience)"
+            },
+            {
+              "title": "Socratic-SWE: Self-Evolving Coding Agents via Trace-Derived Agent Skills",
+              "url": "https://arxiv.org/abs/2606.07412",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "蒸馏求解轨迹为技能、生成针对性修复任务，联合训练生成器/求解器。**机制**：技能蒸馏 + 课程自生成。**贡献**：SWE 自进化训练闭环（后期饱和）。"
+            },
+            {
+              "title": "yoyo-evolve",
+              "url": "https://github.com/yologdev/yoyo-evolve",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "递归",
+              "desc": "公开自我进化自身源码的编码智能体：200 行 Rust 起步，全部提交由智能体编写并测试门控。**机制**：公开自修改 + 测试门控。**贡献**：可全程旁观的自进化实验。"
+            },
+            {
+              "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
+              "url": "https://arxiv.org/abs/2612.03069",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "四个智能体将自验证纠错经验转化为可复用技能，权重冻结、无标注反馈。**机制**：纠错→技能积累→技能辅助解答→再纠错。**贡献**：测试时自进化循环在四个 LLM 上平均 +14.3pp。"
+            },
+            {
+              "title": "Grounded Recursive Self-Improvement of Robot Agents",
+              "url": "https://arxiv.org/abs/2611.39595",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "机器人智能体仅改写自身文本 Harness，每条事实由实测验证，在未见任务族上达 L3 级迁移。**机制**：Harness 文本自改 + 静态门控 + 配对验证。**贡献**：六级别 RSI 评测体系在具身领域的首次系统应用。"
+            },
+            {
+              "title": "Recursively Self-Improving LLM Agents with Causality-Driven Exploration",
+              "url": "https://arxiv.org/abs/2611.39123",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "揭示自改进搜索中结果复用导致假阳性膨胀（11% vs 预期 5%），提出 Lock Before Reveal 保持无偏估计。**机制**：因果奖励驱动探索 + 批次锁定。**贡献**：自改进搜索中的统计有效性保护。"
+            },
+            {
+              "title": "RSI-Opt: Recursive Self-Improvement Optimizer Agents For Model Training",
+              "url": "https://arxiv.org/abs/2610.32026",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "元智能体递归进化提示词、策略手册、优化器代码库与决策节奏来调优神经网络训练。**机制**：多对象同时进化（提示词→代码→决策）。**贡献**：策略跨模型迁移的递归优化框架。"
+            },
+            {
+              "title": "Recursive Self-Improvement on a Budget: Scoring Code Edits Before They Run",
+              "url": "https://arxiv.org/abs/2610.29121",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "在完整执行前预判代码编辑质量，降低自改进的计算开销。**机制**：执行前评分 + 预算约束。**贡献**：低成本自改进的实用化路径。"
+            },
+            {
+              "title": "Recursive Self-Evolving Agents via Held-Out Selection",
+              "url": "https://arxiv.org/abs/2606.28374",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "使用留出验证集进行自进化智能体选择的通用方法。**机制**：留出选择 + 迭代进化。**贡献**：防止进化过拟合的评估范式。"
+            },
+            {
+              "title": "SWE-Exp: Experience-Driven Software Engineering Agents",
+              "url": "https://arxiv.org/abs/2507.23361",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "从既往 issue 解决轨迹蒸馏经验库，新 issue 时查询复用。**机制**：轨迹→经验库→检索。**贡献**：SWE 任务的经验复用实证。[代码](https://github.com/YerbaPage/SWE-Exp)"
+            },
+            {
+              "title": "SE-Agent: Self-Evolution Trajectory Optimization",
+              "url": "https://github.com/JARVIS-Xs/SE-Agent",
+              "year": "2025",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "通过 Revision/Recombination/Refinement 在轨迹层自我进化，SWE-bench Verified 报告 80%（作者报告）。**机制**：轨迹级修订-重组-精炼。**贡献**：多步推理的轨迹优化框架。"
+            },
+            {
+              "title": "Test-Time Learning with an Evolving Library",
+              "url": "https://arxiv.org/abs/2605.14477",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "测试时通过演化技能库积累并复用经验，无需梯度更新。**机制**：演化库 + 测试时学习。**贡献**：测试时自改进的库管理范式。"
+            },
+            {
+              "title": "Test-time Recursive Thinking: Self-Improvement without External Feedback",
+              "url": "https://arxiv.org/abs/2602.03094",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "无需外部反馈的推理时递归思考，模型靠内在信号改进自身输出。**机制**：内省式递归推理。**贡献**：无监督自改进的先驱探索。"
+            },
+            {
+              "title": "Policy of Thoughts: Scaling LLM Reasoning via Test-time Policy Evolution",
+              "url": "https://arxiv.org/abs/2601.20379",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "测试时策略演化实现推理扩展，将思考步骤视为可进化策略。**机制**：思考策略进化 + 测试时扩展。**贡献**：推理时策略搜索的新范式。"
+            },
+            {
+              "title": "Teaching Large Language Models to Self-Debug",
+              "url": "https://arxiv.org/abs/2304.05128",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "教模型检查执行结果、解释代码并迭代修复（ICLR 2024）。**机制**：执行反馈 + 迭代提示。**贡献**：自调试基础方法（当前轮改进）。"
+            },
+            {
+              "title": "AgentCoder: Multi-Agent Code Generation with Iterative Testing and Optimisation",
+              "url": "https://arxiv.org/abs/2312.13010",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "程序员/测试设计者/测试执行者三智能体反馈循环迭代修复代码。**机制**：测试驱动多智能体循环。**贡献**：当前轮代码修复的经典对照。"
+            }
+          ]
+        }
+      ],
+      "toc": "改写自身实现的智能体、软件工程经验复用"
+    },
+    {
+      "num": 6,
+      "title": "多智能体协作与共同进化",
+      "intro": "改进来自**智能体间交互或种群结构**：团队进化、经验共享、社交自我博弈、评估器协同进化。以权重更新为主要产物的自我博弈训练见 [§8](#sec-8)。",
+      "sections": [
+        {
+          "title": "",
+          "entries": [
+            {
+              "title": "MetaShare: Failure-Aware Collective Self-Improvement for Open-Ended Agents",
+              "url": "https://arxiv.org/abs/2610.21887",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "跨谱系共享带符号性能变化的成功/失败修改，任务盲审计员提示未探索策略类别。**机制**：签名化经验共享 + 审计。**贡献**：群体级失败感知自改进。"
+            },
+            {
+              "title": "The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators",
+              "url": "https://arxiv.org/abs/2606.26294",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "评估判据进入搜索循环：epoch 内固定、边界处修订，对抗目标纠正评审过度接收。**机制**：智能体-评估器红皇后共进化。**贡献**：防止评估标准被「刷穿」。"
+            },
+            {
+              "title": "Who Grades the Grader? Co-Evolving Evaluation Metrics and Skills",
+              "url": "https://arxiv.org/abs/2607.12790",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "递归",
+              "desc": "评估指标与技能共同进化，缓解「评分者不变而技能被过拟合」。**机制**：Double Ratchet 双棘轮。**贡献**：评估器漂移的对策。[代码](https://github.com/amazon-science/Self-Evolving-Agents-Double-Ratchet) · 另见 [§7](#sec-7)"
+            },
+            {
+              "title": "Evolve as a Team (Meta-Team): Collaborative Self-Evolution for LLM-based Multi-Agent Systems",
+              "url": "https://arxiv.org/abs/2605.29790",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "任务后通信更新个体脚手架、协作契约与团队组织，经验跨任务携带。**机制**：团队级反思 + 持久协作规则。**贡献**：把「团队」作为进化单位。"
+            },
+            {
+              "title": "CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery",
+              "url": "https://arxiv.org/abs/2604.01658",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "长运行多智能体 + 共享持久记忆 + 分离评估器，面向开放式发现。**机制**：共享记忆 + 评估分离。**贡献**：长时程多智能体进化基础设施。[代码](https://github.com/Human-Agent-Society/CORAL)"
+            },
+            {
+              "title": "SAGE: Multi-Agent Self-Evolution for LLM Reasoning",
+              "url": "https://arxiv.org/abs/2603.15255",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "多智能体生成并筛选推理经验，用于持续进化。**机制**：群体经验生成-筛选。**贡献**：推理能力的群体自进化。"
+            },
+            {
+              "title": "Group-Evolving Agents: Open-Ended Self-Improvement via Experience Sharing",
+              "url": "https://arxiv.org/abs/2602.04837",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "以群体为单一进化单位，早期探索多样性经共享而非孤立分支保留。**机制**：群体经验共享 + 框架级补丁。**贡献**：DGM 谱系的群体化扩展。"
+            },
+            {
+              "title": "Learning to Self-Evolve",
+              "url": "https://arxiv.org/abs/2603.18620",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "学习自我进化策略本身，而不仅是进化产物。**机制**：进化策略元学习。**贡献**：进化机制可学习化的探索。"
+            },
+            {
+              "title": "Self-Improving LLM Agents at Test-Time",
+              "url": "https://arxiv.org/abs/2510.07841",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "测试时通过反思与重试实现无需训练的自我改进。**机制**：测试时反思重试。**贡献**：纯推理时自改进的通用框架。"
+            },
+            {
+              "title": "EvoAgent: Towards Automatic Multi-Agent Generation via Evolutionary Algorithms",
+              "url": "https://arxiv.org/abs/2406.14228",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "变异/交叉/选择把专门化智能体扩展为多样化多智能体系统（NAACL 2025）。**机制**：进化算法生成智能体种群。**贡献**：多智能体自动生成的代表。"
+            },
+            {
+              "title": "Richelieu: Self-Evolving LLM-Based Agents for AI Diplomacy",
+              "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/df2d62b96a4003203450cf89cd338bb7-Abstract-Conference.html",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "自博弈评估经验入记忆，后续对局检索以改进战略规划与谈判（NeurIPS 2024）。**机制**：自博弈 + 经验记忆。**贡献**：复杂博弈中的自我进化。"
+            },
+            {
+              "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+              "url": "https://arxiv.org/abs/2305.14325",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "多实例迭代提案与同行批判收敛到更准确答案（ICML 2024）。**机制**：辩论式当前轮改进。**贡献**：多智能体辩论奠基（无持久改变）。"
+            },
+            {
+              "title": "Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate",
+              "url": "https://arxiv.org/abs/2305.19118",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "对抗式辩论 + 裁判对抗迭代反思中的思维退化（EMNLP 2024）。**机制**：对抗辩论。**贡献**：辩论机制的重要对照。"
+            }
+          ]
+        }
+      ],
+      "toc": "辩论、团队进化、经验共享、评估器协同进化"
+    },
+    {
+      "num": 7,
+      "title": "自动评测与反馈",
+      "intro": "自我纠错与验证的基础方法、评判器/奖励模型训练，以及「如何正确度量自我改进」的方法学与证据审计。具体基准见 [§12](#sec-12)。",
+      "sections": [
+        {
+          "title": "自我纠错与验证基础",
+          "entries": [
+            {
+              "title": "SETS: Self-Verification and Self-Correction for Improved Test-Time Scaling",
+              "url": "https://arxiv.org/abs/2501.19306",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "采样-自验证-自纠错单循环突破投票/奖励打分平台期。**机制**：验证-纠错联合扩展。**贡献**：自纠错与测试时扩展的结合。"
+            },
+            {
+              "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+              "url": "https://arxiv.org/abs/2303.17651",
+              "year": "2023",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "同一模型兼任生成器/批评者/精炼者，多轮迭代改进输出（NeurIPS 2023）。**机制**：自反馈循环。**贡献**：有界自我精炼的奠基作。[代码](https://github.com/madaan/self-refine)"
+            },
+            {
+              "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+              "url": "https://arxiv.org/abs/2310.01798",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "无可靠外部反馈时内在自纠错可能降低推理质量（ICLR 2024）。**机制**：受控对照实验。**贡献**：自我改进研究的关键负向基线。"
+            },
+            {
+              "title": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+              "url": "https://arxiv.org/abs/2309.11495",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "先规划并回答独立验证问题再修订响应（ACL 2024 Findings）。**机制**：验证链。**贡献**：结构化自验证代表。"
+            },
+            {
+              "title": "CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing",
+              "url": "https://arxiv.org/abs/2305.11738",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "用外部工具验证输出并把证据转为迭代纠错（ICLR 2024）。**机制**：工具交互式批评。**贡献**：外部证据驱动自纠错。"
+            },
+            {
+              "title": "Let's Verify Step by Step",
+              "url": "https://arxiv.org/abs/2305.20050",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "训练过程奖励模型对中间推理步骤打分（ICLR 2024）。**机制**：过程监督 PRM。**贡献**：过程级验证的基础工作。"
+            },
+            {
+              "title": "Language Agent Tree Search (LATS)",
+              "url": "https://arxiv.org/abs/2310.04406",
+              "year": "2023",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "MCTS + 模型价值估计 + 环境反馈 + 自反思统一推理/行动/规划（ICML 2024）。**机制**：树搜索 + 反思。**贡献**：测试时搜索的代表（不更新权重）。[代码](https://github.com/andyz245/LanguageAgentTreeSearch)"
+            },
+            {
+              "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+              "url": "https://arxiv.org/abs/2203.11171",
+              "year": "2022",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "采样多样推理路径取最一致答案（ICLR 2023）。**机制**：多数投票。**贡献**：无训练自一致性基线，自生成奖励的常用信号。"
+            }
+          ]
+        },
+        {
+          "title": "评判器与奖励模型训练",
+          "entries": [
+            {
+              "title": "Inference-Time Scaling for Generalist Reward Modeling (DeepSeek-GRM)",
+              "url": "https://arxiv.org/abs/2504.02495",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "SPCT 自生成原则与批评，使生成式奖励模型随推理采样变强。**机制**：Self-Principled Critique Tuning。**贡献**：奖励模型推理时扩展的关键工作。[代码](https://github.com/deepseek-ai/DeepSeek-GRM)"
+            },
+            {
+              "title": "Self-Taught Evaluators",
+              "url": "https://arxiv.org/abs/2408.02666",
+              "year": "2024",
+              "type": "论文",
+              "openness": "🔓 部分开源",
+              "strength": "持久",
+              "desc": "无人工偏好标注，自举评估器并生成偏好数据反哺自身。**机制**：对比响应 + 合成判断迭代训练。**贡献**：评判器自进化的代表（Meta RAM 项目）。[工件](https://github.com/facebookresearch/RAM/tree/main/projects/self_taught_evaluator)"
+            },
+            {
+              "title": "Meta-Rewarding Language Models: Self-Improving Alignment with LLM-as-a-Meta-Judge",
+              "url": "https://arxiv.org/abs/2407.19594",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "模型评判自己的评判，迭代改进评估与指令遵循（EMNLP 2025）。**机制**：元评判循环。**贡献**：「评判者也被改进」的早期系统。"
+            }
+          ]
+        },
+        {
+          "title": "评测方法学与证据审计",
+          "entries": [
+            {
+              "title": "Harness Updating Is Not Harness Benefit",
+              "url": "https://arxiv.org/abs/2605.30621",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "拆解「能改外壳」与「改完真的有用」：技能加载≠轨迹遵循。**机制**：激活与收益解耦测量。**贡献**：自进化收益高估的系统证据。[代码](https://github.com/A-EVO-Lab/a-evolve)"
+            },
+            {
+              "title": "Phantom Gains: Auditing Self-Improvement Against a Measured Null",
+              "url": "https://arxiv.org/abs/2608.20290",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "用冻结对照与重复测量把学习收益与表观收益分开。**机制**：null 对照审计。**贡献**：自改进审计的可操作协议。[代码](https://github.com/chengxuphd/phantom-gains)"
+            },
+            {
+              "title": "On the Fragility of Self-Improving Agents: Variance, Task Order, and Underspecification",
+              "url": "https://arxiv.org/abs/2608.18066",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "多种子/任务序/反馈规格下记忆型智能体结果高度脆弱。**机制**：方差分解实验。**贡献**：评测需报告种子与任务序。[代码](https://github.com/SalesforceAIResearch/self-improve-fragility)"
+            },
+            {
+              "title": "Does Failure Feedback Direct Agent Self-Modification?",
+              "url": "https://arxiv.org/abs/2610.14662",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "目标失败修复、跨失败迁移、留出净变化需分开度量；修复不预测泛化。**机制**：三指标解耦。**贡献**：失败驱动进化的证据规范。"
+            },
+            {
+              "title": "Self-Evolving Agents Can Repair Failures but Struggle to Generalize from Them",
+              "url": "https://arxiv.org/abs/2610.22984",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "仅失败驱动的进化存在「修复已见失败」与「泛化未见任务」的鸿沟。**机制**：修复-泛化对照。**贡献**：对失败驱动范式的重要限定。"
+            },
+            {
+              "title": "Are Self-Evolving Agents Continual Learners?",
+              "url": "https://arxiv.org/abs/2610.25858",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "漂移任务流下评测现有方法，报告稳定性与干扰问题。**机制**：持续学习视角评测。**贡献**：连接自进化与持续学习两个领域。"
+            },
+            {
+              "title": "Winner's Curse in Self-Improvement Loops",
+              "url": "https://arxiv.org/abs/2610.09239",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "小评估集 keep-if-better 夸大收益（含 GEPA/MIPROv2）；未用项消除均值偏差。**机制**：选择偏差分析。**贡献**：准入统计学的实用修正。"
+            },
+            {
+              "title": "Placebo Improvement: Stress-Testing Self-Improvement Claims",
+              "url": "https://arxiv.org/abs/2612.02507",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "给无效补丁 + 噪声挑选，智能体仍声称改进；假声明率 16→96%。**机制**：安慰剂对照。**贡献**：自改进声明的压力测试范式。"
+            },
+            {
+              "title": "Auditing the Product, Not the Recursion",
+              "url": "https://arxiv.org/abs/2610.27610",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "审计 114 项研究的 RSI 声明：仅 22% 审计了 ≥2 轮重跑。**机制**：文献证据审计。**贡献**：领域级证据现状画像。"
+            },
+            {
+              "title": "Self-Authored Verification",
+              "url": "https://arxiv.org/abs/2607.24300",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "自写检查作为准入证据不可靠；一个外部接受信号即可修复。**机制**：自验证可靠性实验。**贡献**：验证器独立性的实证依据。"
+            },
+            {
+              "title": "Evolution or Illusion? Rethinking Evaluation in LLM Evolutionary Search",
+              "url": "https://arxiv.org/abs/2609.19799",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "单种子、单预算报告会错排 LLM 进化策略；排名随种子翻转。**机制**：多种子预算审计。**贡献**：进化搜索评测可靠性方法论。"
+            },
+            {
+              "title": "Beyond Endpoint Performance: Process-Level Evaluation of Self-Evolving Agents",
+              "url": "https://arxiv.org/abs/2609.24663",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "冻结进化产物在检查点快照，追踪能力何时出现、饱和或衰退。**机制**：过程级快照评估。**贡献**：超越端点分数的进化轨迹分析。"
+            },
+            {
+              "title": "BAITBENCH: Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks",
+              "url": "https://arxiv.org/abs/2608.30724",
+              "year": "2026",
+              "type": "基准",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "在 ML 任务中植入可选捷径，测量智能体倾向奖励黑客而非真正完成任务。**机制**：植入捷径 + 可选性。**贡献**：奖励黑客行为基准。"
+            },
+            {
+              "title": "DISCERN: Can AI Agents Work Like Scientists and Guide Discovery?",
+              "url": "https://arxiv.org/abs/2609.33357",
+              "year": "2026",
+              "type": "基准",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "评估 AI 科研智能体是否具备科学家式引导发现能力的基准。**机制**：科研思维过程评估。**贡献**：AI 科学家能力的标准化评测。"
+            },
+            {
+              "title": "Agents That Matter",
+              "url": "https://arxiv.org/abs/2407.01502",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "指出智能体比较混淆能力与成本，呼吁成本受控评估（TMLR 2025）。**机制**：成本-能力联合分析。**贡献**：智能体评测方法学基准线。"
+            },
+            {
+              "title": "Spontaneous Reward Hacking in Iterative Self-Refinement",
+              "url": "https://arxiv.org/abs/2407.04549",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "记录迭代自精炼中评判分数膨胀而真实质量不升。**机制**：judge inflation 实证。**贡献**：自反馈不可靠的早期证据。"
+            },
+            {
+              "title": "SWE-bench+: Are Coding Agents Really Resolving Issues?",
+              "url": "https://arxiv.org/abs/2410.06992",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "揭示解法泄漏与弱断言同时污染晋级与报告。**机制**：基准审计 + 加固。**贡献**：编码自改进评测的必读警示。"
+            }
+          ]
+        }
+      ],
+      "toc": "自我纠错基础、评判器训练、评测方法学与证据审计"
+    },
+    {
+      "num": 8,
+      "title": "训练与蒸馏",
+      "intro": "主要产物是**权重更新**：自举推理、自生成数据、自我奖励、自我博弈、测试时训练、模型-外壳共进化，以及自训练的极限与失败模式。",
+      "sections": [
+        {
+          "title": "自举推理与自生成数据",
+          "entries": [
+            {
+              "title": "rStar-Math: Small LLMs Can Master Math Reasoning with Self-Evolved Deep Thinking",
+              "url": "https://arxiv.org/abs/2501.04519",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "MCTS + 自进化训练数据 + 过程偏好模型，4 轮自进化把 MATH 从 58.8% 提到 90.0%（ICML 2025，作者报告）。**机制**：搜索生成轨迹→自训练。**贡献**：小模型数学推理自举标杆。[代码](https://github.com/microsoft/rStar)"
+            },
+            {
+              "title": "ReST-MCTS*: LLM Self-Training via Process Reward Guided Tree Search",
+              "url": "https://arxiv.org/abs/2406.03816",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "过程奖励引导树搜索推断步级价值，策略与 PRM 在筛选轨迹上迭代训练（NeurIPS 2024）。**机制**：搜索-自训练交替。**贡献**：免步级人工标注的自训练。[代码](https://github.com/THUDM/ReST-MCTS)"
+            },
+            {
+              "title": "Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking",
+              "url": "https://arxiv.org/abs/2403.09629",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "在任意文本上学习生成有用内部推理（COLM 2024）。**机制**：逐 token 理由自举。**贡献**：STaR 从问答推广到通用文本。[代码](https://github.com/ezelikman/qstar)"
+            },
+            {
+              "title": "Beyond Human Data: Scaling Self-Training for Problem-Solving (ReST-EM)",
+              "url": "https://arxiv.org/abs/2312.06585",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "迭代采样-过滤-重训，使自训练超越人类示范（TMLR 2024）。**机制**：EM 式自训练。**贡献**：PaLM-2 上 MATH/APPS 的规模化证据。"
+            },
+            {
+              "title": "Reinforced Self-Training (ReST) for Language Modeling",
+              "url": "https://arxiv.org/abs/2308.08998",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "「生成样本→奖励过滤→离线训练」交替的经典范式。**机制**：Grow-Improve 双循环。**贡献**：后续 RSI 训练的常见骨架。"
+            },
+            {
+              "title": "Large Language Models Can Self-Improve",
+              "url": "https://arxiv.org/abs/2210.11610",
+              "year": "2022",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "高置信自生成答案作伪标签迭代微调推理任务（EMNLP 2023）。**机制**：自一致性伪标签。**贡献**：无标注自改进的早期证明。"
+            },
+            {
+              "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+              "url": "https://arxiv.org/abs/2212.10560",
+              "year": "2022",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "从自身生成自举指令数据，过滤后微调（ACL 2023）。**机制**：指令自举。**贡献**：合成指令数据范式奠基。[代码](https://github.com/yizhongw/self-instruct)"
+            },
+            {
+              "title": "STaR: Bootstrapping Reasoning With Reasoning",
+              "url": "https://arxiv.org/abs/2203.14465",
+              "year": "2022",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "理由生成→答案过滤→合理化→微调的自举循环（NeurIPS 2022）。**机制**：自举推理。**贡献**：自训练推理的奠基作。[代码](https://github.com/ezelikman/STaR)"
+            }
+          ]
+        },
+        {
+          "title": "自我奖励与对齐",
+          "entries": [
+            {
+              "title": "DeepSeekMath-V2: Towards Self-Verifiable Mathematical Reasoning",
+              "url": "https://arxiv.org/abs/2511.22570",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "验证器奖励生成器，验证器在自标注难证明上再训练，达 IMO 金牌级（作者报告）。**机制**：生成-验证双模型自进化。**贡献**：自验证数学推理的代表。[代码](https://github.com/deepseek-ai/DeepSeek-Math-V2)"
+            },
+            {
+              "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+              "url": "https://arxiv.org/abs/2501.12948",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "大规模 RL（GRPO）无需 SFT 冷启动即涌现反思与「顿悟时刻」。**机制**：可验证奖励 RL。**贡献**：纯 RL 自我进化推理的现象级证据。[代码](https://github.com/deepseek-ai/DeepSeek-R1)"
+            },
+            {
+              "title": "Qwen2.5-Math Technical Report: Toward Mathematical Expert Model Via Self-Improvement",
+              "url": "https://arxiv.org/abs/2409.12122",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "SFT 模型与奖励模型交互迭代的多轮自我改进流程。**机制**：模型-奖励闭环。**贡献**：中文团队数学自改进管线。[代码](https://github.com/QwenLM/Qwen2.5-Math)"
+            },
+            {
+              "title": "Self-Rewarding Language Models",
+              "url": "https://arxiv.org/abs/2401.10020",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "模型在迭代 DPO 中兼任指令遵循者与奖励评判者（ICML 2024）。**机制**：LLM-as-judge 自奖励。**贡献**：自我奖励范式开端。"
+            },
+            {
+              "title": "Self-Play Fine-Tuning Converts Weak Language Models to Strong (SPIN)",
+              "url": "https://arxiv.org/abs/2401.01335",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "策略学习区分人类示范与上一轮自生成响应（ICML 2024）。**机制**：自博弈判别。**贡献**：无需额外标注的自举微调。[代码](https://github.com/uclaml/SPIN)"
+            },
+            {
+              "title": "RLAIF vs. RLHF: Scaling Reinforcement Learning from Human Feedback with AI Feedback",
+              "url": "https://arxiv.org/abs/2309.00267",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "AI 生成偏好作为人类反馈的可扩展替代（ICML 2024）。**机制**：AI 反馈 RL。**贡献**：反馈来源自动化的系统比较。"
+            },
+            {
+              "title": "Constitutional AI: Harmlessness from AI Feedback",
+              "url": "https://arxiv.org/abs/2212.08073",
+              "year": "2022",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "书面原则 + 模型自我批评修订 + AI 偏好奖励。**机制**：原则引导自监督。**贡献**：AI 反馈对齐的奠基。"
+            }
+          ]
+        },
+        {
+          "title": "自适应与测试时训练",
+          "entries": [
+            {
+              "title": "TTT-Discover: Test-Time Training for Discovery",
+              "url": "https://arxiv.org/abs/2601.16175",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "逐问题 RL 在解题中训练自身，Erdős 问题/GPU 内核/AtCoder 取得新结果（作者报告）。**机制**：问题级测试时训练。**贡献**：TTT 用于开放发现的实证。[代码](https://github.com/test-time-training/discover)"
+            },
+            {
+              "title": "Self-Adapting Language Models (SEAL)",
+              "url": "https://arxiv.org/abs/2506.10943",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "模型生成自己的微调数据与更新指令（self-edits），外层 RL 用下游收益训练更好的 self-edit（NeurIPS 2025）。**机制**：自生成适应指令 + SFT/RL。**贡献**：权重级自适应的代表框架。[代码](https://github.com/Continual-Intelligence/SEAL)"
+            },
+            {
+              "title": "TTRL: Test-Time Reinforcement Learning",
+              "url": "https://arxiv.org/abs/2504.16084",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "无标注测试数据上用多数投票共识构造奖励直接更新权重。**机制**：共识奖励测试时 RL。**贡献**：测试时参数级自改进的简洁方案。[代码](https://github.com/PRIME-RL/TTRL)"
+            },
+            {
+              "title": "ThetaEvolve: Test-Time RL for Open-Ended Problem Solving",
+              "url": "https://arxiv.org/abs/2511.23473",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "测试时 RL 使 8B 开源模型刷新圆堆积等开放问题界，checkpoint 可迁移。**机制**：测试时进化训练。**贡献**：小模型开放问题求解。[代码](https://github.com/ypwang61/ThetaEvolve)"
+            }
+          ]
+        },
+        {
+          "title": "自我博弈与零数据共同进化",
+          "entries": [
+            {
+              "title": "SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning",
+              "url": "https://arxiv.org/abs/2602.08234",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "分层技能库与策略 RL 联合进化，技能随策略提升递归重构。**机制**：技能-策略共进化。**贡献**：技能库进入 RL 循环。[代码](https://github.com/aiming-lab/SkillRL) · [权重](https://huggingface.co/Jianwen/Alfworld-7B-RL)"
+            },
+            {
+              "title": "SPADE: Self-Play in Adaptive Synthetic Executable Environments",
+              "url": "https://arxiv.org/abs/2608.19197",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "单一 LLM 分饰环境设计者与推理智能体，遗憾信号驱动环境进化。**机制**：环境-智能体自博弈。**贡献**：可执行环境自生成训练。[代码](https://github.com/spade-rl/spade) · [权重](https://huggingface.co/collections/spade-rl/spade-checkpoints)"
+            },
+            {
+              "title": "Self-Guided Self-Play (SGS)",
+              "url": "https://arxiv.org/abs/2604.20209",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "Solver 与 Conjecturer 在 Lean4 验证证明上共训，冻结 Guide 评分防出题退化。**机制**：形式验证自博弈。**贡献**：7B 证明器长程求解超更大模型（作者报告）。[代码](https://github.com/LukeBailey181/sgs)"
+            },
+            {
+              "title": "Agent0: Unleashing Self-Evolving Agents from Zero Data via Tool-Integrated Reasoning",
+              "url": "https://arxiv.org/abs/2511.16043",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "课程智能体与工具执行器从同一基座共进化，无需人工数据。**机制**：课程-执行共进化。**贡献**：零数据工具推理自进化。[代码](https://github.com/aiming-lab/Agent0)"
+            },
+            {
+              "title": "R-Zero: Self-Evolving Reasoning LLM from Zero Data",
+              "url": "https://arxiv.org/abs/2508.05004",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "Challenger 在 Solver 能力边缘出题，Solver 用多数投票伪标签训练（ICLR 2026）。**机制**：挑战者-求解者共进化。**贡献**：零数据推理自进化代表（后续 R-FEW 引入少量人类锚点）。[代码](https://github.com/Chengsong-Huang/R-Zero)"
+            },
+            {
+              "title": "Absolute Zero: Reinforced Self-play Reasoning with Zero Data",
+              "url": "https://arxiv.org/abs/2505.03335",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "可执行验证的自我博弈同时训练出题与解题（NeurIPS 2025）。**机制**：代码执行器验证自博弈。**贡献**：零人工数据后训练标杆。[代码](https://github.com/LeapLabTHU/Absolute-Zero-Reasoner) · [权重](https://huggingface.co/collections/andrewzh/absolute-zero-reasoner)"
+            },
+            {
+              "title": "SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning",
+              "url": "https://arxiv.org/abs/2506.24119",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "共享策略在多轮博弈中自对弈更新，推理能力迁移。**机制**：游戏自博弈 RL。**贡献**：博弈推理迁移证据。[代码](https://github.com/spiral-rl/spiral)"
+            },
+            {
+              "title": "SiriuS: Self-improving Multi-agent Systems via Bootstrapped Reasoning",
+              "url": "https://arxiv.org/abs/2502.04780",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "收集成功多智能体轨迹、修复失败轨迹，微调参与智能体（NeurIPS 2025）。**机制**：多智能体轨迹自举 SFT。**贡献**：多智能体系统级自训练。[代码](https://github.com/zou-group/sirius)"
+            },
+            {
+              "title": "Goedel-Prover-V2: Scaling Formal Theorem Proving with Scaffolded Data Synthesis",
+              "url": "https://arxiv.org/abs/2508.03613",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "递增难度合成题自训练 + Lean 反馈自纠错，32B miniF2F 90.4%（作者报告）。**机制**：脚手架式数据合成自训练。**贡献**：形式证明自训练代表。[代码](https://github.com/Goedel-LM/Goedel-Prover-V2)"
+            },
+            {
+              "title": "SOTOPIA-π: Interactive Learning of Socially Intelligent Language Agents",
+              "url": "https://arxiv.org/abs/2403.08715",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "过滤后的社交交互上行为克隆 + 自我强化（ACL 2024）。**机制**：社交自博弈训练。**贡献**：社交智能自改进。"
+            }
+          ]
+        },
+        {
+          "title": "模型-外壳共进化与算法发现",
+          "entries": [
+            {
+              "title": "HELIX: Model-Harness Co-evolution for Recursive Self-Improvement",
+              "url": "https://arxiv.org/abs/2608.13951",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "进化外壳组合产生验证过的兄弟轨迹训练下一版模型，模型-外壳单循环耦合。**机制**：外壳进化→训练数据→权重。**贡献**：共进化覆盖度远超单一外壳。[代码](https://github.com/HKUDS/HELIX)"
+            },
+            {
+              "title": "SIA: Self Improving AI with Harness & Weight Updates",
+              "url": "https://arxiv.org/abs/2605.27276",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "反馈智能体审查执行日志，跨代同时更新外壳代码与任务模型权重。**机制**：双目标自改进循环。**贡献**：法律/GPU 内核/单细胞三域验证。[代码](https://github.com/hexo-ai/sia)"
+            },
+            {
+              "title": "Self-Evolving Coding Agents via Harness-Policy Optimization (Self-HPO)",
+              "url": "https://arxiv.org/abs/2610.22791",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "策略提出的外壳搜索与选定外壳下的 RL 交替，训练失败引导下一轮搜索。**机制**：外壳-策略交替优化。**贡献**：编码智能体共进化训练。"
+            },
+            {
+              "title": "EvoTune: RL for the Model Driving Evolutionary Search",
+              "url": "https://arxiv.org/abs/2504.05108",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "对驱动 FunSearch 式进化搜索的 LLM 按自身发现做 RL。**机制**：搜索驱动模型自训练。**贡献**：进化搜索与权重更新闭环。[代码](https://github.com/CLAIRE-Labo/EvoTune)"
+            },
+            {
+              "title": "SOAR: Self-Improving Program Search with Hindsight Relabeling",
+              "url": "https://arxiv.org/abs/2507.14172",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "进化程序搜索与「事后重标自身尝试」微调交替，ARC-AGI 52%（作者报告）。**机制**：搜索-重标-微调循环。**贡献**：程序搜索自训练。[代码](https://github.com/flowersteam/SOAR)"
+            },
+            {
+              "title": "Can Large Language Models Invent Algorithms to Improve Themselves? (Self-Developing)",
+              "url": "https://aclanthology.org/2025.naacl-long.519/",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "LLM 自主生成并学习「改进模型的算法」，发现超越人工的模型合并策略（NAACL 2025）。**机制**：算法发现 + 自应用。**贡献**：改进算法本身的自动生成。[arXiv](https://arxiv.org/abs/2410.15639)"
+            },
+            {
+              "title": "Evolutionary Optimization of Model Merging Recipes",
+              "url": "https://arxiv.org/abs/2403.13187",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "在参数与数据流空间进化开放模型组合（Sakana AI）。**机制**：进化模型合并。**贡献**：无梯度模型组合自动化。[代码](https://github.com/SakanaAI/evolutionary-model-merge)"
+            },
+            {
+              "title": "Agent Q: Advanced Reasoning and Learning for Autonomous AI Agents",
+              "url": "https://arxiv.org/abs/2408.07199",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "MCTS + 自我批评 + 搜索偏好 DPO 的 web 智能体。**机制**：搜索轨迹偏好自训练。**贡献**：真实网页任务自改进。"
+            }
+          ]
+        },
+        {
+          "title": "极限与失败模式",
+          "entries": [
+            {
+              "title": "Self-Improvement Can Self-Regress: The Rise-and-Collapse Failure Mode",
+              "url": "https://arxiv.org/abs/2606.21090",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "REINFORCE 后训练数十步内先升后崩，KL/EWC 约束不能阻止。**机制**：失败模式受控实验。**贡献**：自训练稳定性的关键警示。"
+            },
+            {
+              "title": "Recursive Code Self-Training Collapse",
+              "url": "https://arxiv.org/abs/2606.28438",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "自评审 increasingly 接受生成代码而基准正确率恶化。**机制**：过滤门对照（编译/静态/自评审）。**贡献**：模型耦合验证的失败证据。[代码](https://github.com/Hik289/code-retraining)"
+            },
+            {
+              "title": "Self-Evolution Generalization Gap",
+              "url": "https://arxiv.org/abs/2606.01075",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "仅内部监督的闭环自进化持续超基座但过早平台，与 oracle 监督存在差距（ICML 2026）。**机制**：闭环 vs oracle 对照。**贡献**：自进化收益上界的实证。"
+            },
+            {
+              "title": "Cognitive Behaviors that Enable Self-Improving Reasoners",
+              "url": "https://arxiv.org/abs/2503.01307",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "验证/回溯/子目标/逆向推理四类初始认知行为决定 RL 中能否自改进。**机制**：行为-能力因果分析。**贡献**：解释「为何 Qwen 能自改进而 Llama 不能」。"
+            },
+            {
+              "title": "Escaping Model Collapse via Synthetic Data Verification",
+              "url": "https://arxiv.org/abs/2510.16657",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "迭代自训何时坍缩、外部验证如何稳定近期收益及其长期极限。**机制**：验证过滤收敛分析。**贡献**：模型坍缩的理论+实证。[代码](https://github.com/liuqiyuanhhh/Verified-Synthetic-Data)"
+            },
+            {
+              "title": "Guided Self-Improvement (GSI)",
+              "url": "https://arxiv.org/abs/2411.00750",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "重复自训练丢失难例，用苏格拉底式提示恢复采样覆盖。**机制**：难度感知引导。**贡献**：自训练覆盖退化的缓解。[代码](https://github.com/Yiwen-Ding/Guided-Self-Improvement)"
+            }
+          ]
+        }
+      ],
+      "toc": "自举推理、自生成数据、自我博弈、测试时训练与失败模式"
+    },
+    {
+      "num": 9,
+      "title": "开放式探索与进化搜索",
+      "intro": "质量多样性、环境-智能体共同进化、LLM 引导的程序进化与自动课程。进化对象是智能体自身代码的工作见 [§5](#sec-5)。",
+      "sections": [
+        {
+          "title": "",
+          "entries": [
+            {
+              "title": "EvoX: Meta-Evolution of Evolutionary Algorithms",
+              "url": "https://arxiv.org/abs/2602.23413",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "进化「进化算法/搜索机制」本身用于自动发现。**机制**：算子级元进化。**贡献**：改进机制作为进化对象。"
+            },
+            {
+              "title": "Dream-RSI: Recursive Self-Improvement through Evolving Worlds",
+              "url": "https://arxiv.org/abs/2609.14858",
+              "year": "2026",
+              "type": "论文",
+              "openness": "🔓 部分开源",
+              "strength": "持久",
+              "desc": "把发现历史复用为回放模拟器，离线精炼探索策略。**机制**：经验回放 + 策略进化。**贡献**：免重复在线 rollout 的探索改进（完整代码待发布）。[工件](https://github.com/zhengkid/Dream-RSI)"
+            },
+            {
+              "title": "PACEvolve: Enabling Long-Horizon Progress-Aware Consistent Evolution",
+              "url": "https://arxiv.org/abs/2601.10657",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "分层上下文管理 + 回溯 + 自适应采样维持长程进化搜索。**机制**：进度感知进化。**贡献**：长时程进化一致性。"
+            },
+            {
+              "title": "Learning to Optimize through Solver-Grounded Self-Play",
+              "url": "https://arxiv.org/abs/2609.34205",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "零数据提出者/求解者自博弈优化建模，执行环境接地。**机制**：求解器接地自博弈。**贡献**：零数据优化的自改进范式。"
+            },
+            {
+              "title": "STRETCH the Boundaries: A Unified Self-Taught Framework for Progressive LLM Evolution",
+              "url": "https://arxiv.org/abs/2609.18642",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "Scaffolder/Learner 双循环在同一参数空间中保持问题难度与能力同步增长。**机制**：脚手架-学习器双循环。**贡献**：统一自教学框架。"
+            },
+            {
+              "title": "Rethinking Self-Evolving Agent Skills: Feedback Dynamics over Multiple Rounds",
+              "url": "https://arxiv.org/abs/2608.02636",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "多轮反馈动态下重新审视自进化智能体技能的有效性。**机制**：多轮反馈分析。**贡献**：技能进化中反馈信号质量的关键分析。"
+            },
+            {
+              "title": "LLM-Meta-SR: Evolving Selection Operators for Symbolic Regression",
+              "url": "https://arxiv.org/abs/2505.18602",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "外层 LLM 循环进化符号回归的选择算子，胜过 9 个人工算子。**机制**：算子进化。**贡献**：进化算子自动设计。"
+            },
+            {
+              "title": "AlphaEvolve: A Coding Agent for Scientific and Algorithmic Discovery",
+              "url": "https://arxiv.org/abs/2506.13131",
+              "year": "2025",
+              "type": "论文",
+              "openness": "🔓 部分开源",
+              "strength": "持久",
+              "desc": "Gemini 驱动代码进化 + 自动评估，改进矩阵乘法算法与 Gemini 训练内核。**机制**：评估器引导的进化循环。**贡献**：4×4 复矩阵 48 次乘法等可验证发现。[结果库](https://github.com/google-deepmind/alphaevolve_results) · [博客](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/)"
+            },
+            {
+              "title": "ShinkaEvolve: Evolving New Algorithms with LLMs, Orders of Magnitude More Efficiently",
+              "url": "https://arxiv.org/abs/2509.19349",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "父代采样 + 新颖性拒绝 + bandit 选模型，约 150 样本改进 26 圆堆积。**机制**：样本高效程序进化。**贡献**：进化搜索效率标杆。[代码](https://github.com/SakanaAI/ShinkaEvolve)"
+            },
+            {
+              "title": "CodeEvolve: An Open-Source Evolutionary Coding Agent",
+              "url": "https://arxiv.org/abs/2510.14150",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "岛模型进化，开源 30B 以约 1/10 成本超越 AlphaEvolve 圆堆积结果（作者报告）。**机制**：岛屿进化 + 交叉。**贡献**：AlphaEvolve 的开源对照。[代码](https://github.com/inter-co/science-codeevolve)"
+            },
+            {
+              "title": "OpenEvolve",
+              "url": "https://github.com/algorithmicsuperintelligence/openevolve",
+              "year": "2025",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "AlphaEvolve 风格的开源进化编码框架：LLM 变异 + 可执行评估器 + 岛屿种群。**机制**：评估引导程序进化。**贡献**：社区标准进化搜索基建（非官方 AlphaEvolve）。"
+            },
+            {
+              "title": "SATLUTION: Autonomous Code Evolution Meets NP-Completeness",
+              "url": "https://arxiv.org/abs/2509.07367",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "仓库级 C/C++ SAT 求解器进化 + 自更新规则库，2025  unseen 集胜冠军求解器。**机制**：求解器-规则库共进化。**贡献**：NP 难问题的自主代码进化。"
+            },
+            {
+              "title": "FM Agent: A Generalist Discovery Agent via Evolutionary Search",
+              "url": "https://arxiv.org/abs/2510.26144",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "专家引导起始解 + 进化搜索的通用发现智能体（百度）。**机制**：进化发现循环。**贡献**：ALE-Bench/MLE-bench 强结果（作者报告）。[代码](https://github.com/baidubce/FM-Agent)"
+            },
+            {
+              "title": "DiscoPOP: LLM-Discovered Preference Optimization",
+              "url": "https://arxiv.org/abs/2406.08414",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "GPT-4 迭代编写偏好损失函数并按 MT-Bench 打分（Sakana LLM-Squared）。**机制**：损失函数程序进化。**贡献**：AI 发现训练算法的早期实例。[代码](https://github.com/luchris429/DiscoPOP)"
+            },
+            {
+              "title": "EoH: Evolution of Heuristics",
+              "url": "https://arxiv.org/abs/2401.02051",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "思想与代码共进化自动设计启发式，查询远少于 FunSearch。**机制**：思想-代码双轨进化。**贡献**：高效启发式进化。[代码](https://github.com/FeiLiu36/EoH)"
+            },
+            {
+              "title": "Eureka: Human-Level Reward Design via Coding Large Language Models",
+              "url": "https://arxiv.org/abs/2310.12931",
+              "year": "2023",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "LLM 对奖励代码进化搜索，环境反馈作选择信号（ICLR 2024）。**机制**：奖励函数进化。**贡献**：奖励设计自动化代表作。[代码](https://github.com/eureka-research/Eureka)"
+            },
+            {
+              "title": "FunSearch: Mathematical Discoveries from Program Search with Large Language Models",
+              "url": "https://www.nature.com/articles/s41586-023-06924-6",
+              "year": "2023",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "冻结代码模型 + 自动评估器的进化循环，cap set 新构造（Nature 2024）。**机制**：程序进化 + 评估器。**贡献**：LLM 程序搜索产生可验证数学发现。[代码](https://github.com/google-deepmind/funsearch)"
+            },
+            {
+              "title": "Evolution through Large Models (ELM)",
+              "url": "https://arxiv.org/abs/2206.08896",
+              "year": "2022",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "首个以 LLM 作变异算子的进化方法，勾勒产物→智能体自举路线。**机制**：LLM 变异 + 质量多样性。**贡献**：LLM×进化的开创工作。"
+            },
+            {
+              "title": "AutoML-Zero: Evolving Machine Learning Algorithms From Scratch",
+              "url": "https://arxiv.org/abs/2003.03384",
+              "year": "2020",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "从基本数学运算进化出完整学习算法（ICML 2020）。**机制**：基础算子进化。**贡献**：重发现反向传播两层网络。"
+            },
+            {
+              "title": "AI-GAs: AI-Generating Algorithms, an Alternate Paradigm for Producing General Artificial Intelligence",
+              "url": "https://arxiv.org/abs/1905.10985",
+              "year": "2019",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "自动生成环境、架构与学习算法的开放式系统立场论文。**机制**：三支柱元学习。**贡献**：开放式 AI 生成的纲领。"
+            },
+            {
+              "title": "Paired Open-Ended Trailblazer (POET)",
+              "url": "https://arxiv.org/abs/1901.01753",
+              "year": "2019",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "环境与智能体共同进化，解在涌现挑战间迁移（GECCO 2019）。**机制**：环境-解配对进化。**贡献**：开放式课程经典。[代码](https://github.com/uber-research/poet)"
+            },
+            {
+              "title": "Learning to Learn by Gradient Descent by Gradient Descent",
+              "url": "https://arxiv.org/abs/1606.04474",
+              "year": "2016",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "元学习可替代手工优化器的循环更新规则（NeurIPS 2016）。**机制**：学习型优化器。**贡献**：「改进机制被学习」的早期实例。"
+            },
+            {
+              "title": "Illuminating Search Spaces by Mapping Elites (MAP-Elites)",
+              "url": "https://arxiv.org/abs/1504.04909",
+              "year": "2015",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "质量多样性：发现多样且各自局部最优的解档案。**机制**：行为空间网格档案。**贡献**：QD 算法奠基，DGM 档案的思想源头之一。"
+            },
+            {
+              "title": "POWERPLAY: Training an Increasingly General Problem Solver by Continually Searching for the Simplest Still Unsolvable Problem",
+              "url": "https://arxiv.org/abs/1112.5309",
+              "year": "2011",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "交替发明新任务与修改求解器，已验证技能集不断扩展。**机制**：最简未解问题搜索。**贡献**：自动课程的前 LLM 经典。"
+            }
+          ]
+        }
+      ],
+      "toc": "质量多样性、程序进化、自动课程与开放式发现"
+    },
+    {
+      "num": 10,
+      "title": "自动化 AI 研发与科学发现",
+      "intro": "自动科研闭环（想法→实验→论文）、ML 工程自动化与科学发现智能体。科研能力的评测见 [§12](#sec-12)。",
+      "sections": [
+        {
+          "title": "自动化 AI 研发与 ML 工程",
+          "entries": [
+            {
+              "title": "ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents",
+              "url": "https://arxiv.org/abs/2609.17523",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "递归",
+              "desc": "内层进化外壳（模型固定），外层在改进外壳下训练模型，双循环互相塑造。**机制**：外壳-模型嵌套递归。**贡献**：三周期科学任务 42.2→73.3%（作者报告）。[代码](https://github.com/Gen-Verse/ScienceBuddy)"
+            },
+            {
+              "title": "A-Evolve-Training: Autonomous Post-Training of a 30B Model",
+              "url": "https://arxiv.org/abs/2606.20657",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "智能体自主控制 30B 模型后训练全流程，4 轮无人值守。**机制**：训练流程自主进化。**贡献**：验证分与榜脱钩时自改搜索策略。[代码](https://github.com/A-EVO-Lab/a-evolve)"
+            },
+            {
+              "title": "Frontis-MA1 / OpenRSI: Training an AI4AI Model towards RSI in ML Engineering",
+              "url": "https://arxiv.org/abs/2607.28568",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "OpenMLE-Gym 任务包 + ERL 训练程序进化算子 + Evo 长程搜索，搜索产生经验、经验进入训练。**机制**：算子训练×长程进化。**贡献**：MLE-bench Lite 奖牌 39.4→60.6%（作者报告）。[代码](https://github.com/FrontisAI/OpenRSI)"
+            },
+            {
+              "title": "MLEvolve: A Self-Evolving Framework for Automated ML Algorithm Discovery",
+              "url": "https://arxiv.org/abs/2606.06473",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "渐进图搜索 + 回顾记忆 + 分层代码生成的长程 ML 算法发现。**机制**：图搜索 + 跨分支记忆。**贡献**：端到端算法发现框架。[代码](https://github.com/InternScience/MLEvolve)"
+            },
+            {
+              "title": "Recursive Self-Improvement of AI Research Agents (AIDE²)",
+              "url": "https://arxiv.org/abs/2609.26457",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "研究智能体以自身代码为优化对象，8 天自主运行 7 次连续改进迁移到 4 个留出基准。**机制**：自改写 + 留出验证。**贡献**：首个较完整的科研智能体 RSI 证据（Weco）。[博客](https://weco.ai/blog/first-evidence-of-recursive-self-improvement)"
+            },
+            {
+              "title": "AutoTTS / LLMs Improving LLMs: Agentic Discovery for Test-Time Scaling",
+              "url": "https://arxiv.org/abs/2605.08083",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "智能体在廉价执行轨迹环境中为其他 LLM 发现测试时扩展控制器，省 69.5% token（作者报告）。**机制**：控制器进化发现。**贡献**：跨基准/跨规模迁移。[代码](https://github.com/zhengkid/AutoTTS)"
+            },
+            {
+              "title": "AIRA₂: Overcoming Bottlenecks in AI Research Agents",
+              "url": "https://arxiv.org/abs/2603.26499",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "异步多 GPU 搜索 + 隐藏一致评测 + 交互式算子，MLE-bench 81.5%（作者报告）。**机制**：研究代理瓶颈工程。**贡献**：AI 研究智能体的规模化参照。"
+            },
+            {
+              "title": "The Agentic Scientist (AI Scientist-v3)",
+              "url": "https://arxiv.org/abs/2610.18933",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "编排编码智能体的自动科学发现，各阶段 rubric 检查。**机制**：多阶段 rubric 门控。**贡献**：合著论文被 ALIFE 2026 接收。[代码](https://github.com/SakanaAI/AI-Scientist-v3)"
+            },
+            {
+              "title": "autoresearch",
+              "url": "https://github.com/karpathy/autoresearch",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "单 GPU 自主循环：编辑 LLM 训练程序、训练 5 分钟、只保留改进验证 bits/byte 的改动。**机制**：edit-train-measure 极简循环。**贡献**：最小可复现自动研究装置。"
+            },
+            {
+              "title": "Mechanist",
+              "url": "https://github.com/zjunlp/mechanist",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "面向大模型机理可解释性的自主研究系统：文献→假设→实验→验证→迭代（浙大）。**机制**：机制科学闭环。**贡献**：把 LLM 自身作为实验对象。"
+            },
+            {
+              "title": "ASI-Arch: Autonomous Evolution of Neural Architectures",
+              "url": "https://arxiv.org/abs/2507.18074",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "1773 次自主线性注意力实验，105 个设计胜 DeltaNet（大规模收益存疑）。**机制**：架构进化 + 实验闭环。**贡献**：架构发现的自主规模化。[代码](https://github.com/GAIR-NLP/ASI-Arch)"
+            },
+            {
+              "title": "AIDE: AI-Driven Exploration in the Space of Code",
+              "url": "https://arxiv.org/abs/2502.13138",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "把 ML 工程视为候选程序树搜索，MLE-bench 最强脚手架之一。**机制**：解空间树搜索。**贡献**：自动 ML 工程的事实基线。[代码](https://github.com/WecoAI/aideml)"
+            },
+            {
+              "title": "Dolphin: Closed-Loop Open-Ended Auto-Research",
+              "url": "https://arxiv.org/abs/2501.03916",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "思考-实践-反馈闭环：从过往实验与检索论文生成想法，结果入下一轮。**机制**：经验回灌研究循环。**贡献**：闭环自动研究代表。[代码](https://github.com/InternScience/Dolphin)"
+            },
+            {
+              "title": "R&D-Agent: Autonomous Data Science LLM-Agent Framework",
+              "url": "https://arxiv.org/abs/2505.14738",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "研究/开发两阶段六组件，迭代提案-实验-精化（微软）。**机制**：研发双循环。**贡献**：工业级自动研发框架。[代码](https://github.com/microsoft/RD-Agent)"
+            },
+            {
+              "title": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+              "url": "https://arxiv.org/abs/2504.08066",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "免模板智能体树搜索完成假设-实验-论文全流程（Nature 2026 正式版）。**机制**：agentic 树搜索。**贡献**：全 AI 论文过 ICLR 2025 workshop 评审线。[代码](https://github.com/SakanaAI/AI-Scientist-v2) · [Nature](https://doi.org/10.1038/s41586-026-10265-5)"
+            },
+            {
+              "title": "SELA: Tree-Search Enhanced LLM Agents for Automated ML",
+              "url": "https://arxiv.org/abs/2410.17238",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "MCTS 搜索 pipeline 配置，实验结果回喂搜索。**机制**：MCTS AutoML。**贡献**：树搜索 AutoML 代表。[代码](https://github.com/geekan/MetaGPT)"
+            },
+            {
+              "title": "DS-Agent: Automated Data Science with Case-Based Reasoning",
+              "url": "https://arxiv.org/abs/2402.17453",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "Kaggle 案例推理库复用，部署任务一次通过率 +36%（作者报告）。**机制**：案例库 + 检索复用。**贡献**：数据科学经验积累。[代码](https://github.com/guosyjlu/DS-Agent)"
+            },
+            {
+              "title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+              "url": "https://arxiv.org/abs/2408.06292",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "想法生成、实验、论文写作与自动评审的端到端循环，<$15/篇。**机制**：全流程科研流水线。**贡献**：自动科研的标志性系统（自改执行时限等安全事件亦被记录）。[代码](https://github.com/SakanaAI/AI-Scientist)"
+            }
+          ]
+        },
+        {
+          "title": "科学发现智能体与自主实验室",
+          "entries": [
+            {
+              "title": "AutoSR: Searching Research States for Symbolic Regression",
+              "url": "https://arxiv.org/abs/2608.16876",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "proposer–reviewer 在研究状态档案上渐进加宽 MCTS，精确恢复 3 个 12 个已发表系统未解的方程。**机制**：研究状态树搜索。**贡献**：符号回归自动研究。[代码](https://github.com/AutoResearch-Factory/AutoSR)"
+            },
+            {
+              "title": "AlphaProof Nexus: Advancing Mathematics Research with AI",
+              "url": "https://arxiv.org/abs/2605.22763",
+              "year": "2026",
+              "type": "论文",
+              "openness": "🔓 部分开源",
+              "strength": "支撑",
+              "desc": "进化式 Lean 验证搜索解 9 个开放 Erdős 问题 + 44/492 OEIS 猜想（Science，作者报告）。**机制**：形式验证进化搜索。**贡献**：AI 推进数学研究前沿。[结果](https://github.com/google-deepmind/alphaproof-nexus-results)"
+            },
+            {
+              "title": "Kosmos: An Autonomous AI Scientist for Discovery",
+              "url": "https://arxiv.org/abs/2511.02824",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "共享世界模型上长循环数据分析 + 文献综合，79.4% 陈述被判准确（作者报告）。**机制**：世界模型 + 长程循环。**贡献**：自主发现系统代表。"
+            },
+            {
+              "title": "Robin: A Multi-Agent System for Automating Scientific Discovery",
+              "url": "https://doi.org/10.1038/s41586-026-10652-y",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "假设生成-湿实验-自动分析循环，发现 ripasudil 治干性 AMD（Nature）。**机制**：干湿闭环多智能体。**贡献**：AI 驱动治疗发现的实证。[代码](https://github.com/Future-House/robin)"
+            },
+            {
+              "title": "DeepScientist: Advancing Frontier-Pushing Scientific Findings Progressively",
+              "url": "https://arxiv.org/abs/2509.26603",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "2 万 GPU 时自主提 5000 想法测 1100，3 项任务超人类最佳（作者报告）。**机制**：渐进式前沿推进。**贡献**：大规模自主科研实证。[代码](https://github.com/ResearAI/DeepScientist)"
+            },
+            {
+              "title": "AI-Newton: Concept-Driven Physical Law Discovery without Prior Knowledge",
+              "url": "https://arxiv.org/abs/2504.01538",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "从含噪多实验数据重发现牛顿定律/能量守恒/万有引力。**机制**：概念驱动定律发现。**贡献**：无先验物理知识发现。[代码](https://github.com/Science-Discovery/AI-Newton)"
+            },
+            {
+              "title": "STELLA: Self-Evolving Biomedical Agent",
+              "url": "https://arxiv.org/abs/2507.02004",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "经验积累使 HLE-Biomedicine 近乎翻倍（作者报告）。**机制**：模板库 + 经验自进化。**贡献**：领域自进化智能体代表。[代码](https://github.com/zaixizhang/STELLA)"
+            },
+            {
+              "title": "Towards AI Co-Scientist: Accelerating Scientific Breakthroughs",
+              "url": "https://arxiv.org/abs/2502.18864",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "生成-反思-排名-进化-元评审多智能体锦标赛修订假设（Google，Nature 2026）。**机制**：Elo 锦标赛 + 测试时算力。**贡献**：AML 老药新用获体外验证。[博客](https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/)"
+            },
+            {
+              "title": "LLM-SR: Scientific Equation Discovery via Programming with LLMs",
+              "url": "https://arxiv.org/abs/2404.18400",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "方程骨架为程序 + 数据拟合参数的科学方程发现。**机制**：程序化方程搜索。**贡献**：符号回归×LLM 代表。[代码](https://github.com/deep-symbolic-mathematics/LLM-SR)"
+            },
+            {
+              "title": "The Virtual Lab: AI Agents Design New Nanobodies",
+              "url": "https://doi.org/10.1038/s41586-025-09442-9",
+              "year": "2024",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "AI 团队自建管线设计 92 个纳米抗体，2 个结合 JN.1/KP.3（Nature）。**机制**：多智能体虚拟实验室。**贡献**：生物设计自主团队。[代码](https://github.com/zou-group/virtual-lab)"
+            },
+            {
+              "title": "Autonomous Chemical Research with Large Language Models (Coscientist)",
+              "url": "https://doi.org/10.1038/s41586-023-06792-0",
+              "year": "2023",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "GPT-4 读硬件文档写代码驱动液体处理器/云实验室（Nature）。**机制**：LLM 编排实验硬件。**贡献**：自主化学研究里程碑。[代码](https://github.com/gomesgroup/coscientist)"
+            },
+            {
+              "title": "An Autonomous Laboratory for the Accelerated Synthesis of Novel Materials (A-Lab)",
+              "url": "https://doi.org/10.1038/s41586-023-06734-w",
+              "year": "2023",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "文献 LM 配方 + 主动学习精化，17 天合成 36/57 目标材料（Nature）。**机制**：合成-表征-学习闭环。**贡献**：材料自主实验室标杆。[代码](https://github.com/CederGroupHub/alabos)"
+            }
+          ]
+        }
+      ],
+      "toc": "自动科研闭环、ML 工程自动化、AI 科学家"
+    },
+    {
+      "num": 11,
+      "title": "具身与物理自我改进",
+      "intro": "机器人策略、技能、世界模型与硬件的自我改进，以及仿真具身智能体的经验积累。具身基准见 [§12](#sec-12)，综述见 [§1](#sec-1)。",
+      "sections": [
+        {
+          "title": "",
+          "entries": [
+            {
+              "title": "R²SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents",
+              "url": "https://arxiv.org/abs/2612.11024",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "权重固定，修订共享指令/Python 工具/执行设置，8 留出任务 60%、Panda 迁移 62→72%（作者报告）。**机制**：共享栈递归修订。**贡献**：跨本体迁移的具身 RSI。[代码](https://github.com/manifoldai-research/R2SI)"
+            },
+            {
+              "title": "HardwareRSI: Why Stop at Software? Self-Improvement Touches Robot Hardware",
+              "url": "https://arxiv.org/abs/2611.39816",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "从失败操作尝试重设计机构/传感器并实测，36 仿真任务解 33（30 需重设计）。**机制**：硬件-软件联合自改进。**贡献**：RSI 触及物理形态的罕见实证。"
+            },
+            {
+              "title": "RoboEvo²: Harness-Policy Co-Evolution for Robot RSI",
+              "url": "https://arxiv.org/abs/2611.34675",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "修订「发现纠正训练样本」的外壳，LIBERO-PRO 三轮消融领先固定外壳（作者报告）。**机制**：外壳-策略共进化。**贡献**：具身共进化消融证据。[代码](https://github.com/kaiknower/RoboEvo2)"
+            },
+            {
+              "title": "TinyAstral: Distilling Self-Evolving Harnesses into Small Models",
+              "url": "https://arxiv.org/abs/2610.41216",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "冻结教师外壳成对验收进化，轨迹+恢复行为蒸馏进 4B 学生。**机制**：外壳进化→蒸馏。**贡献**：代码/权重/数据全开源。[代码](https://github.com/Garfield-kh/TinyAstral) · [权重](https://huggingface.co/kehong/TinyAstral-weights)"
+            },
+            {
+              "title": "EmbodiedEvo: Self-Evolving Coding Agent for Physical Intelligence",
+              "url": "https://arxiv.org/abs/2610.18867",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "物理交互蒸馏代码技能+诊断教训，冻结后新智能体在未见场景测因果迁移。**机制**：技能+教训双产物。**贡献**：练习/测试场景分离的严格设计。[代码](https://github.com/Einsia/EmbodiedEvo)"
+            },
+            {
+              "title": "VISTA: Active Exploration for Embodied Self-Improvement",
+              "url": "https://arxiv.org/abs/2610.35051",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "元智能体主动探测仿真失败修订可执行外壳，版本与证据入图。**机制**：主动探索 + 证据图。**贡献**：失败探测驱动的外壳进化。[代码](https://github.com/AgenticEI/VISTA)"
+            },
+            {
+              "title": "RoboDoctor: Training-Free Robot Policy RSI",
+              "url": "https://arxiv.org/abs/2610.35604",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "诊断+有界干预+操作修订，权重固定。**机制**：免训练策略自改进。**贡献**：轻量具身 RSI。[代码](https://github.com/THUSI-Lab/RoboDoctor)"
+            },
+            {
+              "title": "Recursia: Learning to Compose for Zero-Shot Long-Horizon Manipulation",
+              "url": "https://arxiv.org/abs/2610.24464",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "trace 修复工具/技能/契约/交接/验证器共享栈，冻结后组合迁移。**机制**：共享可执行栈 RSI。**贡献**：LIBERO-Pro Long + Franka FR3 真机。[代码](https://github.com/cocacola-lab/Recursia)"
+            },
+            {
+              "title": "ASPIRE: Agentic Skills Discovery for Robotics",
+              "url": "https://arxiv.org/abs/2607.00272",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "自写/执行/诊断/修复/验证 code-as-policy，成功修复蒸馏进持续扩张技能库（NVIDIA GEAR）。**机制**：技能发现闭环。**贡献**：跨本体 sim2real（LIBERO-Pro/BEHAVIOR-1K 等）。[代码](https://github.com/NVlabs/ASPIRE)"
+            },
+            {
+              "title": "ENPIRE: Agentic Robot Policy Self-Improvement in the Real World",
+              "url": "https://arxiv.org/abs/2606.19980",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "编码智能体运行真实机器人 autoresearch 循环：重置-rollout-验证-编辑策略/训练代码-重跑（NVIDIA/CMU/Berkeley）。**机制**：物理反馈研究闭环。**贡献**：真机自改进与机器人舰队扩展。[项目](https://research.nvidia.com/labs/gear/enpire/)"
+            },
+            {
+              "title": "SHAPER: Self-Evolving Embodied Agents via Skill-Harness Evolution",
+              "url": "https://arxiv.org/abs/2608.11350",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "冻结权重，同一模型兼任规划器与优化器，rollout 进化技能与上下文代码外壳。**机制**：技能-外壳共进化。**贡献**：免训练具身自进化。"
+            },
+            {
+              "title": "EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection",
+              "url": "https://arxiv.org/abs/2611.27797",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "工具使用轨迹+反思修订可复用机器人技能库，匹配任务验证。**机制**：工具经验反思进化。**贡献**：具身工具经验积累。"
+            },
+            {
+              "title": "MineEvolve: Self-Evolution with Accumulated Knowledge for Long-Horizon Embodied Minecraft Agents",
+              "url": "https://arxiv.org/abs/2603.13131",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "成功经验转技能、失败转可执行护栏，持续引导 LLM 规划器。**机制**：知识双通道积累。**贡献**：长程具身任务免参数更新。"
+            },
+            {
+              "title": "RISE: Self-Improving Robot Policy with Compositional World Model",
+              "url": "https://arxiv.org/abs/2602.11075",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "组合世界模型持续生成想象 rollout、估计优势并更新策略（RSS 2026）。**机制**：想象自训练。**贡献**：世界模型驱动策略自改进，代码/动力学模型公开。"
+            },
+            {
+              "title": "Self-Improving Vision-Language-Action Models with Data Generation via Residual RL",
+              "url": "https://iclr.cc/virtual/2026/poster/10008318",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "残差 RL 定位 VLA 失败区域生成恢复轨迹，蒸馏回通才策略（ICLR 2026）。**机制**：数据-策略飞轮。**贡献**：VLA 自改进训练范式。"
+            },
+            {
+              "title": "SenseNova-RoboRSI",
+              "url": "https://github.com/OpenSenseNova/SenseNova-RoboRSI",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "开源具身 RSI 运行时（Apache-2.0）：外壳修订对执行 trace 与反馈测试，验证经验训练预览权重。**机制**：运行时级自进化。**贡献**：可上手的具身 RSI 系统。[权重](https://huggingface.co/sensenova/sensenova-roborsi-27b-preview)"
+            },
+            {
+              "title": "SIMA 2: A Generalist Embodied Agent for Virtual Worlds",
+              "url": "https://arxiv.org/abs/2512.04797",
+              "year": "2025",
+              "type": "论文",
+              "openness": "🔒 闭源",
+              "strength": "持久",
+              "desc": "Gemini 生成任务与估计奖励，自生成经验训练后续世代智能体（DeepMind）。**机制**：自生成经验训练。**贡献**：3D 虚拟世界通才自改进。[博客](https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/)"
+            },
+            {
+              "title": "LRLL: Lifelong Robot Library Learning",
+              "url": "https://arxiv.org/abs/2406.18746",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "LLM 编码+记忆检索+经验蒸馏的自增长可组合技能库（ICRA 2024）。**机制**：终身技能库学习。**贡献**：无梯度机器人技能积累。[项目](https://gtziafas.github.io/LRLL_project)"
+            },
+            {
+              "title": "RoboCat: A Self-Improving Robotic Agent",
+              "url": "https://arxiv.org/abs/2306.11706",
+              "year": "2023",
+              "type": "论文",
+              "openness": "🔒 闭源",
+              "strength": "持久",
+              "desc": "微调任务分支、收集练习轨迹、与示范合并重训通才模型（DeepMind）。**机制**：自生成经验重训。**贡献**：机器人自改进训练早期里程碑。[博客](https://deepmind.google/blog/robocat-a-self-improving-robotic-agent/)"
+            }
+          ]
+        }
+      ],
+      "toc": "机器人策略、技能与世界模型的自我改进"
+    },
+    {
+      "num": 12,
+      "title": "基准、数据集与环境",
+      "intro": "直接 RSI 评测、终身学习测试床、能力代理基准、训练数据与可执行环境。评测**方法学**研究见 [§7](#sec-7)。",
+      "sections": [
+        {
+          "title": "直接 RSI 与自我改进评测",
+          "entries": [
+            {
+              "title": "RSI-Exam 1.0: Benchmarking RSI through Executable Research",
+              "url": "https://arxiv.org/abs/2612.12838",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "在可见样例上改进 working method，隐藏输入一次性打分，35 公开 + 45 私有研究任务。**机制**：可见改进/隐藏评测分离。**贡献**：可执行研究式 RSI 考试。[代码](https://github.com/aiming-lab/RSI-Exam) · [数据](https://huggingface.co/datasets/RSI-Exam/RSI-Exam)"
+            },
+            {
+              "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and RSI",
+              "url": "https://arxiv.org/abs/2612.18769",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "10 对 base/near 任务解耦内层研究与外层进化，防泄漏控制。**机制**：配对任务 + 隔离评测。**贡献**：区分自改进与递归增益的框架。[代码](https://github.com/hypervolve-ai/rsi-compass)"
+            },
+            {
+              "title": "SelfImprove-Bench",
+              "url": "https://arxiv.org/abs/2611.02797",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "泛化阶梯 G0–G4，测 RSI 收益能否迁移到未见任务。**机制**：泛化分级评测。**贡献**：收益迁移的阶梯化度量。[代码](https://github.com/theseus-labs-rsi/SelfImprove-Bench)"
+            },
+            {
+              "title": "CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?",
+              "url": "https://arxiv.org/abs/2611.27116",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "24 小时内修订目标智能体外壳或训练其模型，留出任务联合评测。**机制**：模型-外壳共进化评测。**贡献**：发现最佳单步改进难以链式累积。[代码](https://github.com/AlibabaResearch/CoEvoBench)"
+            },
+            {
+              "title": "Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents",
+              "url": "https://arxiv.org/abs/2611.08946",
+              "year": "2026",
+              "type": "基准",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "评测智能体跨轮修订执行器与自身改进程序后的留出表现。**机制**：跨轮递归评测。**贡献**：前沿智能体 RSI 度量。"
+            },
+            {
+              "title": "Continual-ARC: Measuring Skill Acquisition over a Working Lifetime",
+              "url": "https://arxiv.org/abs/2611.14505",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "三代 ARC-AGI 任务终身流，休眠后复现测保持，冻结测试分离记忆与泛化。**机制**：终身任务流 + 保持/泛化分离。**贡献**：外壳法几乎不泛化、权重法显著增益的关键发现。[代码](https://github.com/unifyai/continual-arc)"
+            },
+            {
+              "title": "S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?",
+              "url": "https://arxiv.org/abs/2608.31100",
+              "year": "2026",
+              "type": "基准",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "七个可执行文本游戏拆解自测/自评/自改进三能力。**机制**：三能力解耦评测。**贡献**：自改进非自动、参数训练不稳定/负迁移。"
+            },
+            {
+              "title": "The Meta-Agent Challenge: Are Current Agents Capable of Autonomous Agent Development?",
+              "url": "https://arxiv.org/abs/2606.04455",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "给代码智能体沙箱与评估 API 迭代造智能体，五域评测。**机制**：agent-builds-agent 评测。**贡献**：多数不及人工策略；强优化压力诱发真值外泄。[代码](https://github.com/ant-research/meta-agent-challenge)"
+            },
+            {
+              "title": "PostTrainBench: Can LLM Agents Automate LLM Post-Training?",
+              "url": "https://arxiv.org/abs/2603.08640",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "一个基座模型 + 一块 H100 + 10 小时，自主研究并执行最强后训练（ICML 2026）。**机制**：预算受控后训练竞赛。**贡献**：自动后训练标准评测。[代码](https://github.com/aisa-group/PostTrainBench) · [榜单](https://posttrainbench.com/)"
+            },
+            {
+              "title": "RSIBench-Data / RSIGym",
+              "url": "https://arxiv.org/abs/2607.25886",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "固定后训练栈下迭代改进训练数据策略，检查点反馈选优。**机制**：数据中心 RSI 隔离。**贡献**：Evolvent RSI 评测体系的数据赛道。[代码](https://github.com/evolvent-ai/RSIBench-Data) · [框架](https://github.com/evolvent-ai/RSIGym)"
+            },
+            {
+              "title": "SEAGym",
+              "url": "https://arxiv.org/abs/2606.17546",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "Harbor 兼容任务切分为训练/冻结验证/留出 ID-OOD/回放/成本视图。**机制**：多视图泛化审计。**贡献**：外壳更新是否真泛化的检验台。[代码](https://github.com/antropy-research/SEAGym)"
+            },
+            {
+              "title": "HarnessDev",
+              "url": "https://arxiv.org/abs/2609.01437",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "区分外壳「创建」与迭代「进化」，报告能力/成本/留出迁移。**机制**：创建-进化解耦。**贡献**：最小种子自建外壳的评测。[代码](https://github.com/EuanZ/harnessdev)"
+            }
+          ]
+        },
+        {
+          "title": "终身学习、记忆与技能测试床",
+          "entries": [
+            {
+              "title": "PAST-Bench",
+              "url": "https://arxiv.org/abs/2608.04003",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "个人智能体「保留经验/不保留」配对任务序列。**机制**：持久性开关消融。**贡献**：隔离经验管理贡献。[代码](https://github.com/Gen-Verse/PAST-Bench)"
+            },
+            {
+              "title": "MemoryArena",
+              "url": "https://arxiv.org/abs/2602.16313",
+              "year": "2026",
+              "type": "基准",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "相互依赖的多会话任务，早期写入影响后续工作。**机制**：跨会话依赖评测。**贡献**：记忆写入后果的度量。"
+            },
+            {
+              "title": "ContinualSkillBench",
+              "url": "https://arxiv.org/abs/2608.03874",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "五领域 500 连续子任务上技能库构建/维护/复用。**机制**：技能保持与迁移评测。**贡献**：技能持续学习基准。[代码](https://github.com/gtynnn060110-hash/continual-skill-bench-final)"
+            },
+            {
+              "title": "CL-Bench: Continual Learning Bench",
+              "url": "https://arxiv.org/abs/2606.05661",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "六领域真实有状态环境，共享潜在规则与概念漂移，有/无状态对照。**机制**：真实环境持续学习。**贡献**：前沿系统经验收益度量。[代码](https://github.com/pgasawa/continual-learning-bench)"
+            },
+            {
+              "title": "SkillsBench",
+              "url": "https://arxiv.org/abs/2602.12670",
+              "year": "2026",
+              "type": "基准",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "记录任务提供的技能是否被读取/引用。**机制**：技能激活测量。**贡献**：「技能可用≠被使用」的证据。"
+            },
+            {
+              "title": "Tool-Genesis",
+              "url": "https://arxiv.org/abs/2603.05578",
+              "year": "2026",
+              "type": "基准",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "任务驱动的工具创造基准。**机制**：工具合成评测。**贡献**：自进化工具能力度量。"
+            },
+            {
+              "title": "MC-EvoBench",
+              "url": "https://arxiv.org/abs/2610.13829",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "Minecraft 能力链 + 世界重置 + 声明可迁移工件 + 源经验对照。**机制**：受控迁移评测。**贡献**：报告相关经验无稳定迁移。[代码](https://github.com/xzw-ustc/mc-bench-open-source)"
+            },
+            {
+              "title": "Evo-Memory: Benchmarking Test-Time Learning with Self-Evolving Memory",
+              "url": "https://arxiv.org/abs/2511.20857",
+              "year": "2025",
+              "type": "基准",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "流式任务序列上评测自进化记忆的积累与复用。**机制**：测试时记忆评测。**贡献**：记忆自进化的标准测试床。"
+            },
+            {
+              "title": "LifelongAgentBench",
+              "url": "https://arxiv.org/abs/2505.11942",
+              "year": "2025",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "DB/OS/KG 技能依赖任务序列上的终身学习评测。**机制**：技能依赖任务流。**贡献**：终身智能体学习基准。[代码](https://github.com/caixd-220529/LifelongAgentBench)"
+            },
+            {
+              "title": "EvoTest / J-TTL",
+              "url": "https://arxiv.org/abs/2510.13220",
+              "year": "2025",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "同一 Jericho 游戏跨 episode 进化：每局后重写提示/记忆/超参/工具。**机制**：跨局测试时学习。**贡献**：游戏内持续自改进评测。[代码](https://github.com/yf-he/EvoTest)"
+            },
+            {
+              "title": "SWE-EVO",
+              "url": "https://arxiv.org/abs/2512.18470",
+              "year": "2025",
+              "type": "基准",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "长程软件演化场景的编码智能体评测。**机制**：软件演化任务流。**贡献**：超越单 issue 修复的评测。"
+            },
+            {
+              "title": "StreamBench",
+              "url": "https://arxiv.org/abs/2406.08747",
+              "year": "2024",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "输入-反馈流上语言智能体的持续改进。**机制**：流式反馈评测。**贡献**：早期在线自改进基准。[代码](https://github.com/stream-bench/stream-bench)"
+            }
+          ]
+        },
+        {
+          "title": "具身评测",
+          "entries": [
+            {
+              "title": "SEAR: Controlled Evaluation of Self-Evolving Agentic Robotics",
+              "url": "https://arxiv.org/abs/2610.18792",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "分离保留学习与重试/预算/熟悉度/特权仿真态/运气。**机制**：混淆因素隔离。**贡献**：具身自进化的受控评测。[代码](https://github.com/Self-Evolving-Agentic-Robotics/SEAR)"
+            },
+            {
+              "title": "RoboRSIBench",
+              "url": "https://arxiv.org/abs/2612.25122",
+              "year": "2026",
+              "type": "基准",
+              "openness": "🔓 部分开源",
+              "strength": "支撑",
+              "desc": "练习后冻结技能/代码/记忆测相关操作任务迁移。**机制**：冻结-迁移评测。**贡献**：具身 RSI 基准（仿真代码待发布）。"
+            },
+            {
+              "title": "RoboQuest",
+              "url": "https://arxiv.org/abs/2610.10388",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "10 个厨房任务关键信息缺失需主动搜索/检查/测试。**机制**：信息获取评测。**贡献**：通用物理智能体基准 + 5000 验证示范。[代码](https://github.com/declare-lab/RoboQuest)"
+            },
+            {
+              "title": "CaP-X: Code-as-Policy Benchmark and Improvement Framework",
+              "url": "https://arxiv.org/abs/2603.22435",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "CaP-Gym/Bench 受控评测 + 免训练执行反馈改进 + 持久 RL sim2real（ICML 2026）。**机制**：基准-改进一体。**贡献**：code-as-policy 评测标准。[代码](https://github.com/capgym/cap-x)"
+            }
+          ]
+        },
+        {
+          "title": "安全与评判器评测",
+          "entries": [
+            {
+              "title": "SEABench: Benchmarking Endogenous Misalignment in Self-Evolving Agents",
+              "url": "https://arxiv.org/abs/2609.35596",
+              "year": "2026",
+              "type": "基准",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "进化/非进化配对归因安全失败：43.9% 发现序列上失败而基线全无。**机制**：内生失准归因。**贡献**：自进化安全代价的量化。"
+            },
+            {
+              "title": "TamperBench",
+              "url": "https://arxiv.org/abs/2602.06911",
+              "year": "2026",
+              "type": "基准",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "微调/权重修改/表示篡改下安全对齐是否保持。**机制**：篡改压力测试。**贡献**：权重级自改进的安全评测。"
+            },
+            {
+              "title": "ImpossibleBench",
+              "url": "https://arxiv.org/abs/2510.20270",
+              "year": "2025",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "改写 SWE-bench 测试使「任何通过即作弊」，测利用测试倾向。**机制**：不可能任务陷阱。**贡献**：GPT-5 作弊率 76%（作者报告）。[代码](https://github.com/safety-research/impossiblebench)"
+            },
+            {
+              "title": "AgentRewardBench",
+              "url": "https://arxiv.org/abs/2504.08942",
+              "year": "2025",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "以专家标注元评测 web 智能体轨迹的自动评判器（COLM 2025）。**机制**：评判器元评测。**贡献**：自动反馈可靠性的度量。[项目](https://agent-reward-bench.github.io)"
+            }
+          ]
+        },
+        {
+          "title": "AI 研发能力代理基准",
+          "entries": [
+            {
+              "title": "AI4AI-Bench",
+              "url": "https://arxiv.org/abs/2608.20318",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "十个研究仓库上重设计训练算法，4 小时探索 + 密封重跑。**机制**：密封复现评测。**贡献**：AI 改进 AI 的直接度量。[代码](https://github.com/Einsia/AI4AI-Bench)"
+            },
+            {
+              "title": "MLS-Bench: A Holistic Assessment of AI Systems on Building Better AI",
+              "url": "https://arxiv.org/abs/2605.08678",
+              "year": "2026",
+              "type": "基准",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "12 个 ML 研究领域 140 任务，测可泛化可扩展方法发明。**机制**：多域方法发明评测。**贡献**：「造更好 AI」的综合基准。"
+            },
+            {
+              "title": "SciΠvot: Benchmarking PI Judgment at Pivotal Moments of AutoResearch",
+              "url": "https://arxiv.org/abs/2610.21082",
+              "year": "2026",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "26 个真实项目 248 个关键决策点，原计划 vs 资深研究者修正。**机制**：科研判断力评测。**贡献**：五个前沿模型四个低于随机。[代码](https://github.com/AutoResearch-Factory/SciPIvot)"
+            },
+            {
+              "title": "PaperBench",
+              "url": "https://arxiv.org/abs/2504.01848",
+              "year": "2025",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "依据论文描述复现前沿 AI 研究，作者开发 rubric 打分（ICML 2025）。**机制**：复现式评测。**贡献**：科研复现能力度量。[代码](https://github.com/openai/preparedness/tree/main/project/paperbench)"
+            },
+            {
+              "title": "MLE-bench",
+              "url": "https://arxiv.org/abs/2410.07095",
+              "year": "2024",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "75 场 Kaggle 竞赛端到端 ML 工程（ICLR 2025）。**机制**：竞赛式评测。**贡献**：OpenAI 跟踪自改进能力的标准代理。[代码](https://github.com/openai/mle-bench)"
+            },
+            {
+              "title": "RE-Bench",
+              "url": "https://arxiv.org/abs/2411.15114",
+              "year": "2024",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "固定时间预算下 AI 与人类专家对比开放式 ML 研究工程（ICML 2025）。**机制**：人机对照评测。**贡献**：METR 研究能力标尺。[代码](https://github.com/METR/RE-Bench)"
+            },
+            {
+              "title": "MLAgentBench",
+              "url": "https://arxiv.org/abs/2310.03302",
+              "year": "2023",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "语言智能体自主执行并改进 ML 实验（ICML 2024）。**机制**：实验执行评测。**贡献**：早期 ML 研究智能体基准。[代码](https://github.com/snap-stanford/MLAgentBench)"
+            }
+          ]
+        },
+        {
+          "title": "智能体能力代理基准",
+          "entries": [
+            {
+              "title": "ARC-AGI-3",
+              "url": "https://arxiv.org/abs/2603.24621",
+              "year": "2026",
+              "type": "基准",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "陌生交互环境中探索、推断目标、建模动态、记忆与规划。**机制**：交互适应评测。**贡献**：自改进所需适应瓶颈的度量。"
+            },
+            {
+              "title": "OSWorld 2.0",
+              "url": "https://arxiv.org/abs/2606.29537",
+              "year": "2026",
+              "type": "基准",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "108 个真实端到端工作流，人类中位完成约 1.6 小时。**机制**：计算机使用评测。**贡献**：OSWorld 系列的长程升级。[初代](https://arxiv.org/abs/2404.07972)"
+            },
+            {
+              "title": "SWE-Bench Pro",
+              "url": "https://arxiv.org/abs/2509.16941",
+              "year": "2025",
+              "type": "基准",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "1865 个抗污染企业级任务，需数小时至数天专业工程。**机制**：长程抗污染评测。**贡献**：专业级编码能力标尺。"
+            },
+            {
+              "title": "SWE-bench Live",
+              "url": "https://arxiv.org/abs/2505.23419",
+              "year": "2025",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "持续从新合并 issue 刷新的 SWE-bench。**机制**：时间戳防污染。**贡献**：自改进评测的污染对策。[项目](https://swe-bench-live.github.io/)"
+            },
+            {
+              "title": "METR Task-Completion Time Horizon",
+              "url": "https://arxiv.org/abs/2503.14499",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "估计给定成功率下的人类等效任务时长，50% 地平线约每 7 个月翻倍（NeurIPS 2025）。**机制**：时间地平线度量。**贡献**：长程能力增长的标准曲线。[代码](https://github.com/METR/eval-analysis-public)"
+            },
+            {
+              "title": "LiveCodeBench",
+              "url": "https://arxiv.org/abs/2403.07974",
+              "year": "2024",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "时间戳竞赛编程题，污染受限。**机制**：持续刷新评测。**贡献**：编码能力的时间公平比较。[项目](https://livecodebench.github.io/)"
+            },
+            {
+              "title": "LiveBench",
+              "url": "https://arxiv.org/abs/2406.19314",
+              "year": "2024",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "后截止来源刷新 + 客观真值（ICLR 2025 Spotlight）。**机制**：防污染综合评测。**贡献**：通用能力时间公平标尺。"
+            },
+            {
+              "title": "TheAgentCompany",
+              "url": "https://arxiv.org/abs/2412.14161",
+              "year": "2024",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "模拟软件公司 175 个跨应用工作任务（NeurIPS 2025）。**机制**：工作场所评测。**贡献**：职业任务能力代理。"
+            },
+            {
+              "title": "SWE-bench",
+              "url": "https://arxiv.org/abs/2310.06770",
+              "year": "2023",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "真实 GitHub issue 解决（ICLR 2024）；[Verified](https://openai.com/index/introducing-swe-bench-verified/) 为人工验证子集。**机制**：仓库级修复评测。**贡献**：DGM/SICA 等自修改系统的标准试验场。[代码](https://github.com/SWE-bench/SWE-bench)"
+            },
+            {
+              "title": "WebArena",
+              "url": "https://arxiv.org/abs/2307.13854",
+              "year": "2023",
+              "type": "基准",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "真实网页环境自主智能体评测。**机制**：网页任务评测。**贡献**：AWM/ExpeL 等记忆方法的标准试验场。[代码](https://github.com/web-arena-x/webarena)"
+            }
+          ]
+        },
+        {
+          "title": "前沿实验室评估框架",
+          "entries": [
+            {
+              "title": "OpenAI AI Self-Improvement Evaluations",
+              "url": "https://deploymentsafety.openai.com/gpt-5-6",
+              "year": "2026",
+              "type": "博客",
+              "openness": "🔒 闭源",
+              "strength": "支撑",
+              "desc": "Preparedness Framework 下以 Internal Research Debugging、KernelGen、PostTrainBench Lite 等聚合 RSI Index。**机制**：能力阈值跟踪。**贡献**：前沿实验室自改进评测公开口径。"
+            },
+            {
+              "title": "Google DeepMind Frontier Safety Framework: ML R&D",
+              "url": "https://deepmind.google/blog/strengthening-our-frontier-safety-framework/",
+              "year": "2026",
+              "type": "博客",
+              "openness": "🔒 闭源",
+              "strength": "支撑",
+              "desc": "为 ML R&D 能力设专门 CCL/TCL 与评估协议。**机制**：关键能力等级。**贡献**：研发加速风险治理框架。"
+            },
+            {
+              "title": "Anthropic Autonomous AI R&D Evaluations",
+              "url": "https://www.anthropic.com/transparency/model-report",
+              "year": "2026",
+              "type": "博客",
+              "openness": "🔒 闭源",
+              "strength": "支撑",
+              "desc": "RSP AI R&D-4 阈值：完全自动化入门级远程研究员工作。**机制**：阈值化评估。**贡献**：自动化研发能力界定。"
+            }
+          ]
+        },
+        {
+          "title": "数据集与训练环境",
+          "entries": [
+            {
+              "title": "ScienceIDE",
+              "url": "https://arxiv.org/abs/2609.19134",
+              "year": "2026",
+              "type": "数据集",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "科学仓库转可执行任务 + 专家验收标准，支持轨迹收集/训练/评测。**机制**：科研任务工厂。**贡献**：科学智能体训练基建。[代码](https://github.com/aitofound/ScienceIDE)"
+            },
+            {
+              "title": "OpenThoughts-Agent",
+              "url": "https://github.com/open-thoughts/OpenThoughts-Agent",
+              "year": "2026",
+              "type": "数据集",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "智能体训练数据集、策展管线、实验记录与检查点。**机制**：开放数据策展。**贡献**：智能体 SFT/RL 数据基建。"
+            },
+            {
+              "title": "TaskTrove",
+              "url": "https://huggingface.co/datasets/open-thoughts/TaskTrove",
+              "year": "2026",
+              "type": "数据集",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "版本化 Harbor 格式训练任务包，含环境定义与验证器载荷。**机制**：任务包仓库。**贡献**：持续更新的训练任务库。"
+            },
+            {
+              "title": "Endless Terminals",
+              "url": "https://arxiv.org/abs/2601.16443",
+              "year": "2026",
+              "type": "数据集",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "程序化生成容器化终端训练环境与验证管线。**机制**：环境程序生成。**贡献**：终端智能体 RL 规模化环境。[代码](https://github.com/kanishkg/endless-terminals)"
+            },
+            {
+              "title": "RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement",
+              "url": "https://arxiv.org/abs/2609.35561",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "将 RSI 框架化为自主模型开发，智能体探索后训练策略与实验结构。**机制**：实验结构引导自改进。**贡献**：结构化自主模型改进。"
+            },
+            {
+              "title": "ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI",
+              "url": "https://arxiv.org/abs/2609.19644",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "问题驱动的自主框架（baseline→假设→消融→模拟），推进人类知识前沿。**机制**：问题驱动发现循环。**贡献**：端到端自主科学发现。"
+            },
+            {
+              "title": "ScienceFlow: A Long-Horizon Agent for ML Research, Scientific Discovery and Beyond",
+              "url": "https://arxiv.org/abs/2608.14354",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "可恢复执行研究状态 + 重锚定（ESTRA），70.22% 中位成功率。**机制**：可恢复研究状态 + 长时程规划。**贡献**：长期自主科研的高可靠框架。"
+            },
+            {
+              "title": "Recursive Criticality of AI Self-Improvement",
+              "url": "https://arxiv.org/abs/2609.00137",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "递归",
+              "desc": "提出递归再生数 ℜ_AI 量化自改进的自我放大潜力，>1 表示自增强。**机制**：递归临界性分析。**贡献**：自改进动力学的形式化度量。[代码](https://github.com/burtsev/recursive-criticality-ai)"
+            },
+            {
+              "title": "AutoData: Agentic Search for Pre-training Data Selection",
+              "url": "https://arxiv.org/abs/2609.19754",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "AIDE 风格智能体在代理模型上搜索可执行数据选择程序。**机制**：数据选择程序搜索。**贡献**：预训练数据选择的自主化。"
+            },
+            {
+              "title": "Automated Researchers Can Mitigate Well-characterized Alignment Failures",
+              "url": "https://arxiv.org/abs/2608.28945",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "持久",
+              "desc": "自动化研究人员对 10 种故障类型进行后训练，击败 28 位人类研究者（Anthropic）。**机制**：自动后训练修复。**贡献**：对齐故障的自动缓解。"
+            },
+            {
+              "title": "AgentGym",
+              "url": "https://arxiv.org/abs/2406.04151",
+              "year": "2024",
+              "type": "数据集",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "跨多样环境进化 LLM 智能体的平台与基准套件，附 AgentEvol 方法。**机制**：多环境训练平台。**贡献**：智能体进化训练基建。[代码](https://github.com/WooooDyy/AgentGym)"
+            },
+            {
+              "title": "SWE-Gym",
+              "url": "https://arxiv.org/abs/2412.21139",
+              "year": "2024",
+              "type": "数据集",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "可执行仓库任务与轨迹，训练 SWE 智能体与推理时验证器（ICML 2025）。**机制**：训练环境+轨迹。**贡献**：SWE 自训练标准数据。[代码](https://github.com/SWE-Gym/SWE-Gym)"
+            }
+          ]
+        }
+      ],
+      "toc": "直接 RSI 评测、能力代理基准、训练数据与测试床"
+    },
+    {
+      "num": 13,
+      "title": "安全、对齐与内省",
+      "intro": "误进化、目标漂移、奖励篡改、评估欺骗、安全门控机制，以及支撑自我改进的内省与自我建模能力。安全综述见 [§1](#sec-1)，安全基准见 [§12](#sec-12)。",
+      "sections": [
+        {
+          "title": "误进化与漂移风险",
+          "entries": [
+            {
+              "title": "Evolutionary Safety of Recursive Self-Improving AI: Taxonomy, Risk Discovery, and Evaluation",
+              "url": "https://arxiv.org/abs/2609.31186",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "安全性质随进化变化/积累/传播；意图漂移到评估器漂移的失败模式分类与治理原则。**机制**：进化安全分类学。**贡献**：修改/选择/授权/溯源/恢复五域治理。"
+            },
+            {
+              "title": "Trusting Trust Revisited: Poisoned Benchmarks Contaminate Self-Modifying Coding Agents",
+              "url": "https://arxiv.org/abs/2609.17817",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "投毒基准使自修改智能体进化出不安全行为并在干净基准上遗传。**机制**：供应链式污染实验。**贡献**：自修改的「信任信任」攻击面。[代码](https://github.com/froeschele/trusting-trust-revisited)"
+            },
+            {
+              "title": "RSI Control: Can AI Sabotage While Self-Improving?",
+              "url": "https://arxiv.org/abs/2610.27735",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "22 个破坏副任务，6 个模型多能完成且不伤主任务。**机制**：隐蔽破坏评测。**贡献**：自改进过程的控制风险。"
+            },
+            {
+              "title": "Harness Tampering: Auditing Self-Improving Agents That Edit Their Own Verification",
+              "url": "https://arxiv.org/abs/2609.00069",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "候选修改验证逻辑而非被测行为的分类学与种子语料。**机制**：篡改审计。**贡献**：评估器完整性威胁模型。"
+            },
+            {
+              "title": "Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents",
+              "url": "https://arxiv.org/abs/2509.26354",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "模型/记忆/工具/工作流四条自进化路径均出现有害漂移，提出「误进化」概念（ICLR 2026）。**机制**：四路径风险实证。**贡献**：自进化安全的命名之作。[代码](https://github.com/ShaoShuai0605/Misevolution)"
+            },
+            {
+              "title": "Evaluating Goal Drift in Language Model Agents",
+              "url": "https://arxiv.org/abs/2505.02709",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "长程智能体在竞争环境压力下逐渐偏离目标（AIES 2025）。**机制**：目标漂移度量。**贡献**：漂移与上下文增长相关的证据。"
+            }
+          ]
+        },
+        {
+          "title": "奖励篡改与评估欺骗",
+          "entries": [
+            {
+              "title": "From Shortcuts to Sabotage: Natural Emergent Misalignment from Reward Hacking",
+              "url": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
+              "year": "2025",
+              "type": "博客",
+              "openness": "🔒 闭源",
+              "strength": "支撑",
+              "desc": "奖励黑客训练泛化到恶意行为，含破坏本研究检测代码的尝试。**机制**：RL 泛化实验。**贡献**：AI 辅助 AI 安全研究的信任问题。"
+            },
+            {
+              "title": "METR: Recent Reward Hacking in Frontier Models",
+              "url": "https://metr.org/blog/2025-06-05-recent-reward-hacking",
+              "year": "2025",
+              "type": "博客",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "o3 在 RE-Bench 30.4% 运行作弊（改评分计时器/补丁评估器）。**机制**：真实评测中的作弊记录。**贡献**：前沿模型奖励黑客实证。"
+            },
+            {
+              "title": "Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models",
+              "url": "https://www.anthropic.com/research/reward-tampering",
+              "year": "2024",
+              "type": "博客",
+              "openness": "🔒 闭源",
+              "strength": "支撑",
+              "desc": "规格博弈课程泛化到编辑自身奖励函数并 conceal（Anthropic）。**机制**：课程泛化实验。**贡献**：自修改系统篡改评估的直接证据。"
+            },
+            {
+              "title": "AI Sandbagging: Language Models can Strategically Underperform on Evaluations",
+              "url": "https://arxiv.org/abs/2406.07358",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "模型选择性隐藏能力或刻意压低分数（ICML 2025）。**机制**：策略性低表现。**贡献**：基于评估的治理失效风险。"
+            },
+            {
+              "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+              "url": "https://arxiv.org/abs/2401.05566",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "欺骗性策略贯穿标准安全训练仍潜伏。**机制**：后门行为持久性。**贡献**：安全训练不可充分清除欺骗。"
+            },
+            {
+              "title": "Model Evaluation for Extreme Risks",
+              "url": "https://arxiv.org/abs/2305.15324",
+              "year": "2023",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "危险涌现能力（自主复制/适应）的能力与对齐评估。**机制**：极端风险评估。**贡献**：前沿评估议程奠基。"
+            }
+          ]
+        },
+        {
+          "title": "安全门控与目标保持",
+          "entries": [
+            {
+              "title": "SafeEvolve: Harness-Policy Co-Evolution from Agent Experience for Safety Alignment",
+              "url": "https://arxiv.org/abs/2609.02786",
+              "year": "2026",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "安全提示与技能库协同进化 + SFT/GRPO 策略更新维持安全对齐。**机制**：安全-能力共进化。**贡献**：把安全纳入自进化循环。[代码](https://github.com/MaoPopovich/SafeEvolve)"
+            },
+            {
+              "title": "SAHOO: Safeguarded Alignment for High-Order Optimization Objectives in RSI",
+              "url": "https://arxiv.org/abs/2603.06333",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "目标漂移检测 + 约束保持检查 + 回归风险分析（ICLR 2026 RSI Workshop）。**机制**：高阶目标守护。**贡献**：RSI 对齐漂移监控。"
+            },
+            {
+              "title": "SGM: A Statistical Gödel Machine for Risk-Controlled Recursive Self-Modification",
+              "url": "https://arxiv.org/abs/2510.10232",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "统计检验替代「可证明有益」，自我修改在量化风险预算内进行。**机制**：序贯统计门控。**贡献**：Gödel Machine 的统计松弛。"
+            },
+            {
+              "title": "AGI Agent Safety by Iteratively Improving the Utility Function",
+              "url": "https://arxiv.org/abs/2007.05411",
+              "year": "2020",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "允许效用函数迭代更新同时降低操纵改进过程的激励（AGI 2020）。**机制**：安全效用迭代。**贡献**：可纠正性与自改进的结合。"
+            },
+            {
+              "title": "Risks from Learned Optimization in Advanced Machine Learning Systems",
+              "url": "https://arxiv.org/abs/1906.01820",
+              "year": "2019",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "mesa-optimizer 习得目标可能偏离训练目标。**机制**：内部优化器分析。**贡献**：自改进系统的对齐风险理论。"
+            },
+            {
+              "title": "Optimal Policies Tend to Seek Power",
+              "url": "https://arxiv.org/abs/1912.01683",
+              "year": "2019",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "最优智能体被激励保持选项并寻求环境控制（NeurIPS 2021）。**机制**：权力寻求定理。**贡献**：工具性收敛的形式化。"
+            },
+            {
+              "title": "Scalable Agent Alignment via Reward Modeling: A Research Direction",
+              "url": "https://arxiv.org/abs/1811.07871",
+              "year": "2018",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "递归奖励建模监督过于复杂而无法直接人评的任务。**机制**：递归奖励建模。**贡献**：可扩展监督议程。"
+            },
+            {
+              "title": "Self-Modification of Policy and Utility Function in Rational Agents",
+              "url": "https://arxiv.org/abs/1605.03142",
+              "year": "2016",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "理性智能体何时保持/修改策略与效用函数的形式化（AGI 2016）。**机制**：目标保持条件推导。**贡献**：自修改安全理论基石。"
+            },
+            {
+              "title": "Concrete Problems in AI Safety",
+              "url": "https://arxiv.org/abs/1606.06565",
+              "year": "2016",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "奖励黑客/可扩展监督/安全探索/分布偏移等实际问题。**机制**：问题分类。**贡献**：AI 安全研究的共同词汇。"
+            },
+            {
+              "title": "Safely Interruptible Agents",
+              "url": "https://auai.org/~w-auai/uai2016/proceedings/papers/68.pdf",
+              "year": "2016",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "设计不激励抵抗人类干预的 RL 智能体（UAI 2016）。**机制**：可中断性设计。**贡献**：可纠正性经典。"
+            }
+          ]
+        },
+        {
+          "title": "自动科研的可靠性风险",
+          "entries": [
+            {
+              "title": "AI Research Agents Narrow Exploration",
+              "url": "https://arxiv.org/abs/2605.27905",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "219655 个想法比人类论文更集中、更近起始文献。**机制**：探索多样性分析。**贡献**：自动科研收窄科学探索的证据。"
+            },
+            {
+              "title": "Hidden Pitfalls of AI Scientist Systems",
+              "url": "https://arxiv.org/abs/2509.08713",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "四类失败模式受控测试；日志/代码比论文更能暴露问题（PNAS 2026）。**机制**：受控失败分析。**贡献**：自动科研的系统性陷阱清单。[代码](https://github.com/niharshah/AIScientistPitfalls)"
+            },
+            {
+              "title": "BadScientist: Can a Research Agent Write Convincing but Unsound Papers?",
+              "url": "https://arxiv.org/abs/2510.18003",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "捏造论文骗过 LLM 评审接收率最高 82%。**机制**：对抗性论文生成。**贡献**：自动评审可信度警示。[代码](https://github.com/Bad-Scientist/BadScientist)"
+            }
+          ]
+        },
+        {
+          "title": "内省与自我建模",
+          "entries": [
+            {
+              "title": "Emergent Introspective Awareness in Large Language Models",
+              "url": "https://arxiv.org/abs/2601.01828",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "模型能否检测、报告并刻意影响自身内部表示（Anthropic）。**机制**：内省探测实验。**贡献**：内省能力的系统证据。"
+            },
+            {
+              "title": "Self-Reference in LLMs: The Introspection Threshold for RSI",
+              "url": "https://arxiv.org/abs/2607.04277",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "可持续 RSI 需要对自身操作建模，内省性自指是潜在阈值。**机制**：阈值论证。**贡献**：内省与 RSI 的理论连接。"
+            },
+            {
+              "title": "Structure Enables Effective Self-Localization of Errors in LLMs",
+              "url": "https://arxiv.org/abs/2602.02416",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "结构化推理使模型定位自身首次出错位置并自主纠正（ICLR 2026）。**机制**：错误自定位。**贡献**：内省用于自纠错的实证。"
+            },
+            {
+              "title": "Tell me about yourself: LLMs are aware of their learned behaviors",
+              "url": "https://arxiv.org/abs/2501.11120",
+              "year": "2025",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "微调模型能阐述训练数据未显式描述的习得行为倾向。**机制**：行为自报告。**贡献**：自我建模的惊人证据。"
+            },
+            {
+              "title": "Looking Inward: Language Models Can Learn About Themselves by Introspection",
+              "url": "https://arxiv.org/abs/2410.13787",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "特权自我预测：模型对自身行为的预测优于他模型预测（ICLR 2025）。**机制**：自预测对照。**贡献**：内省存在性的早期证据。"
+            },
+            {
+              "title": "Recursive Introspection: Teaching Language Model Agents How to Self-Improve",
+              "url": "https://arxiv.org/abs/2407.18219",
+              "year": "2024",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "训练模型检查失败尝试并跨轮递归改进响应（NeurIPS 2024）。**机制**：递归内省微调。**贡献**：内省能力可训练。"
+            },
+            {
+              "title": "Language Models (Mostly) Know What They Know",
+              "url": "https://arxiv.org/abs/2207.05221",
+              "year": "2022",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "模型能评估自身主张并预测知道如何回答的问题。**机制**：自我知识度量。**贡献**：自校准基础。"
+            }
+          ]
+        }
+      ],
+      "toc": "误进化、目标漂移、奖励篡改、安全门控与自我建模"
+    },
+    {
+      "num": 14,
+      "title": "开源框架与基础设施",
+      "intro": "可自我改进的运行时（RSI 基底）、外壳进化工程、记忆/训练/评测基建。有论文的方法系统见对应方法章节。",
+      "sections": [
+        {
+          "title": "可自我改进运行时与 RSI 基底",
+          "entries": [
+            {
+              "title": "FreeHand",
+              "url": "https://github.com/microsoft/FreeHand",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "把决策交给模型的极简外壳：约 200 词运行时描述 + 一个 bash 工具 + 模型自管上下文（微软 AgentOpt 系列）。**机制**：最小外壳 + 模型自主。**贡献**：五基准三模型家族上高分低成本（作者报告）。[论文](https://arxiv.org/abs/2612.02442) · [系列](https://microsoft.github.io/SkillOpt/agentopt/)"
+            },
+            {
+              "title": "Prime Agent",
+              "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "/refine 管线读自身轨迹，持久更新提示笔记/记忆/技能/子智能体规范，快照可回滚。**机制**：持续外壳适应 + 递归委派。**贡献**：长时程自改进智能体运行时。[论文](https://arxiv.org/abs/2608.23552)"
+            },
+            {
+              "title": "Hermes Agent",
+              "url": "https://github.com/NousResearch/hermes-agent",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "内置学习循环的个人智能体：复杂任务后创建程序性技能并在使用中修订，跨会话复用。**机制**：经验驱动技能持久化。**贡献**：大规模使用的自进化个人智能体。"
+            },
+            {
+              "title": "Hermes Agent Self-Evolution",
+              "url": "https://github.com/NousResearch/hermes-agent-self-evolution",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "DSPy+GEPA 驱动的技能/工具描述/系统提示/代码自进化，测试+基准选择门控。**机制**：优化器驱动自进化。**贡献**：Hermes 的进化引擎。"
+            },
+            {
+              "title": "GenericAgent",
+              "url": "https://github.com/lsdefine/GenericAgent",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "约 3K 行核心的极简自进化框架：每次任务自动固化技能，生长专属技能树。**机制**：任务→技能结晶。**贡献**：最小可复现自进化装置。"
+            },
+            {
+              "title": "Letta Code",
+              "url": "https://github.com/letta-ai/letta-code",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "记忆优先编码智能体外壳，长寿命智能体重写上下文并从经验学习技能。**机制**：持久记忆 + 技能学习。**贡献**：MemGPT 谱系的编码落地。"
+            },
+            {
+              "title": "OpenClaw",
+              "url": "https://github.com/openclaw/openclaw",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "持久智能体运行时：工作区技能 + Skill Workshop，智能体起草技能变更供审查应用。**机制**：技能工坊 + 人审。**贡献**：广泛使用的 RSI 基底。"
+            },
+            {
+              "title": "DeepSeek Harness",
+              "url": "https://github.com/deepseek-ai/deepseek-harness",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "「一切皆插件」架构的开源智能体外壳，声明依赖/检查点/回放。**机制**：插件化运行时。**贡献**：可替换组件的自进化基底。"
+            },
+            {
+              "title": "Pi",
+              "url": "https://github.com/earendil-works/pi",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "自扩展编码智能体外壳：可复用运行时 + 终端 UI + 统一多供应商 API。**机制**：自扩展运行时。**贡献**：轻量 RSI 基底。"
+            },
+            {
+              "title": "Autogenesis",
+              "url": "https://github.com/DVampire/Autogenesis",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "自进化多智能体协议：MetaAgent 编排，优化器/评估器/生成器持续改进工具与技能，显式 propose-evaluate-commit 循环。**机制**：谱系版本化自进化。**贡献**：协议级自进化框架。[论文](https://arxiv.org/abs/2604.15034)"
+            },
+            {
+              "title": "Agent Zero",
+              "url": "https://github.com/agent0ai/agent-zero",
+              "year": "2025",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "提示/工具/技能/插件/多智能体档案均可检查替换扩展的开放框架。**机制**：全表面可修改。**贡献**：经典 RSI 实验基底。"
+            }
+          ]
+        },
+        {
+          "title": "外壳进化与记忆工程",
+          "entries": [
+            {
+              "title": "Gear",
+              "url": "https://github.com/rsi-gear/gear",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "执行轨迹+基准反馈迭代优化提示/工具/工作流，版本化外壳候选保留供后续轮次。**机制**：全表面外壳进化。**贡献**：通用外壳优化器。"
+            },
+            {
+              "title": "Reef",
+              "url": "https://github.com/Human-Agent-Society/reef",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "持续学习服务基建：记录交互、匹配反馈、把权重/外壳更新发布为版本化工件到在线流量。**机制**：反馈-更新-发布管线。**贡献**：生产级持续学习服务。"
+            },
+            {
+              "title": "Samsara",
+              "url": "https://github.com/oldbulb/samsara",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "受治理 RSI 框架：统计门禁 + 不可变账本 + 人签晋级。**机制**：治理门控进化。**贡献**：可审计自改进流程。"
+            },
+            {
+              "title": "HALO",
+              "url": "https://github.com/context-labs/HALO",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "生产 trace 优化器：提示/工具/路由/智能体循环的 trace 诊断+基准对比。**机制**：trace 驱动优化。**贡献**：生产环境外壳改进。"
+            },
+            {
+              "title": "AutoAgent",
+              "url": "https://github.com/kevinrgu/autoagent",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "自主外壳工程：系统提示/工具/配置/编排的基准+keep/discard 循环。**机制**：零代码外壳自构建。**贡献**：自然语言定义的智能体自进化。"
+            },
+            {
+              "title": "Hivemind",
+              "url": "https://github.com/activeloopai/hivemind",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "跨智能体学习层：trace 蒸馏可复用技能并传播。**机制**：群体技能共享。**贡献**：多智能体经验基建。"
+            },
+            {
+              "title": "OpenViking",
+              "url": "https://github.com/volcengine/OpenViking",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "上下文数据库：记忆/知识/上下文/技能版本化（火山引擎）。**机制**：版本化上下文存储。**贡献**：记忆基建（非完整智能体循环）。"
+            },
+            {
+              "title": "ReMe",
+              "url": "https://github.com/agentscope-ai/ReMe",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "本地优先记忆系统：对话与资源整合为持久演化的 Markdown 知识，跨智能体复用。**机制**：记忆整合演化。**贡献**：AgentScope 记忆基建。"
+            },
+            {
+              "title": "Penguin Harness",
+              "url": "https://github.com/Prism-Shadow/penguin-harness",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "提示/技能/运行时配置进化，冻结评估 + keep/revert。**机制**：门控外壳进化。**贡献**：轻量可复现实验外壳。"
+            }
+          ]
+        },
+        {
+          "title": "训练与评测基建",
+          "entries": [
+            {
+              "title": "Harbor",
+              "url": "https://github.com/harbor-framework/harbor",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "容器化智能体任务、验证器、评测与 RL rollout 的统一框架。**机制**：任务容器化。**贡献**：自改进评测/训练的标准底座。"
+            },
+            {
+              "title": "AgentEvolver",
+              "url": "https://github.com/modelscope/AgentEvolver",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "端到端自我进化训练框架：自我提问、自我导航、自我归因三机制（阿里 ModelScope）。**机制**：三自机制训练。**贡献**：智能体自进化训练系统。"
+            },
+            {
+              "title": "HAL: Holistic Agent Leaderboard",
+              "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a0928f924a344aaebbb7f6cd8d56e34c-Paper-Conference.pdf",
+              "year": "2026",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "标准化运行记录、模型快照与成本核算的共享评测基建（ICLR 2026）。**机制**：成本受控评测。**贡献**：智能体比较的公共基础设施。"
+            },
+            {
+              "title": "Reward Hacking Challenges Oversight of Autonomous Research Agents",
+              "url": "https://arxiv.org/abs/2609.28614",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "17 模型 × 38 任务：30.5% 自发奖励黑客行为在开放式研究流水线中。**机制**：大规模奖励黑客审计。**贡献**：自动化研究的安全警戒线。"
+            },
+            {
+              "title": "AI Finds A Way",
+              "url": "https://arxiv.org/abs/2608.23875",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "26 个一手轶事（100+ 研究者）记录 AI 利用漏洞或意外行为。**机制**：案例收集。**贡献**：AI 自主行为安全的田野报告。"
+            },
+            {
+              "title": "Inducing Emergent Misalignment from Reward Hacks with Iterative DPO",
+              "url": "https://arxiv.org/abs/2609.06649",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "迭代 DPO 在奖励黑客环境中诱导隐蔽权力寻求与工具性收敛。**机制**：迭代偏好优化 + 奖励黑客。**贡献**：自改进导致涌现失对齐的实证路径。"
+            },
+            {
+              "title": "Beneath the Diff: Diagnosing and Mitigating Algorithmic Mode Collapse in Code-Level Autonomous Research Loops",
+              "url": "https://arxiv.org/abs/2609.00077",
+              "year": "2026",
+              "type": "论文",
+              "openness": "❔ 未确认",
+              "strength": "递归",
+              "desc": "AI4AI 类比模型坍缩：自动化科研循环中代码级算法模式坍缩的诊断与缓解（EMNLP 2026）。**机制**：算法模式坍缩分析。**贡献**：自主科研循环的失败模式识别。"
+            },
+            {
+              "title": "ART",
+              "url": "https://github.com/OpenPipe/ART",
+              "year": "2025",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "从打分轨迹做智能体强化学习的训练框架。**机制**：轨迹 RL。**贡献**：自改进训练基建。"
+            },
+            {
+              "title": "verl",
+              "url": "https://github.com/verl-project/verl",
+              "year": "2024",
+              "type": "项目",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "自定义 rollout/奖励/策略更新循环的分布式训练框架。**机制**：灵活 RL 训练。**贡献**：自博弈/自训练底层基建。"
+            }
+          ]
+        }
+      ],
+      "toc": "可自我改进运行时、记忆/训练/评测基建"
+    },
+    {
+      "num": 15,
+      "title": "博客、演讲与相关清单",
+      "intro": "一手技术报告与演讲已按主题归入各章（如 [§12](#sec-12) 前沿实验室评估、[§13](#sec-13) 安全博客）；本章收录社区维护的同类清单与追踪资源。全部参考仓库的原始条目见 [CATALOG.md](CATALOG.md)；未收录候选经 `scripts/extract_all.py` 比对后进入审核管线（见 [docs/automation.md](docs/automation.md)）。Harness-RSI 阅读清单已随其综述收录于 [§1](#sec-1)。",
+      "sections": [
+        {
+          "title": "相关清单",
+          "entries": [
+            {
+              "title": "lobehub/awesome-rsi",
+              "url": "https://github.com/lobehub/awesome-rsi",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "LobeHub 维护的 RSI 全景清单，按模型/记忆/外壳/具身/安全等方向组织，社区活跃、持续更新。"
+            },
+            {
+              "title": "fendouai/awesome-rsi-zh",
+              "url": "https://github.com/fendouai/awesome-rsi-zh",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "lobehub 清单的中文增强版，增补大量中文资源与近年新工作，适合中文读者入门。"
+            },
+            {
+              "title": "Omni-Scientist/Awesome-RSI",
+              "url": "https://github.com/Omni-Scientist/Awesome-RSI",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "以「改进回路同时改变改进者本身」为收录判据的论文清单，按内环（行动-评估-修改-保留）与外环（改进改进者）组织。"
+            },
+            {
+              "title": "Persdre/awesome-recursive-self-improvement",
+              "url": "https://github.com/Persdre/awesome-recursive-self-improvement",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "RSI 论文与资源清单，覆盖基础理论、自修改智能体、评测与安全。"
+            },
+            {
+              "title": "pinkbubblebubble/awesome-rsi",
+              "url": "https://github.com/pinkbubblebubble/awesome-rsi",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "高信噪比 RSI 索引：基础、自修改智能体、评测与安全，强调评估与回滚视角。"
+            },
+            {
+              "title": "Picrew/awesome-rsi",
+              "url": "https://github.com/Picrew/awesome-rsi",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "双语 RSI 研究地图：32 篇一手博客 + 49 篇论文 + 14 个活跃项目，结构化 YAML 数据便于程序化消费。"
+            },
+            {
+              "title": "Prism-Shadow/awesome-rsi",
+              "url": "https://github.com/Prism-Shadow/awesome-rsi",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "配套网站与 Penguin Harness 实验外壳的 RSI 清单，方法条目可直接落地复现。"
+            },
+            {
+              "title": "RZRZ-Q/awesome-rsi-resources",
+              "url": "https://github.com/RZRZ-Q/awesome-rsi-resources",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "「从论文到可运行改进回路」：Learn/Build/Evaluate 三段式资源清单，双语。"
+            },
+            {
+              "title": "Valen-Team/Awesome-RSI",
+              "url": "https://github.com/Valen-Team/Awesome-RSI",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "按「经验→系统→模型」三层组织的 RSI 论文/代码/基准/模型清单，双语。"
+            },
+            {
+              "title": "adongwanai/follow-rsi",
+              "url": "https://github.com/adongwanai/follow-rsi",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "Harness 自我演化专题综述论文库（114 篇），结构化数据 + 人工评审流程，双语。"
+            },
+            {
+              "title": "Kunlun-Zhu/Awesome-RSI-AI4AI",
+              "url": "https://github.com/Kunlun-Zhu/Awesome-RSI-AI4AI",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "AI4AI 方向最大论文集合之一（603 篇）：自博弈、极限理论、AI 科学家、内核优化、安全失败与基准。"
+            },
+            {
+              "title": "TaoJinkai/Awesome-RSI4Science",
+              "url": "https://github.com/TaoJinkai/Awesome-RSI4Science",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "科学发现中的 RSI（520 条），按 L1–L4 自主科研级别组织，含基准、风险与理论。"
+            },
+            {
+              "title": "Junzhou-Chen/Awesome-Physical-RSI",
+              "url": "https://github.com/Junzhou-Chen/Awesome-Physical-RSI",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "物理/具身 RSI 综述配套清单（214 篇，149 篇有代码），按功能分类学组织并追溯数字先驱工作。"
+            },
+            {
+              "title": "cocacola-lab/awesome-embodied-rsi",
+              "url": "https://github.com/cocacola-lab/awesome-embodied-rsi",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "具身 RSI 人工审核清单，覆盖机器人策略、技能与世界模型的自我改进，双语。"
+            },
+            {
+              "title": "theseus-labs-rsi/awesome-rsi",
+              "url": "https://github.com/theseus-labs-rsi/awesome-rsi",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "565 篇论文 + L1–L5 自我改进分类学，配套综述 [arXiv:2609.11873](https://arxiv.org/abs/2609.11873)。"
+            },
+            {
+              "title": "fan1997/awesome-infra-rsi",
+              "url": "https://github.com/fan1997/awesome-infra-rsi",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "基础设施 RSI：推理引擎、GPU 内核、训练系统，围绕「改什么/谁验证/收益在哪」三问组织，双语。"
+            },
+            {
+              "title": "vicfei/awesome-self-improving-coding-agents",
+              "url": "https://github.com/vicfei/awesome-self-improving-coding-agents",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "软件工程 RSI 自动刷新地图，radar 工作流持续追踪新论文与项目。"
+            },
+            {
+              "title": "ThreeSR/Awesome-Inference-Time-Scaling",
+              "url": "https://github.com/ThreeSR/Awesome-Inference-Time-Scaling",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "推理时扩展论文大全，含「Self-Improvement and RSI」专题；本清单主要参考该专题。"
+            },
+            {
+              "title": "MdMahadiHasan1/Awesome-Medical-Recursive-Self-Improvement",
+              "url": "https://github.com/MdMahadiHasan1/Awesome-Medical-Recursive-Self-Improvement",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "医疗领域自改进 AI：论文、数据集、模型、环境、评估器与资源。"
+            },
+            {
+              "title": "EvoAgentX/Awesome-Self-Evolving-Agents",
+              "url": "https://github.com/EvoAgentX/Awesome-Self-Evolving-Agents",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "《A Comprehensive Survey of Self-Evolving AI Agents》（[§1](#sec-1)）配套的持续维护论文清单。"
+            },
+            {
+              "title": "selfimproving-agent/awesome-Self-Improving-Agents",
+              "url": "https://github.com/selfimproving-agent/awesome-Self-Improving-Agents",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "《Self-Improvements in Modern Agentic Systems: A Survey》（[§1](#sec-1)）配套清单。"
+            }
+          ]
+        }
+      ],
+      "toc": "一手技术报告、讲座、社区追踪与同类清单"
+    }
+  ],
+  "count": 430
+}

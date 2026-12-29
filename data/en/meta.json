@@ -1,0 +1,176 @@
+{
+  "chapters": {
+    "1": {
+      "title": "Surveys & Theoretical Foundations",
+      "intro": "Field maps, formal definitions, classical self-referential machines, and theoretical analyses of when self-improvement works and where it hits limits.",
+      "sections": [
+        "Surveys",
+        "Classical & Formal Theory"
+      ],
+      "toc": "Field maps, formal definitions, classical self-referential machines, limit analyses"
+    },
+    "2": {
+      "title": "Memory & Experience Accumulation",
+      "intro": "The update target is **textual knowledge**: episodic memory, cross-task experience, context playbooks, Markdown skill documents, and memory architectures themselves. Executable code skills live in [§4](#sec-4); coding-specific experience libraries in [§5](#sec-5).",
+      "sections": [
+        "Reflection & Experience Libraries",
+        "Context Engineering & Skill Documents",
+        "Meta-Evolution of Memory Architectures",
+        "Memory Maintenance & Failure Modes"
+      ],
+      "toc": "Reflection, experience libraries, context engineering, skill documents, memory architectures"
+    },
+    "3": {
+      "title": "Prompt & Workflow Self-Improvement",
+      "intro": "Optimizing prompts/instructions, driving \"gradients\" with textual feedback, and searching workflow graphs and multi-agent topologies. Work where the improver rewrites its own code lives in [§5](#sec-5).",
+      "sections": [
+        "Prompt Optimization",
+        "Workflow & Topology Search"
+      ],
+      "toc": "Prompt optimization, textual gradients, workflow and topology search"
+    },
+    "4": {
+      "title": "Tool Creation & Environment Interaction",
+      "intro": "Synthesizing **executable** tools and code skills, generating/adapting training environments, and accumulating capability in computer and GUI operation. Textual skill documents live in [§2](#sec-2).",
+      "sections": [
+        ""
+      ],
+      "toc": "Executable skill libraries, tool synthesis, environment generation, computer operation"
+    },
+    "5": {
+      "title": "Self-Modifying Agents & Code Self-Improvement",
+      "intro": "Agents that **rewrite their own implementation/control logic** and carry the changes into subsequent rounds — the core RSI lineage; plus experience reuse and repair training in software engineering.",
+      "sections": [
+        "Self-Referential & Self-Modifying Systems",
+        "Harness Engineering & Failure Diagnosis",
+        "Software Engineering Experience & Repair"
+      ],
+      "toc": "Agents rewriting their own implementation, software-engineering experience reuse"
+    },
+    "6": {
+      "title": "Multi-Agent Collaboration & Co-Evolution",
+      "intro": "Improvement arises from **inter-agent interaction or population structure**: team evolution, experience sharing, social self-play, evaluator co-evolution. Self-play training whose main product is weight updates lives in [§8](#sec-8).",
+      "sections": [
+        ""
+      ],
+      "toc": "Debate, team evolution, experience sharing, evaluator co-evolution"
+    },
+    "7": {
+      "title": "Automated Evaluation & Feedback",
+      "intro": "Foundational self-correction and verification methods, judge/reward-model training, and the methodology and evidence auditing of \"how to measure self-improvement correctly\". Concrete benchmarks live in [§12](#sec-12).",
+      "sections": [
+        "Self-Correction & Verification Foundations",
+        "Judge & Reward Model Training",
+        "Evaluation Methodology & Evidence Auditing"
+      ],
+      "toc": "Self-correction foundations, judge training, evaluation methodology, evidence auditing"
+    },
+    "8": {
+      "title": "Training & Distillation",
+      "intro": "The main product is **weight updates**: bootstrapped reasoning, self-generated data, self-reward, self-play, test-time training, model-harness co-evolution, and the limits and failure modes of self-training.",
+      "sections": [
+        "Bootstrapped Reasoning & Self-Generated Data",
+        "Self-Reward & Alignment",
+        "Adaptation & Test-Time Training",
+        "Self-Play & Zero-Data Co-Evolution",
+        "Model-Harness Co-Evolution & Algorithm Discovery",
+        "Limits & Failure Modes"
+      ],
+      "toc": "Bootstrapped reasoning, self-generated data, self-play, test-time training, failure modes"
+    },
+    "9": {
+      "title": "Open-Ended Exploration & Evolutionary Search",
+      "intro": "Quality diversity, environment-agent co-evolution, LLM-guided program evolution, and automatic curricula. Work whose evolution target is the agent's own code lives in [§5](#sec-5).",
+      "sections": [
+        ""
+      ],
+      "toc": "Quality diversity, program evolution, automatic curricula, open-ended discovery"
+    },
+    "10": {
+      "title": "Automated AI R&D & Scientific Discovery",
+      "intro": "Closed-loop automated research (idea → experiment → paper), ML engineering automation, and scientific discovery agents. Evaluation of research capability lives in [§12](#sec-12).",
+      "sections": [
+        "Automated AI R&D & ML Engineering",
+        "Scientific Discovery Agents & Autonomous Labs"
+      ],
+      "toc": "Automated research loops, ML engineering automation, AI scientists"
+    },
+    "11": {
+      "title": "Embodied & Physical Self-Improvement",
+      "intro": "Self-improvement of robot policies, skills, world models, and hardware, plus experience accumulation in simulated embodied agents. Embodied benchmarks live in [§12](#sec-12); surveys in [§1](#sec-1).",
+      "sections": [
+        ""
+      ],
+      "toc": "Self-improvement of robot policies, skills and world models"
+    },
+    "12": {
+      "title": "Benchmarks, Datasets & Environments",
+      "intro": "Direct RSI evaluation, lifelong-learning testbeds, capability proxy benchmarks, training data, and executable environments. Evaluation **methodology** research lives in [§7](#sec-7).",
+      "sections": [
+        "Direct RSI & Self-Improvement Evaluation",
+        "Lifelong Learning, Memory & Skill Testbeds",
+        "Embodied Evaluation",
+        "Safety & Judge Evaluation",
+        "AI R&D Capability Proxy Benchmarks",
+        "Agent Capability Proxy Benchmarks",
+        "Frontier Lab Evaluation Frameworks",
+        "Datasets & Training Environments"
+      ],
+      "toc": "Direct RSI evaluation, capability proxies, training data, testbeds"
+    },
+    "13": {
+      "title": "Safety, Alignment & Introspection",
+      "intro": "Misevolution, goal drift, reward tampering, evaluation deception, safety gating mechanisms, and the introspection/self-modeling capabilities that support self-improvement. Safety surveys live in [§1](#sec-1); safety benchmarks in [§12](#sec-12).",
+      "sections": [
+        "Misevolution & Drift Risks",
+        "Reward Tampering & Evaluation Deception",
+        "Safety Gating & Goal Preservation",
+        "Reliability Risks of Automated Research",
+        "Introspection & Self-Modeling"
+      ],
+      "toc": "Misevolution, goal drift, reward tampering, safety gating, self-modeling"
+    },
+    "14": {
+      "title": "Open-Source Frameworks & Infrastructure",
+      "intro": "Self-improvable runtimes (RSI substrates), harness evolution engineering, and memory/training/evaluation infrastructure. Method systems with papers live in their respective method chapters.",
+      "sections": [
+        "Self-Improving Runtimes & RSI Substrates",
+        "Harness Evolution & Memory Engineering",
+        "Training & Evaluation Infrastructure"
+      ],
+      "toc": "Self-improvable runtimes, memory/training/evaluation infrastructure"
+    },
+    "15": {
+      "title": "Blogs, Talks & Related Lists",
+      "intro": "First-hand technical reports and talks are placed in their topic chapters (e.g. frontier-lab evaluations in [§12](#sec-12), safety blogs in [§13](#sec-13)); this chapter collects community-maintained lists and tracking resources. [CATALOG.md](CATALOG.md) aggregates the raw entries extracted from all reference repos; uncurated candidates enter the review pipeline via `scripts/extract_all.py` (see [docs/automation.md](docs/automation.md)). The Harness-RSI reading list is included with its survey in [§1](#sec-1).",
+      "sections": [
+        "Related Awesome Lists"
+      ],
+      "toc": "First-hand reports, talks, community tracking, related lists"
+    }
+  },
+  "labels": {
+    "type": {
+      "论文": "Paper",
+      "项目": "Project",
+      "基准": "Benchmark",
+      "数据集": "Dataset",
+      "综述": "Survey",
+      "博客": "Blog",
+      "演讲": "Talk",
+      "清单": "List",
+      "工具": "Tool"
+    },
+    "openness": {
+      "✅ 开源": "✅ Open",
+      "🔓 部分开源": "🔓 Partial",
+      "🔒 闭源": "🔒 Closed",
+      "❔ 未确认": "❔ Unverified"
+    },
+    "strength": {
+      "递归": "Recursive",
+      "持久": "Persistent",
+      "支撑": "Supporting"
+    }
+  }
+}

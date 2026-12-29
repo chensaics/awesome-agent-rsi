@@ -22,7 +22,11 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
-README = ROOT / "README.md"
+# 中文渲染版保留中文标签（项目/论文），检测与自动修复以它为准；
+# 修复直接改数据源 data/readme-content.json 再重渲染双语 README。
+README = ROOT / "README.zh-CN.md"
+if not README.exists():
+    README = ROOT / "README.md"
 
 ARXIV_RE = re.compile(
     r"arxiv\.org/(?:abs|pdf)/((?:\d{4}\.\d{4,5}|[a-z-]+/\d{7})(?:v\d+)?)", re.I
@@ -50,42 +54,28 @@ def slugify(title: str) -> str:
 
 # ---- Entry extraction ---------------------------------------------------------
 def extract_entries() -> list[dict]:
-    """从 README 提取所有条目，只看当前行（不跨越条目边界）。"""
+    """从 README（表格格式）提取所有条目，只看当前行（不跨越条目边界）。"""
+    from validate_readme import TABLE_ROW_RE
     text = README.read_text(encoding="utf-8")
     lines = text.split("\n")
     entries = []
 
     for i, line in enumerate(lines):
-        if not line.strip().startswith("- **["):
-            continue
-        m = re.match(r"- \*\*\[(.+?)\]\(([^)]+)\)", line.strip())
+        m = TABLE_ROW_RE.match(line)
         if not m:
             continue
+        name, url, year, etype, _openness, strength, desc = m.groups()
+        name = name.strip()
+        url = url.strip()
 
-        name = m.group(1).strip()
-        url = m.group(2).strip()
-
-        # 仅从主 URL 提取 arXiv ID
+        # 仅从主 URL 提取 arXiv ID / GitHub repo
         arxiv_id = norm_arxiv(url)
-
-        # 仅从主 URL 提取 GitHub repo
         github_repo = norm_github(url)
 
-        # 从当前行提取年份标签
-        year_match = re.search(r"`(\d{4})`", line)
-        year = year_match.group(1) if year_match else ""
-
-        # 提取类型标签
-        type_match = re.search(
-            r"`(\d{4})`\s*`([^`]+)`\s*`([^`]+)`\s*`([^`]+)`", line
-        )
-        etype = type_match.group(2) if type_match else ""
-        strength = type_match.group(4) if type_match else ""
-
-        # 也提取行内 [代码](link) 和 [论文](link) 中的链接
+        # 也提取简介单元格内 [代码](link) 和 [论文](link) 中的链接
         inline_arxiv = ""
         inline_github = ""
-        for im in re.finditer(r"\[([^\]]*)\]\(([^)]+)\)", line):
+        for im in re.finditer(r"\[([^\]]*)\]\(([^)]+)\)", desc):
             inline_url = im.group(2)
             if not inline_arxiv:
                 inline_arxiv = norm_arxiv(inline_url)
@@ -394,18 +384,28 @@ def main():
     )
     print(f"\nReport saved to: {args.output}")
 
-    # Auto-fix exact duplicates
+    # Auto-fix exact duplicates: 改数据源后重渲染双语 README（保持单一事实源）
     if args.fix and exact:
         print("\n--- Auto-fixing exact duplicates ---")
-        lines = README.read_text(encoding="utf-8").split("\n")
-        to_remove = set()
+        from common import load_json, save_json
+        from render_readme import render_all
+        content_path = ROOT / "data" / "readme-content.json"
+        content = load_json(content_path)
+        removed = 0
         for d in exact:
-            # Keep first occurrence, remove rest
+            # Keep first occurrence, remove rest (by primary URL)
             for entry in d["entries"][1:]:
-                to_remove.add(entry["line"] - 1)  # 0-indexed
-        new_lines = [l for i, l in enumerate(lines) if i not in to_remove]
-        README.write_text("\n".join(new_lines), encoding="utf-8")
-        print(f"Removed {len(to_remove)} duplicate lines")
+                url = entry["url"]
+                for c in content["chapters"]:
+                    for s in c["sections"]:
+                        before = len(s["entries"])
+                        s["entries"] = [e for e in s["entries"] if e["url"] != url]
+                        removed += before - len(s["entries"])
+        content["count"] = sum(len(s["entries"]) for c in content["chapters"]
+                               for s in c["sections"])
+        save_json(content, content_path)
+        render_all()
+        print(f"Removed {removed} duplicate entries from data source; READMEs re-rendered")
 
     # Return exit code: exact dup always blocks; near dup blocks only with --strict
     has_blocking = bool(exact) or (bool(near) and args.strict)

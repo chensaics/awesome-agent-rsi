@@ -25,8 +25,7 @@ import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-from common import (ROOT, format_readme_entry, get_logger, insert_entries_by_chapter,
-                    save_json)
+from common import ROOT, format_readme_entry, get_logger, save_json
 from state import StateStore
 import validate_readme
 
@@ -46,21 +45,33 @@ def build_proposal(store: StateStore, date: str | None = None) -> dict:
         staged.append({"id": it["id"], "chapter": ch, "line": line,
                        "title": it.get("title", ""), "url": it.get("url", "")})
 
-    readme = ROOT / "README.md"
-    original = readme.read_text(encoding="utf-8")
-    proposed, inserted = insert_entries_by_chapter(original, by_chapter)
+    # 提议版 = 现数据源 + 插入条目，双语渲染（不触碰真 README / 数据源）
+    import copy
+    from datetime import datetime as _dt
+    from render_readme import (load_sources, render, parse_staged_line,
+                               insert_entries_into_content)
+    content, meta, en_entries = load_sources()
+    proposed_content = copy.deepcopy(content)
+    by_chapter_entries: dict[str, list[dict]] = {}
+    for ch, lines in by_chapter.items():
+        for line in lines:
+            e = parse_staged_line(line)
+            if e is not None:
+                by_chapter_entries.setdefault(ch, []).append(e)
+    inserted = insert_entries_into_content(proposed_content, by_chapter_entries)
+    date_badge = _dt.now(timezone.utc).strftime("%Y--%m")
+    proposed = render("en", proposed_content, meta, en_entries, [], date_badge)
+    proposed_zh = render("zh", proposed_content, meta, en_entries, [], date_badge)
 
-    # 对提议版的确切字节做完整格式校验（临时目录，不触碰真 README）
-    errors: list[str] = []
-    with tempfile.TemporaryDirectory(prefix="rsi-promote-check-") as td:
-        tmp_readme = Path(td) / "README.md"
-        tmp_readme.write_text(proposed, encoding="utf-8")
-        errors = validate_readme.check_readme(tmp_readme)
+    # 对提议版的确切字节做完整格式校验（内存中，不触碰真 README）
+    errors: list[str] = validate_readme.check_text(proposed, "en")
+    errors += [f"zh: {e}" for e in validate_readme.check_text(proposed_zh, "zh")]
 
     valid = not errors and inserted > 0
     dest = BUILD / date
     dest.mkdir(parents=True, exist_ok=True)
     (dest / "README.proposed.md").write_text(proposed, encoding="utf-8")
+    (dest / "README.zh-CN.proposed.md").write_text(proposed_zh, encoding="utf-8")
 
     staged_lines = ["<!-- Staged entries (proposed, not yet merged) -->", ""]
     for ch, entries in sorted(by_chapter.items()):
@@ -110,7 +121,9 @@ def create_pr(proposal: dict) -> bool:
         subprocess.run(["git", "checkout", "-b", branch], check=True,
                        capture_output=True, text=True)
         shutil.copyfile(dest / "README.proposed.md", ROOT / "README.md")
-        subprocess.run(["git", "add", "README.md"], check=True, capture_output=True)
+        shutil.copyfile(dest / "README.zh-CN.proposed.md", ROOT / "README.zh-CN.md")
+        subprocess.run(["git", "add", "README.md", "README.zh-CN.md"], check=True,
+                       capture_output=True)
         subprocess.run(["git", "commit", "-m", proposal["title"]], check=True,
                        capture_output=True, text=True)
         subprocess.run(["git", "push", "-u", "origin", branch], check=True,

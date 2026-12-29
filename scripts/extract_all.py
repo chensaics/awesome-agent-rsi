@@ -4,12 +4,14 @@
 用法:
     python scripts/extract_all.py [--output data/gap-report.json] [--verbose]
 
-从以下来源提取:
+从全部 20 个参考仓库提取:
   - 结构化数据 (YAML/JSON): Picrew, adongwanai, Kunlun-Zhu, Junzhou-Chen, TaoJinkai
-  - BibTeX: zgcagi
-  - README.md: ThreeSR, pinkbubblebubble, lobehub, theseus-labs, Omni-Scientist, Persdre, fan1997, vicfei
+  - BibTeX: zgcagi (两个 .bib)
+  - README.md: ThreeSR, pinkbubblebubble, lobehub, theseus-labs, Omni-Scientist,
+    Persdre, fan1997, vicfei, RZRZ-Q, cocacola-lab, fendouai, MdMahadiHasan1,
+    Prism-Shadow, Valen-Team
 
-输出: JSON 报告，包含按来源分组的缺失条目列表。
+输出: JSON 报告，包含按来源分组的缺失条目列表（不截断）。
 """
 import json
 import re
@@ -180,51 +182,109 @@ def extract_json_entries(path: Path, id_keys=("paper_url", "paper"), url_keys=("
 
 
 def extract_readme_entries(path: Path, source_name: str) -> list[dict]:
-    """从 README.md 文件提取条目（支持多种格式）。"""
+    """从 README.md 文件提取条目（支持多种格式）。
+
+    支持: 子弹链接 / 🔹 链接 / 表格行 / 加粗标题+邻近链接 / HTML <a>。
+    过滤内部锚点、徽章图片与通用链接词（Paper/Code 等作为独立条目时）。
+    """
     entries = []
     try:
         text = path.read_text(encoding="utf-8")
     except Exception:
         return entries
 
-    # Pattern 1: - **[Name](URL)** ... (standard awesome list)
-    pattern1 = re.compile(r"^\s*[-*]\s*(?:\*\*)?\[([^\]]+)\]\(([^)]+)\)(?:\*\*)?\s*(.*)$", re.M)
+    badge_hosts = ("img.shields.io", "awesome.re", "githubusercontent.com")
+    generic_labels = {
+        "paper", "code", "github", "project", "list", "repo", "blog", "data",
+        "website", "site", "hf", "model", "models", "leaderboard", "survey",
+        "series", "original", "framework", "verified", "link", "pdf", "arxiv",
+        "report", "talk", "video", "slides", "demo", "homepage", "page",
+        "docs", "doc", "tutorial", "course", "issue", "issues", "pr",
+        "release", "releases", "download", "report", "bib", "citation",
+        "论文", "代码", "清单", "仓库", "项目", "博客", "数据", "榜单",
+        "综述", "系列", "初代", "框架", "链接", "原文", "报告", "演讲",
+        "视频", "幻灯片", "主页", "网站", "教程", "课程", "引用",
+    }
 
+    def bad_url(url: str) -> bool:
+        u = url.lower()
+        return (url.startswith("#") or any(h in u for h in badge_hosts)
+                or u.split("?")[0].endswith((".svg", ".png", ".jpg", ".jpeg", ".webp", ".gif")))
+
+    def generic(name: str) -> bool:
+        return name.lower().strip(" *`") in generic_labels
+
+    def make_entry(name: str, url: str, rest: str) -> dict:
+        arxiv_id = norm_arxiv(url) or norm_arxiv(rest)
+        gh_repo = norm_github(url) or norm_github(rest)
+        year_match = re.search(r"(?:20\d{2})", rest)
+        return {
+            "arxiv_id": arxiv_id,
+            "github_repo": gh_repo,
+            "title": name.strip()[:300],
+            "summary": rest[:300],
+            "section": source_name,
+            "year": year_match.group(0) if year_match else "",
+            "urls": [url],
+        }
+
+    link_re = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
+    lines = text.split("\n")
+
+    # Pattern 1: - **[Name](URL)** ... / - [Name](URL) ...（含表格外的子弹链接）
+    pattern1 = re.compile(r"^\s*[-*]\s*(?:\*\*)?\[([^\]]+)\]\(([^)]+)\)(?:\*\*)?\s*(.*)$")
     # Pattern 2: 🔹 [Name](URL) (ThreeSR format)
-    pattern2 = re.compile(r"^\s*🔹\s*\[([^\]]+)\]\(([^)]+)\)\s*$", re.M)
+    pattern2 = re.compile(r"^\s*🔹\s*\[([^\]]+)\]\(([^)]+)\)\s*$")
+    # Pattern 3: 加粗标题（无链接），链接在本行或后续 4 行内（cocacola-lab / theseus-labs）
+    pattern3 = re.compile(r"^\s*(?:[-*]|\d+\.)\s+\*\*([^*]+)\*\*")
 
-    # Pattern 3: - [Name](URL) - description (simple format)
-    pattern3 = re.compile(r"^\s*[-*]\s*\[([^\]]+)\]\(([^)]+)\)\s*[-—–]\s*(.*)$", re.M)
+    for i, line in enumerate(lines):
+        m = pattern1.match(line)
+        if m:
+            name, url, rest = m.group(1).strip(), m.group(2).strip(), m.group(3).strip()
+            if not bad_url(url) and not generic(name):
+                entries.append(make_entry(name, url, rest))
+            continue
+        m = pattern2.match(line)
+        if m:
+            name, url = m.group(1).strip(), m.group(2).strip()
+            if not bad_url(url):
+                entries.append(make_entry(name, url, ""))
+            continue
+        if line.lstrip().startswith("|"):
+            # 表格行：取第一个非徽章、非通用词的链接作为条目
+            for lm in link_re.finditer(line):
+                name, url = lm.group(1).strip(), lm.group(2).strip()
+                if not bad_url(url) and not generic(name):
+                    entries.append(make_entry(name, url, ""))
+                    break
+            continue
+        m = pattern3.match(line)
+        if m:
+            title = m.group(1).strip()
+            if "](" in title:
+                continue  # 标题本身是链接，已由 pattern1 处理
+            window = "\n".join(lines[i:i + 5])
+            best = None
+            for lm in link_re.finditer(window):
+                url = lm.group(2).strip()
+                if bad_url(url):
+                    continue
+                if norm_arxiv(url):
+                    best = url
+                    break
+                if best is None:
+                    best = url
+            if best:
+                entries.append(make_entry(title, best, ""))
 
     # Pattern 4: <a href="url">Name</a> (HTML format, lobehub)
-    pattern4 = re.compile(r'<a\s+href="([^"]+)"[^>]*>([^<]+)</a>', re.M)
-
-    for pattern in [pattern1, pattern2, pattern3]:
-        for m in pattern.finditer(text):
-            name = m.group(1).strip()
-            url = m.group(2).strip()
-            rest = m.group(3).strip() if m.lastindex and m.lastindex >= 3 else ""
-
-            arxiv_id = norm_arxiv(url) or norm_arxiv(rest)
-            gh_repo = norm_github(url) or norm_github(rest)
-
-            year_match = re.search(r"(?:20\d{2})", rest)
-            year_val = year_match.group(0) if year_match else ""
-
-            entries.append({
-                "arxiv_id": arxiv_id,
-                "github_repo": gh_repo,
-                "title": name[:300],
-                "summary": rest[:300],
-                "section": source_name,
-                "year": year_val,
-                "urls": [url],
-            })
-
-    # HTML format (lobehub) - extract arxiv and github links
+    pattern4 = re.compile(r'<a\s+href="([^"]+)"[^>]*>([^<]+)</a>')
     for m in pattern4.finditer(text):
         url = m.group(1).strip()
         name = m.group(2).strip()
+        if bad_url(url):
+            continue
         arxiv_id = norm_arxiv(url)
         gh_repo = norm_github(url)
         if arxiv_id or gh_repo:
@@ -238,7 +298,16 @@ def extract_readme_entries(path: Path, source_name: str) -> list[dict]:
                 "urls": [url],
             })
 
-    return entries
+    # 来源内按 (标题, URL) 去重（多模式可能重复命中）
+    seen = set()
+    uniq = []
+    for e in entries:
+        key = (e["title"].lower(), e["urls"][0] if e["urls"] else "")
+        if key in seen:
+            continue
+        seen.add(key)
+        uniq.append(e)
+    return uniq
 
 
 def extract_bib_entries(path: Path) -> list[dict]:
@@ -323,6 +392,11 @@ def extract_all() -> dict[str, list[dict]]:
         ("fan1997", REFS / "fan1997--awesome-infra-rsi/README.md"),
         ("vicfei", REFS / "vicfei--awesome-self-improving-coding-agents/README.md"),
         ("RZRZ-Q", REFS / "RZRZ-Q--awesome-rsi-resources/README.md"),
+        ("cocacola-lab", REFS / "cocacola-lab--awesome-embodied-rsi/README.md"),
+        ("fendouai", REFS / "fendouai--awesome-rsi-zh/README.md"),
+        ("MdMahadiHasan1", REFS / "MdMahadiHasan1--Awesome-Medical-Recursive-Self-Improvement/README.md"),
+        ("Prism-Shadow", REFS / "Prism-Shadow--awesome-rsi/README.md"),
+        ("Valen-Team", REFS / "Valen-Team--Awesome-RSI/README.md"),
     ]
     for name, p in readme_sources:
         if p.exists():
@@ -391,7 +465,7 @@ def cross_reference(sources: dict[str, list[dict]],
                 "section": e.get("section", ""),
                 "summary": e.get("summary", "")[:200],
             }
-            for e in missing_arxiv[:500]  # Limit to top 500
+            for e in missing_arxiv
         ],
         "missing_github_projects": [
             {
@@ -401,7 +475,7 @@ def cross_reference(sources: dict[str, list[dict]],
                 "year": e.get("year", ""),
                 "summary": e.get("summary", "")[:200],
             }
-            for e in missing_github[:200]
+            for e in missing_github
         ],
     }
 

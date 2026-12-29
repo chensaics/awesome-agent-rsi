@@ -240,16 +240,30 @@ def stage_publish(store: StateStore, apply: bool = False) -> dict:
 
     published = 0
     if apply:
-        from common import insert_entries_by_chapter
-        readme = ROOT / "README.md"
-        text = readme.read_text(encoding="utf-8")
-        text, published = insert_entries_by_chapter(text, by_chapter)
-        # 备份原 README
         import shutil
-        shutil.copy2(readme, ROOT / "data" / "README.backup.md")
-        readme.write_text(text, encoding="utf-8")
+        from common import load_json, save_json
+        from render_readme import (parse_staged_line, insert_entries_into_content,
+                                   render_all)
+        content_path = ROOT / "data" / "readme-content.json"
+        content = load_json(content_path)
+        valid_chapters = {c["title"] for c in content["chapters"]}
+        by_chapter_entries: dict[str, list[dict]] = {}
+        publish_ids: list[str] = []
         for s in staged:
-            store.transition(s["id"], "published", actor="pipeline:publish")
+            e = parse_staged_line(s["line"])
+            if e is None or s["chapter"] not in valid_chapters:
+                LOG.warning("publish skip (malformed line or unknown chapter): %s", s["id"])
+                continue
+            by_chapter_entries.setdefault(s["chapter"], []).append(e)
+            publish_ids.append(s["id"])
+        # 备份原 README 与数据源
+        shutil.copy2(ROOT / "README.md", ROOT / "data" / "README.backup.md")
+        shutil.copy2(content_path, ROOT / "data" / "readme-content.backup.json")
+        published = insert_entries_into_content(content, by_chapter_entries)
+        save_json(content, content_path)
+        render_all()  # 重渲染 README.md (EN) + README.zh-CN.md
+        for iid in publish_ids:
+            store.transition(iid, "published", actor="pipeline:publish")
 
     return {"stage": "publish", "approved": len(approved), "staged": len(staged),
             "published": published, "skipped_out_of_scope": len(skipped), "apply": apply}

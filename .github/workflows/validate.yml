@@ -19,6 +19,8 @@ jobs:
         run: pip install -r requirements.txt
       - name: Check README format
         run: python scripts/validate_readme.py
+      - name: Check READMEs match data source
+        run: python scripts/render_readme.py --check
       - name: Check for duplicates (near-dup = warn only)
         run: python scripts/dedup_check.py
       - name: Restore link cache

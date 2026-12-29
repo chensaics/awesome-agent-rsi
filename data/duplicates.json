@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T07:54:41.806104+00:00",
+  "generated_at": "2026-12-29T10:45:16.505798+00:00",
   "summary": {
-    "total_entries": 410,
-    "with_arxiv_id": 359,
-    "with_github_repo": 209,
-    "no_standard_id": 17,
+    "total_entries": 430,
+    "with_arxiv_id": 360,
+    "with_github_repo": 230,
+    "no_standard_id": 16,
     "exact_duplicates": 0,
     "near_duplicates": 0,
     "project_paper_pairs": 0
@@ -14,87 +14,82 @@
   "project_paper_pairs": [],
   "no_id_entries": [
     {
-      "line": 70,
-      "name": "名称",
-      "url": "主链接"
-    },
-    {
-      "line": 130,
+      "line": 131,
       "name": "The Economics of Recursive Self-Improvement",
       "url": "https://elasticity.institute/rsi-paper.pdf"
     },
     {
-      "line": 134,
-      "name": "The Singularity: A Philosophical Analysis",
-      "url": "https://consc.net/papers/singularity.pdf"
-    },
-    {
-      "line": 135,
+      "line": 139,
       "name": "Intelligence Explosion Microeconomics",
       "url": "https://intelligence.org/files/IEM.pdf"
     },
     {
-      "line": 138,
+      "line": 140,
+      "name": "The Singularity: A Philosophical Analysis",
+      "url": "https://consc.net/papers/singularity.pdf"
+    },
+    {
+      "line": 143,
       "name": "Evolutionary Principles in Self-Referential Learning（1987 毕业论文）",
       "url": "https://people.idsia.ch/~juergen/diploma1987ocr.pdf"
     },
     {
-      "line": 139,
+      "line": 144,
       "name": "Speculations Concerning the First Ultraintelligent Machine",
       "url": "https://www.sciencedirect.com/science/article/pii/S0065245808604180"
     },
     {
-      "line": 310,
+      "line": 337,
       "name": "Richelieu: Self-Evolving LLM-Based Agents for AI Diplomacy",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/df2d62b96a4003203450cf89cd338bb7-Abstract-Conference.html"
     },
     {
-      "line": 517,
+      "line": 570,
       "name": "Self-Improving Vision-Language-Action Models with Data Generation via Residual RL",
       "url": "https://iclr.cc/virtual/2026/poster/10008318"
     },
     {
-      "line": 598,
+      "line": 665,
       "name": "OpenAI AI Self-Improvement Evaluations",
       "url": "https://deploymentsafety.openai.com/gpt-5-6"
     },
     {
-      "line": 599,
+      "line": 666,
       "name": "Google DeepMind Frontier Safety Framework: ML R&D",
       "url": "https://deepmind.google/blog/strengthening-our-frontier-safety-framework/"
     },
     {
-      "line": 600,
+      "line": 667,
       "name": "Anthropic Autonomous AI R&D Evaluations",
       "url": "https://www.anthropic.com/transparency/model-report"
     },
     {
-      "line": 607,
+      "line": 675,
       "name": "TaskTrove",
       "url": "https://huggingface.co/datasets/open-thoughts/TaskTrove"
     },
     {
-      "line": 634,
-      "name": "Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models",
-      "url": "https://www.anthropic.com/research/reward-tampering"
-    },
-    {
-      "line": 635,
+      "line": 707,
       "name": "From Shortcuts to Sabotage: Natural Emergent Misalignment from Reward Hacking",
       "url": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking"
     },
     {
-      "line": 636,
+      "line": 708,
       "name": "METR: Recent Reward Hacking in Frontier Models",
       "url": "https://metr.org/blog/2025-06-05-recent-reward-hacking"
     },
     {
-      "line": 652,
+      "line": 709,
+      "name": "Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models",
+      "url": "https://www.anthropic.com/research/reward-tampering"
+    },
+    {
+      "line": 727,
       "name": "Safely Interruptible Agents",
       "url": "https://auai.org/~w-auai/uai2016/proceedings/papers/68.pdf"
     },
     {
-      "line": 708,
+      "line": 791,
       "name": "HAL: Holistic Agent Leaderboard",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a0928f924a344aaebbb7f6cd8d56e34c-Paper-Conference.pdf"
     }
