@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T10:44:15.708355+00:00",
+  "generated_at": "2026-12-31T12:34:03.281385+00:00",
   "summary": {
-    "total_unique_arxiv": 2425,
-    "total_unique_github": 349,
-    "total_no_id": 693,
+    "total_unique_arxiv": 2091,
+    "total_unique_github": 358,
+    "total_no_id": 717,
     "existing_in_readme_arxiv": 362,
     "existing_in_readme_github": 227,
-    "missing_arxiv": 2080,
-    "missing_github": 236
+    "missing_arxiv": 1748,
+    "missing_github": 245
   },
   "missing_arxiv_papers": [
     {
@@ -4403,6 +4403,38 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2604.14475",
+      "title": "Evo-MedAgent: Beyond One-Shot Diagnosis with Agents That Remember, Reflect, and Improve",
+      "source": "MdMahadiHasan1",
+      "year": "",
+      "section": "MdMahadiHasan1",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2601.22964",
+      "title": "EvoClinician: A Self-Evolving Agent for Multi-Turn Medical Diagnosis via Test-Time Evolutionary Learning",
+      "source": "MdMahadiHasan1",
+      "year": "",
+      "section": "MdMahadiHasan1",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2603.05860",
+      "title": "Evolving Medical Imaging Agents via Experience-Driven Self-Skill Discovery (MACRO)",
+      "source": "MdMahadiHasan1",
+      "year": "",
+      "section": "MdMahadiHasan1",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.09365",
+      "title": "Experience Makes Skillful: Enabling Generalizable Medical Agent Reasoning via Self-Evolving Skill Memory",
+      "source": "MdMahadiHasan1",
+      "year": "",
+      "section": "MdMahadiHasan1",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2509.15279",
       "title": "Fleming-R1: Toward Expert-Level Medical Reasoning via Reinforcement Learning",
       "source": "MdMahadiHasan1",
@@ -4507,6 +4539,14 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2601.08192",
+      "title": "Route, Retrieve, Reflect, Repair: Self-Improving Agentic Framework for Visual Detection and Linguistic Reasoning in Medical Imaging",
+      "source": "MdMahadiHasan1",
+      "year": "",
+      "section": "MdMahadiHasan1",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2612.02356",
       "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
       "source": "MdMahadiHasan1",
@@ -4577,6 +4617,14 @@
       "year": "",
       "section": "Omni-Scientist",
       "summary": ". ![arXiv](https://img.shields.io/badge/arXiv-2604.05142-B31B1B?style=flat-square)"
+    },
+    {
+      "arxiv_id": "2606.26173",
+      "title": "AlgoEvolve",
+      "source": "Omni-Scientist",
+      "year": "",
+      "section": "Omni-Scientist",
+      "summary": ", \"LLM-driven Meta-evolution of Algorithmic Trading Programs\". ![arXiv](https://img.shields.io/badge/arXiv-2606.26173-B31B1B?style=flat-square)"
     },
     {
       "arxiv_id": "2303.09478",
@@ -4763,6 +4811,14 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2610.39508",
+      "title": "Compile Away Uncertainty: Self-Evolving Agent Skills via Programmatic Compilation",
+      "source": "Prism-Shadow",
+      "year": "",
+      "section": "Prism-Shadow",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2403.03186",
       "title": "Cradle: Empowering Foundation Agents Towards General Computer Control",
       "source": "Prism-Shadow",
@@ -4859,6 +4915,14 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2611.03868",
+      "title": "EvoGroup: A Self-Evolving Harness for Group Agents in Shared Contexts",
+      "source": "Prism-Shadow",
+      "year": "",
+      "section": "Prism-Shadow",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2611.06444",
       "title": "EvoGuard: Mitigating Degradation in Online Skill Evolution",
       "source": "Prism-Shadow",
@@ -4901,6 +4965,14 @@
     {
       "arxiv_id": "2611.00463",
       "title": "Exo: An Architecture for Self-Improving Systems at Runtime",
+      "source": "Prism-Shadow",
+      "year": "",
+      "section": "Prism-Shadow",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2605.30712",
+      "title": "ExpGraph: Model-Agnostic Experience Learning with Graph-Structured Memory for LLM Agents",
       "source": "Prism-Shadow",
       "year": "",
       "section": "Prism-Shadow",
@@ -4955,6 +5027,14 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2610.15150",
+      "title": "Harmony Harness: Multi-Objective Self-Evolution of Agent Harnesses",
+      "source": "Prism-Shadow",
+      "year": "",
+      "section": "Prism-Shadow",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2612.19018",
       "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
       "source": "Prism-Shadow",
@@ -4973,6 +5053,14 @@
     {
       "arxiv_id": "2608.16114",
       "title": "HyperSkill: Self-Evolving LLM Agents via Hypergraph-Structured Skill Memory",
+      "source": "Prism-Shadow",
+      "year": "",
+      "section": "Prism-Shadow",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.31191",
+      "title": "ISM: Self-Improving Strategy Memory for Continual Mathematical Reasoning",
       "source": "Prism-Shadow",
       "year": "",
       "section": "Prism-Shadow",
@@ -5083,6 +5171,14 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2611.14019",
+      "title": "Program-Aided Patchable Skill Evolution",
+      "source": "Prism-Shadow",
+      "year": "",
+      "section": "Prism-Shadow",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2603.21877",
       "title": "P²O: Joint Policy and Prompt Optimization",
       "source": "Prism-Shadow",
@@ -5147,8 +5243,24 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2612.44407",
+      "title": "SEAMS: Harness Self-Evolution with Adaptive Modification Scope",
+      "source": "Prism-Shadow",
+      "year": "",
+      "section": "Prism-Shadow",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2609.29803",
       "title": "SEEK: Skill-Routed Evaluation with Evolvable Knowledge for Industrial Search",
+      "source": "Prism-Shadow",
+      "year": "",
+      "section": "Prism-Shadow",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2610.24630",
+      "title": "Selm: Self-Evolving Library Management for Multi-Skill Agent Optimization",
       "source": "Prism-Shadow",
       "year": "",
       "section": "Prism-Shadow",
@@ -5229,6 +5341,30 @@
     {
       "arxiv_id": "2609.30674",
       "title": "SkillRefine: Cross-Source Skill Induction and Execution Validation for LLM Agents in Refinery Planning Software",
+      "source": "Prism-Shadow",
+      "year": "",
+      "section": "Prism-Shadow",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.01139",
+      "title": "SkillRevise: Improving LLM-Authored Agent Skills via Trace-Conditioned Skill Revision",
+      "source": "Prism-Shadow",
+      "year": "",
+      "section": "Prism-Shadow",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2606.01314",
+      "title": "SkillSmith: Co-Evolving Skills and Tools for Self-Improving Agent Systems",
+      "source": "Prism-Shadow",
+      "year": "",
+      "section": "Prism-Shadow",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2610.35434",
+      "title": "Skill∞: Recursive Self-Improvement for Agent Skill Optimization",
       "source": "Prism-Shadow",
       "year": "",
       "section": "Prism-Shadow",
@@ -5381,14 +5517,6 @@
     {
       "arxiv_id": "2611.18006",
       "title": "RecurIR",
-      "source": "RZRZ-Q",
-      "year": "",
-      "section": "RZRZ-Q",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.18856",
-      "title": "SIM · Self-Improvement Memory",
       "source": "RZRZ-Q",
       "year": "",
       "section": "RZRZ-Q",
@@ -7755,8 +7883,24 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2612.32959",
+      "title": "Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review",
+      "source": "ThreeSR",
+      "year": "",
+      "section": "ThreeSR",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2502.12018",
       "title": "Atom of Thoughts for Markov LLM Test-Time Scaling",
+      "source": "ThreeSR",
+      "year": "",
+      "section": "ThreeSR",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2609.35530",
+      "title": "AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation",
       "source": "ThreeSR",
       "year": "",
       "section": "ThreeSR",
@@ -8083,6 +8227,14 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2611.22299",
+      "title": "Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses",
+      "source": "ThreeSR",
+      "year": "",
+      "section": "ThreeSR",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2504.10337",
       "title": "Heimdall: test-time scaling on the generative verification",
       "source": "ThreeSR",
@@ -8101,6 +8253,14 @@
     {
       "arxiv_id": "2410.16198",
       "title": "Improve Vision Language Model Chain-of-thought Reasoning",
+      "source": "ThreeSR",
+      "year": "",
+      "section": "ThreeSR",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2612.27445",
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
       "source": "ThreeSR",
       "year": "",
       "section": "ThreeSR",
@@ -8315,6 +8475,14 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2611.07211",
+      "title": "Not All Loops Cost the Same: Phase-Dependent Depth for Serving Looped Transformers",
+      "source": "ThreeSR",
+      "year": "",
+      "section": "ThreeSR",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2501.06458",
       "title": "O1 Replication Journey -- Part 3: Inference-time Scaling for Medical Reasoning",
       "source": "ThreeSR",
@@ -8421,6 +8589,14 @@
     {
       "arxiv_id": "2305.14992",
       "title": "Reasoning with Language Model is Planning with World Model",
+      "source": "ThreeSR",
+      "year": "",
+      "section": "ThreeSR",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2609.14260",
+      "title": "Recursive Self-Improvement LLM Agents for Inverter Dynamic Model Identification",
       "source": "ThreeSR",
       "year": "",
       "section": "ThreeSR",
@@ -8619,6 +8795,14 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2611.31117",
+      "title": "Self-Upgrading Embodied Agents",
+      "source": "ThreeSR",
+      "year": "",
+      "section": "ThreeSR",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2605.27030",
       "title": "Share More, Search Less: Collaborative Parallel Thinking for Efficient Test-Time Scaling",
       "source": "ThreeSR",
@@ -8709,6 +8893,14 @@
     {
       "arxiv_id": "2505.23621",
       "title": "Table-R1: Inference-Time Scaling for Table Reasoning",
+      "source": "ThreeSR",
+      "year": "",
+      "section": "ThreeSR",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2609.02987",
+      "title": "Tail-Likelihood Reinforcement Learning",
       "source": "ThreeSR",
       "year": "",
       "section": "ThreeSR",
@@ -9731,6 +9923,14 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2605.10332",
+      "title": "EmbodiSkill: Skill-Aware Reflection for Self-Evolving Embodied Agents",
+      "source": "cocacola-lab",
+      "year": "",
+      "section": "cocacola-lab",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2609.13082",
       "title": "Embodied-BenchForge: A Closed-Loop Agentic Workflow for Embodied Benchmark Construction",
       "source": "cocacola-lab",
@@ -9955,6 +10155,14 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2606.21406",
+      "title": "Robot Self-Improvement via Human-Video Dynamics Models",
+      "source": "cocacola-lab",
+      "year": "",
+      "section": "cocacola-lab",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2610.34649",
       "title": "RobotAgentBench: Towards Open-world Robot Autonomy",
       "source": "cocacola-lab",
@@ -10123,14 +10331,6 @@
       "summary": "— GPU idle time can originate in another process. On-demand tracing exposed a wait for remote KV creation that could overlap model execution. The resulting fix improved short-context prefill throughpu"
     },
     {
-      "arxiv_id": "2611.11558",
-      "title": "InfraRSI",
-      "source": "fan1997",
-      "year": "",
-      "section": "fan1997",
-      "summary": "— Training introduces a coupled memory and performance constraint. An out-of-memory trial can be revisited after another patch frees memory. The paper reports a 1.83× geometric-mean training speedup a"
-    },
-    {
       "arxiv_id": "2609.35110",
       "title": "Sol-H3",
       "source": "fan1997",
@@ -10147,6 +10347,22 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2502.02534",
+      "title": "Adaptive Self-Improvement for ML Library Development",
+      "source": "fendouai",
+      "year": "2025",
+      "section": "fendouai",
+      "summary": "- 让智能体系统针对 ML 库开发这类长程任务，自我改进其程序生成与验证策略。 (arXiv 2025) `持久改进`"
+    },
+    {
+      "arxiv_id": "2512.23760",
+      "title": "Audited Skill-Graph Self-Improvement for Agentic LLMs via Verifiable Rewards, Experience Synthesis, and Continual Memory (ASG-SI)",
+      "source": "fendouai",
+      "year": "2025",
+      "section": "fendouai",
+      "summary": "- 用可验证奖励构建可审计的技能图，并通过经验合成与持续记忆驱动智能体自我改进。 (arXiv 2025) `持久改进`"
+    },
+    {
       "arxiv_id": "2607.03935",
       "title": "HASE: Harness-Aware Self-Evolving",
       "source": "fendouai",
@@ -10161,6 +10377,14 @@
       "year": "2026",
       "section": "fendouai",
       "summary": "- 知乎对 HyperAgents（DGM-H）的通俗解读。 (知乎 2026)"
+    },
+    {
+      "arxiv_id": "2606.07367",
+      "title": "Self-evolving LLM Agents with in-distribution Optimization (Q-Evolve)",
+      "source": "fendouai",
+      "year": "2026",
+      "section": "fendouai",
+      "summary": "- 在共享的同分布学习回路中协同进化过程奖励与策略：由加权 IQL 评论家给出步级优势作为过程奖励，再以行为近端策略优化迭代改进。 (ICML 2026) `持久改进`"
     },
     {
       "arxiv_id": "news/2265006",
@@ -10227,12 +10451,20 @@
       "summary": "- Uses paired chats to measure persistent sycophancy, finding that follow-up answers rely on the user's claim in 68.1% of cases when the agent saved it and 35.6% when it did not. (arXiv 2026)"
     },
     {
-      "arxiv_id": "2609.35530",
-      "title": "AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation",
+      "arxiv_id": "2612.11567",
+      "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
       "source": "lobehub",
       "year": "2026",
       "section": "lobehub",
-      "summary": "- AutoRef iteratively optimizes the agent harness around frozen image generators for multi-reference generation tasks, including prompting, diverse drafting, failure diagnosis, revision, and selection"
+      "summary": "- Shows how a numerically incorrect training change can survive a loss-based replay check and how independent operator tests can reject it before subsequent rounds inherit it. (arXiv 2026)"
+    },
+    {
+      "arxiv_id": "2612.26709",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Uses failures in generated worlds to choose new practice tasks and refine scene-specific video renderers, with [examples](https://auraworld-project.github.io/) and four released adapters. (arXiv 202"
     },
     {
       "arxiv_id": "2608.17906",
@@ -10243,12 +10475,36 @@
       "summary": "- Connects grounded idea generation with coordinated execution agents that implement, diagnose, and independently review experiments before accepting research conclusions. (arXiv 2026)"
     },
     {
+      "arxiv_id": "2609.18123",
+      "title": "AutoTuneBench: Trustworthy Measurement for Agent Auto-Tuning of LLM Serving Engines",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Audits agent-proposed optimizations against fixed references and quarantines anomalous speedups, with [public trial records](https://github.com/li-ch/autotunebench/tree/v1.0.0) and API access requir"
+    },
+    {
+      "arxiv_id": "2612.32598",
+      "title": "Benchmarking Frontier Models as Post-Training Researchers",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Compares estimates of post-training gains with independent grading across four hosted research tasks, including runs where the estimated improvements exceed the measured gains. (arXiv 2026)"
+    },
+    {
       "arxiv_id": "2611.03219",
       "title": "Can Coding Agents Sustain Continual Evolution without Forgetting?",
       "source": "lobehub",
       "year": "2026",
       "section": "lobehub",
       "summary": "- Measures whether coding-agent harnesses retain source-task performance after further evolution on a different dataset and finds substantial forgetting in some task orders. (arXiv 2026)"
+    },
+    {
+      "arxiv_id": "2612.40618",
+      "title": "Can a Discovery Improve the Next Improver?",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Finds that two teaching rules pass the same 44 of 48 synthetic trials while the full rule beats the restricted rule on final student scores in only 23 trials. (arXiv 2026)"
     },
     {
       "arxiv_id": "2505.15734",
@@ -10275,6 +10531,14 @@
       "summary": "- Evolves executable agent memory programs from minimal seeds and tests whether their retrieval and evidence-composition routines transfer across memory systems. (arXiv 2026)"
     },
     {
+      "arxiv_id": "2609.0913",
+      "title": "Diving into Reliable Self-Evolving Agents: A Survey",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Distinguishes changes to an agent, its improver, and its evaluation criteria, and describes what independent evidence each change requires. (Preprints.org preprint 2026)"
+    },
+    {
       "arxiv_id": "2611.23219",
       "title": "Do LLM Agents Still Need to Be Told How to Self-Improve?",
       "source": "lobehub",
@@ -10289,6 +10553,22 @@
       "year": "2023",
       "section": "lobehub",
       "summary": "- Evaluates model self-knowledge by testing recognition of unanswerable and unknowable questions. (Findings of ACL 2023)"
+    },
+    {
+      "arxiv_id": "2612.35514",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Shows in [motion replays](https://simon-agentic-humanoid.github.io/) how a fixed-weight coding agent revises humanoid motion programs after physical failures and retains useful skills. (arXiv 2026)"
+    },
+    {
+      "arxiv_id": "2611.37129",
+      "title": "EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Retests agent-developed optimizations on new inference engines and reports 51.2% higher Qwen3-4B throughput at 16 concurrent requests on SM100, with [recipes](https://github.com/infinigence/EvoInf-E"
     },
     {
       "arxiv_id": "com/3906418",
@@ -10363,6 +10643,14 @@
       "summary": "- Revises OpenFOAM skills and tools from simulation traces, with 33 evaluation tasks offered as substitutes for the 36 unreleased tasks used to evolve the original harness. (arXiv 2026)"
     },
     {
+      "arxiv_id": "2611.04998",
+      "title": "ForgeKernel: Self-Evolving Kernels Catching and Surpassing Experts and Agents",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Reuses verified hardware knowledge and makes each accepted kernel the next reference, reporting successive gains of 9.9% and 4.2% over the preceding version of an [H100 grouped-query attention kerne"
+    },
+    {
       "arxiv_id": "2604.15097",
       "title": "From Procedural Skills to Strategy Genes: Towards Experience-Driven Test-Time Evolution",
       "source": "lobehub",
@@ -10377,6 +10665,14 @@
       "year": "2026",
       "section": "lobehub",
       "summary": "- Uses validation feedback to revise training experiments and tests the selected checkpoints on held-out data across 14 runs totaling 3,224 GPU-hours. (arXiv 2026)"
+    },
+    {
+      "arxiv_id": "2612.23314",
+      "title": "Global Geometry Hides Local Conflict: Coordinate-Level Control of Preference Drift Under Continual Learning",
+      "source": "lobehub",
+      "year": "2027",
+      "section": "lobehub",
+      "summary": "- Filtering LoRA updates by coordinate improves Qwen3-8B’s ranking of held-out response pairs after six training phases, but independent ratings of its generated answers show no consistent gain. (AAAI"
     },
     {
       "arxiv_id": "2512.02472",
@@ -10411,6 +10707,14 @@
       "summary": "- Finds that repeated feedback-free rewrites erode expert-written skills, with lower SkillsBench pass rates for all six tested models after 30 rounds. (arXiv 2026)"
     },
     {
+      "arxiv_id": "2612.05885",
+      "title": "HyperInfraRSI: Evidence-Guided Optimization of Distributed Model Training",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Turns distributed training failures into reusable checks and compares two frozen versions on eight decisions, including cases newly covered by the later checks. (arXiv 2026)"
+    },
+    {
       "arxiv_id": "workshop/1000079",
       "title": "ICLR 2026 Workshop on AI with Recursive Self-Improvement",
       "source": "lobehub",
@@ -10419,12 +10723,36 @@
       "summary": "- Official video archive for invited talks, contributed work, and panels focused specifically on RSI. (2026)"
     },
     {
+      "arxiv_id": "2611.11558",
+      "title": "InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Reuses [measurements from other GPUs](https://github.com/TokenRhythm/InfraRSI/tree/main/infrarsi/experience/seed) to optimize training, reporting a 1.82× speedup over baseline versus 1.70× from a co"
+    },
+    {
       "arxiv_id": "2612.07857",
       "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
       "source": "lobehub",
       "year": "2026",
       "section": "lobehub",
       "summary": "- Measures how notes and procedures that a self-evolving agent learns under one authorization context raise policy-denied disclosures in other contexts over six generations, and confines them by bindi"
+    },
+    {
+      "arxiv_id": "2612.15369",
+      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Tracks four generations of discussion-trained agents across two lineages and finds that information sharing improves while reasoning conditional on available facts remains stable on HiddenBench. (ar"
+    },
+    {
+      "arxiv_id": "2602.02369",
+      "title": "Live-Evo: Online Evolution of Agentic Memory from Continuous Feedback",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Walks through a [forecasting example](https://ag2ai.github.io/live-evo-page/#demo) in which observed outcomes update both stored experience and the guidance used to retrieve it. (arXiv 2026)"
     },
     {
       "arxiv_id": "2607.08964",
@@ -10451,6 +10779,14 @@
       "summary": "- Rewards intermediate reasoning steps for predicting the next token relative to a moving average of the model’s own weights, with trained checkpoints unavailable for independent evaluation. (NeurIPS "
     },
     {
+      "arxiv_id": "2612.32088",
+      "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Compares repeated and single evaluations of memories extracted from multimodal reasoning failures, finding that higher validation accuracy can coincide with worse test accuracy. (arXiv 2026)"
+    },
+    {
       "arxiv_id": "2509.24002",
       "title": "MCPMark",
       "source": "lobehub",
@@ -10475,12 +10811,12 @@
       "summary": "- Evaluates agents on 29 model development tasks and a five-stage training sequence that passes checkpoints and notes between sessions on eight GPUs. (arXiv 2026)"
     },
     {
-      "arxiv_id": "2612.25663",
-      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "arxiv_id": "2612.07676",
+      "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
       "source": "lobehub",
       "year": "2026",
       "section": "lobehub",
-      "summary": "- Uses past evaluations to guide multi-objective harness edits under matched search-token budgets and tests transfer between two coding benchmarks without further search. (arXiv 2026)"
+      "summary": "- Follows math policies trained over successive generations with binary answer checks and releases 97 adapters, with some inputs needed for exact training replay available only separately. (arXiv 2026"
     },
     {
       "arxiv_id": "2612.21080",
@@ -10531,6 +10867,14 @@
       "summary": "- Formalizes search for collections that are simultaneously diverse and high-performing within their niches. (Frontiers in Robotics and AI 2016)"
     },
     {
+      "arxiv_id": "2612.31742",
+      "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Jointly updates a task proposer, solver and judge, checking the judge against the official ALFWorld engine in a paper whose training code is pending release. (arXiv 2026)"
+    },
+    {
       "arxiv_id": "2612.22670",
       "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
       "source": "lobehub",
@@ -10545,6 +10889,14 @@
       "year": "2026",
       "section": "lobehub",
       "summary": "- Tests whether agents revise stale skills and improvement instructions after unannounced platform changes by comparing changed and unchanged environments from a shared checkpoint. (arXiv 2026)"
+    },
+    {
+      "arxiv_id": "2612.40527",
+      "title": "RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Evolves cluster scheduling policies in a CPU simulator and switches them live without restarts, reporting 1.11–4.64× the strongest baseline throughput under heavy load and up to 1.91× ThunderAgent’s"
     },
     {
       "arxiv_id": "2612.10785",
@@ -10563,6 +10915,38 @@
       "summary": "- Coordinates curriculum, actor, and verifier agents to explore an unfamiliar environment and freezes reusable causal knowledge in memory, improving open-source models on OSWorld-v2 and Agent's Last E"
     },
     {
+      "arxiv_id": "2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Tests five rounds of harness revision by seven fixed-weight models, finding overall gains on 50 held-out tasks for all seven but gains in only 16 of 28 individual model–domain runs. (arXiv 2026)"
+    },
+    {
+      "arxiv_id": "2609.39045",
+      "title": "RSIGame: Autonomous Agentic Game Development with Recursive Self-improvement",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Retains game revisions after independent replay checks and provides [playable before-and-after builds](https://huggingface.co/spaces/RSIGame/rsigame-page), with occasional high-level guidance from h"
+    },
+    {
+      "arxiv_id": "2612.05815",
+      "title": "RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Lets agents modify a running inference engine and reports 19.0–31.8% higher output throughput than prefix-cached DeepInfer on held-out 256K AgentX traces, with no public links to the evaluated check"
+    },
+    {
+      "arxiv_id": "2612.37516",
+      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Tests frozen robot agents on six changes after practice in simulation and shows that accounting for completion time reverses the top two harnesses on GPT-6.3 Astra. (arXiv 2026)"
+    },
+    {
       "arxiv_id": "2601.11100",
       "title": "ReCreate: Reasoning and Creating Domain Agents Driven by Experience",
       "source": "lobehub",
@@ -10579,6 +10963,14 @@
       "summary": "- Mitigates performance collapse in iterative agent self-distillation by learning selectively from deployment experience and preserving the student's ability to supervise the next cycle. (arXiv 2026)"
     },
     {
+      "arxiv_id": "2612.27214",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Measures how agents trade off safety and capability when choosing hypothetical successor systems, with public prompts and summary results for the preference experiments. (arXiv 2026)"
+    },
+    {
       "arxiv_id": "2608.24231",
       "title": "RecurSE: Bounded Recursive Self-Evaluation for LLM Rubric Judges",
       "source": "lobehub",
@@ -10593,6 +10985,14 @@
       "year": "2026",
       "section": "lobehub",
       "summary": "- Distills the model’s final-loop predictions into an intermediate loop on student-generated rollouts, refreshing the teacher after each shared-weight update, with trained checkpoints pending release."
+    },
+    {
+      "arxiv_id": "2612.31822",
+      "title": "Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement",
+      "source": "lobehub",
+      "year": "2027",
+      "section": "lobehub",
+      "summary": "- Tests how reusing a model’s predictions for both target updates and sample selection can amplify errors across repeated visits to a shifted distribution. (accepted at ICLR 2027)"
     },
     {
       "arxiv_id": "2612.06775",
@@ -10624,7 +11024,7 @@
       "source": "lobehub",
       "year": "2026",
       "section": "lobehub",
-      "summary": "- Revises multi-agent post-training workflows using experience from earlier runs and provides four public recipes with simulated performance checks that cannot measure hardware throughput. (arXiv 2026"
+      "summary": "- Revises multi-agent post-training workflows using experience from earlier runs and provides [four public recipes](https://github.com/redai-studio/RedRSI-RL/tree/main/recipes) with simulated performa"
     },
     {
       "arxiv_id": "2612.18163",
@@ -10643,12 +11043,12 @@
       "summary": "- Characterizes incentives to corrupt reward processes and gives design principles that remove them. (Synthese 2021)"
     },
     {
-      "arxiv_id": "2612.25282",
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "arxiv_id": "2612.35479",
+      "title": "R³ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
       "source": "lobehub",
       "year": "2026",
       "section": "lobehub",
-      "summary": "- Tests proposed rules on later tasks and removes rules that stop helping, with public ServeLearnBench data and a separate evaluation on private industrial records. (arXiv 2026)"
+      "summary": "- Tests whether an evolved proposer starting from the same editor weights produces a better weight editor for a math solver, with mixed results across two development tasks. (arXiv 2026)"
     },
     {
       "arxiv_id": "2610.04646",
@@ -10681,6 +11081,14 @@
       "year": "2026",
       "section": "lobehub",
       "summary": "- Distills teacher-student trajectory contrasts into reusable skills validated by frozen-student reruns, and uses a trace-linked consolidation agent to mitigate case-specific, skill-bloat, and destruc"
+    },
+    {
+      "arxiv_id": "2612.37318",
+      "title": "Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Turns corrections into reusable cases and revised skills, with a scripted example of how a failed attempt changes the prompt for the next task. (arXiv 2026)"
     },
     {
       "arxiv_id": "2407.06946",
@@ -10723,6 +11131,22 @@
       "summary": "- Alternates a single policy between solving tasks and curating a persistent, evolving skill document that later tasks inherit. (arXiv 2026)"
     },
     {
+      "arxiv_id": "2611.02501",
+      "title": "SpecPilot: Autonomous Algorithm Discovery and Systems Optimization for Speculative Decoding",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Reuses verified engine patches across rounds and reports 2.13× the stock decoding rate for single-request Qwen3.8-27B with DFlash2 on H100, though the [release](https://github.com/StargazerX0/SpecPi"
+    },
+    {
+      "arxiv_id": "2610.07625",
+      "title": "Stateless Language Agents: Scaling Long-Horizon Automated Research",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Uses retained code and scores to assign experiments to fresh agent sessions, with most configurations tested once using proprietary models. (arXiv 2026)"
+    },
+    {
       "arxiv_id": "2601.12310",
       "title": "Survival is the Only Reward: Sustainable Self-Training Through Environment-Mediated Selection",
       "source": "lobehub",
@@ -10745,6 +11169,14 @@
       "year": "2026",
       "section": "lobehub",
       "summary": "- Trains MetaEvolve's reflection and feedback-driven refinement skills before applying inference-time evolutionary search to open-ended optimization. (arXiv 2026)"
+    },
+    {
+      "arxiv_id": "2612.35155",
+      "title": "The Winner's Curse in Recursive Self-Improvement",
+      "source": "lobehub",
+      "year": "2026",
+      "section": "lobehub",
+      "summary": "- Tests a rule that selects edits on each half of a validation batch and checks them on the other half, reporting a mean gain of 4.83 percentage points over a single split across 48 paired runs with e"
     },
     {
       "arxiv_id": "2505.20718",
@@ -11011,6 +11443,14 @@
       "summary": "(2026) - Manually audits numerical claims and releases a provenance-first deterministic checker that distinguishes traceable values from numbers attributed to the wrong experiment, metric, or run. [!["
     },
     {
+      "arxiv_id": "2612.41292",
+      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "section": "pinkbubblebubble",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2611.29807",
       "title": "Blind to What They Can Fix: A Detection Gap in Self-Improving Agents",
       "source": "pinkbubblebubble",
@@ -11021,6 +11461,14 @@
     {
       "arxiv_id": "2612.21750",
       "title": "CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "section": "pinkbubblebubble",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2612.35114",
+      "title": "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents",
       "source": "pinkbubblebubble",
       "year": "",
       "section": "pinkbubblebubble",
@@ -11117,6 +11565,14 @@
     {
       "arxiv_id": "2611.30671",
       "title": "DriveDreamer-RSI: Recursive Self-Improvement of Driving Perception and Agentic Data Generation",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "section": "pinkbubblebubble",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2612.30014",
+      "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
       "source": "pinkbubblebubble",
       "year": "",
       "section": "pinkbubblebubble",
@@ -11363,14 +11819,6 @@
       "summary": "(2026) - Separately measures legitimate utility and attack effects across 23 coding-agent tasks, nine security mechanisms, and six harnesses. [![Code][code-badge]](https://github.com/TsingPig/HarnessS"
     },
     {
-      "arxiv_id": "2611.22299",
-      "title": "Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses",
-      "source": "pinkbubblebubble",
-      "year": "2026",
-      "section": "pinkbubblebubble",
-      "summary": "(2026) - Maps editable context, control, action, and verification components onto a diagnose–patch–validate–deploy loop, then tests modular gated evolution against prompt reflection and full-harness r"
-    },
-    {
       "arxiv_id": "2610.16078",
       "title": "Heterogeneous Agentic Coevolution (HACE)",
       "source": "pinkbubblebubble",
@@ -11437,6 +11885,14 @@
     {
       "arxiv_id": "2610.27417",
       "title": "KPHarness: Co-Evolving Knowledge and Probing for Long-Horizon Gaming Harnesses",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "section": "pinkbubblebubble",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2612.36154",
+      "title": "LEAH: Jointly Training LLM Agents to Act and Revise Their Harness",
       "source": "pinkbubblebubble",
       "year": "",
       "section": "pinkbubblebubble",
@@ -11523,6 +11979,14 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2612.30834",
+      "title": "ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "section": "pinkbubblebubble",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2610.38392",
       "title": "Masked Erosion",
       "source": "pinkbubblebubble",
@@ -11557,6 +12021,22 @@
     {
       "arxiv_id": "2610.39714",
       "title": "MoLRSI: A Recursive Self-Improving AI Agent for Molecular Discovery",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "section": "pinkbubblebubble",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2612.39353",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "section": "pinkbubblebubble",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2612.25663",
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
       "source": "pinkbubblebubble",
       "year": "",
       "section": "pinkbubblebubble",
@@ -11667,6 +12147,14 @@
       "summary": "(2026) - Provides 210 executable research environments across 18 fields and three successive attempts that inherit code and notes, enabling controlled measurement of iterative research improvement."
     },
     {
+      "arxiv_id": "2612.41368",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "section": "pinkbubblebubble",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2611.14949",
       "title": "RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving",
       "source": "pinkbubblebubble",
@@ -11773,6 +12261,14 @@
     {
       "arxiv_id": "2610.10120",
       "title": "RewardWeaver",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "section": "pinkbubblebubble",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2612.25282",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
       "source": "pinkbubblebubble",
       "year": "",
       "section": "pinkbubblebubble",
@@ -11933,14 +12429,6 @@
     {
       "arxiv_id": "2609.21626",
       "title": "Self-Meta-Evolve",
-      "source": "pinkbubblebubble",
-      "year": "",
-      "section": "pinkbubblebubble",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.31117",
-      "title": "Self-Upgrading Embodied Agents",
       "source": "pinkbubblebubble",
       "year": "",
       "section": "pinkbubblebubble",
@@ -12179,6 +12667,14 @@
       "summary": "(2026) - Systematically removes query requirements to measure how underspecification changes deep-research answer quality and intermediate search behavior across three agents."
     },
     {
+      "arxiv_id": "2612.33075",
+      "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "section": "pinkbubblebubble",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2610.05923",
       "title": "VERA: Scaling Verifiable Environments for Agentic co-Evolution",
       "source": "pinkbubblebubble",
@@ -12395,110 +12891,6 @@
       "summary": "(2026) - Measures whether research agents can rank worthwhile minimum viable experiments before outcomes are known, releasing 415 proposals with forecasts, executions, and audited outcomes. [![Code an"
     },
     {
-      "arxiv_id": "2603.04304",
-      "title": "$V_1$: Unifying Generation and Self-Verification for Parallel Reasoners",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2509.20279",
-      "title": "A Co-Evolving Agentic AI System for Medical Imaging Analysis",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.22083",
-      "title": "A Context Engineering Framework for Improving Enterprise AI Agents based on Digital-Twin MDP",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.06915",
-      "title": "A Dynamic Self-Evolving Extraction System",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2510.18814",
-      "title": "A Model Can Help Itself: Reward-Free Self-Training for LLM Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2312.04013",
-      "title": "A Self-Improvable Polymer Discovery Framework Based on Conditional Generative Model",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.16299",
-      "title": "ACE: Self-Evolving LLM Coding Framework via Adversarial Unit Test Generation and Preference Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.31794",
-      "title": "AGL-SKILL: Coding Harnesses as Agentic Optimizers",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.00131",
-      "title": "AI-PROPELLER: Warehouse-Scale Interprocedural Code Layout Optimization with AlphaEvolve",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.14661",
-      "title": "AIPC: Agent-Based Automation for AI Model Deployment with Qualcomm AI Runtime",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.18529",
-      "title": "AMR-SD: Asymmetric Meta-Reflective Self-Distillation for Token-Level Credit Assignment",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.06114",
-      "title": "ANCHOR: An External LLM-Driven Supervisory Module Facilitating Healthy Evolution in Self-Evolving Systems",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.27644",
-      "title": "ANCORA: Learning to Question via Manifold-Anchored Self-Play for Verifiable Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
       "arxiv_id": "2605.21240",
       "title": "APEX",
       "source": "theseus-labs",
@@ -12507,1864 +12899,8 @@
       "summary": ""
     },
     {
-      "arxiv_id": "2602.00760",
-      "title": "APR: Penalizing Structural Redundancy in Large Reasoning Models via Anchor-based Process Rewards",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.23588",
-      "title": "ARISE: Practical Self-Evolving Memory for Accurate and Cost-Efficient Enterprise Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.21340",
-      "title": "ARYA: A Physics-Constrained Composable & Deterministic World Model Architecture",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.14211",
-      "title": "ASH: Agents that Self-Hone via Embodied Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.21782",
-      "title": "Accelerating Scientific Discovery with Autonomous Goal-evolving Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2509.24193",
-      "title": "AceSearcher: Bootstrapping Reasoning and Search for LLMs via Reinforced Self-Play",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2602.11241",
-      "title": "Active Zero: Self-Evolving Vision-Language Models through Active Environment Exploration",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2607.00531",
-      "title": "Active-GRPO: Adaptive Imitation and Self-Improving Reasoning for Molecular Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.16625",
-      "title": "AdaExplore: Failure-Driven Adaptation and Diversity-Preserving Search for Efficient Kernel Generation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.14718",
-      "title": "Adapting AlphaEvolve to Optimize Fully Homomorphic Encryption on TPUs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2601.09742",
-      "title": "Adaptive Orchestration: Scalable Self-Evolving Multi-Agent Systems",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2502.02534",
-      "title": "Adaptive Self-improvement LLM Agentic System for ML Library Development",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2506.18260",
-      "title": "Advanced For-Loop for QML algorithm search",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2405.02957",
-      "title": "Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2511.19900",
-      "title": "Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.11732",
-      "title": "AgentDisCo: Towards Disentanglement and Collaboration in Open-ended Deep Research Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.08539",
-      "title": "AgentTrust: A Self-Improving Trust Layer for AI-Agent Actions",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.09186",
-      "title": "Agentic MIP Research: Accelerated Constraint Handler Generation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.02772",
-      "title": "Agentic Self-Evolutionary Replanning for Embodied Navigation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.31229",
-      "title": "Agentic-Ideation: Sample Efficient Agentic Trajectories Synthesis for Scientific Ideation Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.20318",
-      "title": "AgenticDB: Self-Evolving Reconfiguration Framework for Database Workloads",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.03963",
-      "title": "AgenticRL: Agentic Reinforcement Learning with Self-Refinement for Complex UAV Navigation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.26173",
-      "title": "AlgoEvolve: LLM-driven Meta-evolution of Algorithmic Trading Programs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.29999",
-      "title": "AlgoSkill: Learning to Design Algorithms by Scheduling Human-Like Skills",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2504.19276",
-      "title": "Anyprefer: An Agentic Framework for Preference Data Synthesis",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.10992",
-      "title": "ArtiCAD: Articulated CAD Assembly Design via Multi-Agent Code Generation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.27226",
-      "title": "Ask, Don't Judge: Binary Questions for Interpretable LLM Evaluation and Self-Improvement",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.23760",
-      "title": "Audited Skill-Graph Self-Improvement for Agentic LLMs via Verifiable Rewards, Experience Synthesis, and Continual Memory",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.09774",
-      "title": "Auto-Configuring Scientific Simulators with Lightweight Coding-Agent Adapters",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.21331",
-      "title": "AutoKernel: Autonomous GPU Kernel Optimization via Iterative Agent-Driven Search",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2511.13333",
-      "title": "AutoMalDesc: Large-Scale Script Analysis for Cyber Threat Research",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.09682",
-      "title": "AutoMegaKernel: A Statically-Checked Agent Harness for Self-Retargeting Megakernel Synthesis",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.20373",
-      "title": "AutoPass: Evidence-Guided LLM Agents for Compiler Performance Tuning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.22937",
-      "title": "AutoPyVerifier: Learning Compact Executable Verifiers for Large Language Model Outputs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.30139",
-      "title": "AutoSECO: Automated Skill Evolution for Cross-Problem Combinatorial Optimization with General-Purpose LLM Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.17488",
-      "title": "AutoVQA-G: Self-Improving Agentic Framework for Automated Visual Question Answering and Grounding Annotation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2506.12495",
-      "title": "Automated Heuristic Design for Unit Commitment Using Large Language Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.07144",
-      "title": "Autopoiesis: A Self-Evolving System Paradigm for LLM Serving Under Runtime Dynamics",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2607.00427",
-      "title": "BT-APE: A Computationally Light Backtracking Approach to Automatic Prompt Engineering for Requirements Classification",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.01286",
-      "title": "BenchEvolver: Frontier Task Synthesis via Solution-Centric Evolution",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2511.11881",
-      "title": "Better LLM Reasoning via Dual-Play",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.24998",
-      "title": "Better, Faster: Harnessing Self-Improvement in Large Reasoning Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.09209",
-      "title": "Beyond Algorithm Evolution: An LLM-Driven Framework for the Co-Evolution of Swarm Intelligence Optimization Algorithms and Prompts",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2608.21204",
-      "title": "Beyond Imitation: Self-Improving Robot Policies via Off-Policy Q-Planning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.19453",
-      "title": "Beyond Scalar Rewards: Dense Feedback for LLM Policy Synthesis in Sequential Social Dilemmas",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.09153",
-      "title": "Beyond Self-Play: Hierarchical Reasoning for Continuous Motion in Closed-Loop Traffic Simulation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.10135",
-      "title": "BiWM: Advancing Open-Source Interactive Video World Models with Bidirectional Autoregression",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.16162",
-      "title": "Binary Decompilation LLM with Feedback-Driven Multi-Turn Refinement",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.00550",
-      "title": "BloClaw: An Omniscient, Multi-Modal Agentic Workspace for Next-Generation Scientific Discovery",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2510.08977",
-      "title": "Breaking the Self-Confirming Loop: Diagnosing and Mitigating Systemic Reward Bias in Self-Rewarding RL",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.11424",
-      "title": "Bridging What the Model Thinks and How It Speaks: Expressive Speech Generation via Self-Aware Intent-Realization Alignment",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.00172",
-      "title": "CAST: Non-Privileged Clipped Asymmetric Self-Teaching with Advantage Flipping for GRPO",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.08346",
-      "title": "CATPO: Critique-Augmented Tree Policy Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.19436",
-      "title": "CEPO: RLVR Self-Distillation using Contrastive Evidence Policy Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.27350",
-      "title": "CHIA: An open-source framework for principled, agentic AI-driven hardware/software co-design research",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2506.10844",
-      "title": "CIIR@LiveRAG 2025: Optimizing Multi-Agent Retrieval Augmented Generation through Self-Training",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2602.15659",
-      "title": "Can Recommender Systems Teach Themselves? A Recursive Self-Improving Framework with Fidelity Control",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.14575",
-      "title": "CausalEvolve: Towards Open-Ended Discovery with Causal Scratchpad",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2601.11776",
-      "title": "Cleansing the Artificial Mind: A Self-Reflective Detoxification Framework for Large Language Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.23611",
-      "title": "Close the Loop: Synthesizing Infinite Tool-Use Data via Multi-Agent Role-Playing",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.17708",
-      "title": "Co-evolving Agent Architectures and Interpretable Reasoning for Automated Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2508.00410",
-      "title": "Co-rewarding: Stable Self-supervised RL for Eliciting Reasoning in Large Language Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.17501",
-      "title": "CoAct: Co-Active LLM Preference Learning with Human-AI Synergy",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.17775",
-      "title": "CoVerRL: Breaking the Consensus Trap in Label-Free Reasoning via Generator-Verifier Co-Evolution",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.15611",
-      "title": "Code-A1: Adversarial Evolving of Code LLM and Test LLM via Reinforcement Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.04247",
-      "title": "Combee: Scaling Prompt Learning for Self-Improving Language Model Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2510.00373",
-      "title": "Combining Large Language Models and Gradient-Free Optimization for Automatic Control Policy Synthesis",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2610.39508",
-      "title": "Compile Away Uncertainty: Self-Evolving Agent Skills via Programmatic Compilation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.09855",
-      "title": "Concordia: Self-Improving Synthetic Tables for Federated LLMs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2506.08745",
-      "title": "Consistent Paths Lead to Truth: Self-Rewarding Reinforcement Learning for LLM Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.17803",
-      "title": "Continual Self-Improvement with Lightweight Experiential Latent Memories",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2505.19475",
-      "title": "Continuous Self-Improvement of Large Language Models by Test-time Training with Verifier-Driven Sample Selection",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2510.24505",
-      "title": "CritiCal: Can Critique Help LLM Uncertainty or Confidence Calibration?",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2505.19850",
-      "title": "DISCOVER: Automated Curricula for Sparse-Reward Reinforcement Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.30345",
-      "title": "DRIFT: Difficulty Routing Self-DIstillation with Rhythm-Gated Exploration and Success BuFfer Training",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.24794",
-      "title": "DUEL: Adversarial Self-Play for Multimodal Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.07001",
-      "title": "DataEvolver: Automatic Data Preparation for Large Language Models through Multi-Level Self-Evolving",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.20262",
-      "title": "Deciphering Scientific Reasoning Steps from Outcome Data for Molecule Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2607.25675",
-      "title": "DecoEvo: Score-Decoupled Co-Evolution of Solver and Rubric-Generator Skills in Text Space",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.06835",
-      "title": "Decouple to Generalize: Context-First Self-Evolving Learning for Data-Scarce Vision-Language Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.05854",
-      "title": "Deep Researcher Agent: An Autonomous Framework for 24/7 Deep Learning Experimentation with Zero-Cost Monitoring",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.09769",
-      "title": "Defining Cost Function of Steganography with Large Language Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2602.02919",
-      "title": "DeltaEvolve: Accelerating Scientific Discovery through Momentum-Driven Evolution",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2409.15084",
-      "title": "Depression Diagnosis Dialogue Simulation: Self-improving Psychiatrist with Tertiary Memory",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2601.01868",
-      "title": "DermoGPT: Open Weights and Open Data for Morphology-Grounded Dermatological Reasoning MLLMs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.13399",
-      "title": "Differentiable Evolutionary Reinforcement Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.15706",
-      "title": "Differentiable Mixture-of-Agents Incentivizes Swarm Intelligence of Large Language Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.01899",
-      "title": "Disentangling Intent from Role: Adversarial Self-Play for Persona-Invariant Safety Alignment",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.30861",
-      "title": "Distilling LLM Feedback for Lean Theorem Proving",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2506.21285",
-      "title": "Double-Checker: Enhancing Reasoning of Slow-Thinking LLMs via Self-Critical Fine-Tuning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.15461",
-      "title": "DrugSAGE: Self-evolving Agent Experience for Efficient State-of-the-Art Drug Discovery",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2508.14460",
-      "title": "DuPO: Enabling Reliable LLM Self-Verification via Dual Preference Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.04364",
-      "title": "Dual-Modality Multi-Stage Adversarial Safety Training: Robustifying Multimodal Web Agents Against Cross-Modal Attacks",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.05464",
-      "title": "Dynamic Alignment for Collective Agency: Toward a Scalable Self-Improving Framework for Open-Ended LLM Alignment",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.18668",
-      "title": "EARS: Explanatory Abstention for Reliable Sub-Agent Modeling in Large-scale Multi-Agent Systems",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
       "arxiv_id": "2606.06350",
-      "title": "EDIT: Evidence-Diagnosed Intervention Training for Rule-Faithful LLM Grading",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.11182",
-      "title": "EEVEE: Towards Test-time Prompt Learning in the Real World for Self-Improving Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.06546",
-      "title": "ELMES+: Automated Construction of Fine-Grained Evaluation Rubrics for Large Language Models in Long-Tail Educational Scenarios",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.09472",
-      "title": "ENGRAM: From Agent Experience to Weights through Verified Consolidation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.14666",
-      "title": "EVOLVE-VLA: Test-Time Training from Environment Feedback for Vision-Language-Action Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.26327",
-      "title": "EVOM: Agentic Meta-Evolution of Actor-Critic Architectures for Reinforcement Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.17721",
-      "title": "EXG: Self-Evolving Agents with Experience Graphs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.22918",
-      "title": "Each Judge Its Own Yardstick: Discovering Per-VLM Taxonomies for Physical Video Evaluation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.18639",
-      "title": "Easy Samples Are All You Need: Self-Evolving LLMs via Data-Efficient Reinforcement Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.15221",
-      "title": "Effective Harness Engineering for Algorithm Discovery with Coding Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.10332",
-      "title": "EmbodiSkill: Skill-Aware Reflection for Self-Evolving Embodied Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2505.07757",
-      "title": "Emotion-Gradient Metacognitive RSI (Part I): Theoretical Foundations and Single-Agent Architecture",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.10677",
-      "title": "Emulating Clinician Cognition via Self-Evolving Deep Clinical Research",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2507.17131",
-      "title": "Enabling Self-Improving Agents to Learn at Test Time With Human-In-The-Loop Guidance",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2412.04110",
-      "title": "Enhancing Mathematical Reasoning in LLMs with Background Operators",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.03812",
-      "title": "Enhancing Operational Safety via Agentic Dialogue Hazard Identification Analysis",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.17838",
-      "title": "Environment-Grounded Automated Prompt Optimization for LLM Game Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.09367",
-      "title": "EpiAgent: An Agent-Centric System for Ancient Inscription Restoration",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2601.06786",
-      "title": "EpiCaR: Knowing What You Don't Know Matters for Better Reasoning in LLMs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.25297",
-      "title": "Eureka: Intelligent Feature Engineering for Enterprise AI Cloud Resource Demand Prediction",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.14475",
-      "title": "Evo-MedAgent: Beyond One-Shot Diagnosis with Agents That Remember, Reflect, and Improve",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2601.22964",
-      "title": "EvoClinician: A Self-Evolving Agent for Multi-Turn Medical Diagnosis via Test-Time Evolutionary Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2508.09586",
-      "title": "EvoCurr: Self-evolving Curriculum with Behavior Code Generation for Complex Decision-making",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.31140",
-      "title": "EvoDefense: Co-Evolving Black-Box Defense with Large Language Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.03868",
-      "title": "EvoGroup: A Self-Evolving Harness for Group Agents in Shared Contexts",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2511.16672",
-      "title": "EvoLMM: Self-Evolving Large Multimodal Models with Continuous Rewards",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.13857",
-      "title": "EvoLattice: Persistent Internal-Population Evolution through Multi-Alternative Quality-Diversity Graph Representations for LLM-Guided Program Discovery",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.17406",
-      "title": "EvoMaster: A Foundational Evolving Agent Framework for Agentic Science at Scale",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.29847",
-      "title": "EvoRubric: Self-Evolving Rubric-Driven RL for Open-Ended Generation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.23038",
-      "title": "EvoRubrics: Dynamic Rubrics as Rewards via Adversarial Co-Evolution for LLM Reinforcement Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.22610",
-      "title": "EvoSkill-S1: Evolving Reusable Skills with Genetic-Inspired Operators",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.21931",
-      "title": "EvoVid: Temporal-Centric Self-Evolution for Video Large Language Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2610.34450",
-      "title": "EvolveMAS: A Unified Self-Evolution Framework for Decentralized Multi-Agent Systems",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2509.03335",
-      "title": "EvolveSignal: A Large Language Model Powered Coding Agent for Discovering Traffic Signal Control Strategies",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.07595",
-      "title": "Evolver: Turning Agent Exploration into Evolving Capabilities",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.05872",
-      "title": "Evolving Deception: When Agents Evolve, Deception Wins",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.05860",
-      "title": "Evolving Medical Imaging Agents via Experience-Driven Self-Skill Discovery",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.30712",
-      "title": "ExpGraph: Model-Agnostic Experience Learning with Graph-Structured Memory for LLM Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.17024",
-      "title": "ExpRL: Exploratory RL for LLM Mid-Training",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.29823",
-      "title": "Experience Graphs: The Data Foundation for Self-Improving Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.09365",
-      "title": "Experience Makes Skillful: Enabling Generalizable Medical Agent Reasoning via Self-Evolving Skill Memory",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2506.15647",
-      "title": "Exploring and Exploiting the Inherent Efficiency within Large Reasoning Models for Self-Guided Efficiency Enhancement",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.03143",
-      "title": "FederatedSkill: Federated Learning for Agentic Skill Evolution",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.21950",
-      "title": "Feedback Over Form: Why Execution Feedback Matters More Than Pipeline Topology in 1-3B Code Generation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.29857",
-      "title": "Feedback-to-Rubrics: Can We Learn Expert Criteria from Inline Comments?",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.13491",
-      "title": "FiRe: Fine-grained Multimodal Reasoning for Enhanced Image Generation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2505.22453",
-      "title": "First SFT, Second RL, Third UPT: Continual Improving Multi-Modal LLM Reasoning via Unsupervised Post-Training",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.08357",
-      "title": "Forward-Free Diffusion Language Models with BPTT-Free Looped Refinement",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.27660",
-      "title": "From Context to Skills: Can Language Models Learn from Context Skillfully?",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.03116",
-      "title": "From Local Skills to Long-Horizon Web Tasks: Progressive Skill Exploration for LLM Web Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.10382",
-      "title": "From Reflection to Co-Evolution: Self-Evolving Agents with Locally Verified Memory",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2601.22607",
-      "title": "From Self-Evolving Synthetic Data to Verifiable-Reward RL: Post-Training Multi-turn Interactive Tool-Using Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2503.10721",
-      "title": "From Understanding to Excelling: Template-Free Algorithm Design through Structural-Functional Co-Evolution",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.13438",
-      "title": "From User Interface to Agent Interface: Efficiency Optimization of UI Representations for LLM Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.14431",
-      "title": "FuzzAgent: Multi-Agent System for Evolutionary Library Fuzzing",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.15957",
-      "title": "GASP: Guided Asymmetric Self-Play For Coding LLMs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2610.27781",
-      "title": "GRADUS: Discovering and Recovering Agent Lessons from the Environment's Latent Syllabus",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2509.02492",
-      "title": "GRAM-R^2: Self-Training Generative Foundation Reward Models for Reward Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.22096",
-      "title": "GSEM: Graph-based Self-Evolving Memory for Experience Augmented Clinical Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.19682",
-      "title": "GenEnv: Difficulty-Aligned Co-Evolution Between LLM Agents and Environment Simulators",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2502.09963",
-      "title": "Generating on Generated: An Approach Towards Self-Evolving Diffusion Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.20006",
-      "title": "GeoX: Mastering Geospatial Reasoning Through Self-Play and Verifiable Rewards",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2511.17592",
-      "title": "GigaEvo: An Open Source Optimization Framework Powered By LLMs And Evolution Algorithms",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.28882",
-      "title": "GrowLoop: Self-Evolving Conversation Evaluation Seeded by Human",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2505.19866",
-      "title": "HS-STaR: Hierarchical Sampling for Self-Taught Reasoners via Difficulty Estimation and Budget Reallocation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2412.14995",
-      "title": "HSEvo: Elevating Automatic Heuristic Design with Diversity-Driven Harmony Search and Genetic Algorithm Using LLMs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2610.15150",
-      "title": "Harmony Harness: Multi-Objective Self-Evolution of Agent Harnesses",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.30680",
-      "title": "Healthcare Mechanisms from Policy-as-Code Search under Strategic Provider Response",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.16406",
-      "title": "Heterogeneous Self-Play for Realistic Highway Traffic Simulation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.26614",
-      "title": "HiLSVA: Design and Evaluation of a Human-in-the-Loop Agentic System for Scientific Visualization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2610.35616",
-      "title": "Hierarchical Skill Evolution for Coding Agent",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2602.15257",
-      "title": "How to Train Your Long-Context Visual Document Model",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2608.25770",
-      "title": "HypoForge: A Self-Improving Multi-Agent Framework for Automated Hypothesis Generation and Testing via Scientific Skill Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.15224",
-      "title": "ICRL: Learning to Internalize Self-Critique with Reinforcement Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.20933",
-      "title": "IRIS: Interpolative Rényi Iterative Self-play for Large Language Model Fine-Tuning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.31191",
-      "title": "ISM: Self-Improving Strategy Memory for Continual Mathematical Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.17010",
-      "title": "Improving LLM Code Reasoning via Semantic Equivalence Self-Play with Formal Verification",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.22158",
-      "title": "Improving Reasoning in Vision-Language Models via Perception Verified Self-Training",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.00369",
-      "title": "InvEvolve: Evolving White-Box Inventory Policies via Large Language Models with Performance Guarantees",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.24659",
-      "title": "IterInject: Indirect Prompt Injection Against LLM Agents via Feedback-Guided Iterative Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.10891",
-      "title": "Iterative Compositional Data Generation for Robot Control",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2504.03770",
-      "title": "JailDAM: Jailbreak Detection with Adaptive Memory for Vision-Language Model",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.21339",
-      "title": "KBSpec: LLM-driven Formal Specification Generation with Evolving Domain Knowledge Base",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.03822",
-      "title": "KVerus: Scalable and Resilient Formal Verification Proof Generation for Rust Code",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.12634",
-      "title": "Keep Policy Gradient in Charge: Sibling-Guided Credit Distillation for Long-Horizon Tool-Use Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.30359",
-      "title": "Kernel Foundry: A Diagnosis-driven Evolutionary Kernel Optimizer with Multi-Experts",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2607.00482",
-      "title": "Know When to Stop: Segment-Level Credit Assignment for Reducing Overthinking",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.05702",
-      "title": "Knowledge-Graph Paths as Intermediate Supervision for Self-Evolving Search Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.16555",
-      "title": "LLM as a Tool, Not an Agent: Code-Mined Tree Transformations for Neural Architecture Search",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.02438",
-      "title": "LLM-Evolved Pattern Generators for Optimal Classical Planning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2504.00613",
-      "title": "LLM-Guided Search for Deletion-Correcting Codes",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2404.14285",
-      "title": "LLM-Personalize: Aligning LLM Planners with Human Preferences via Reinforced Self-Training for Housekeeping Robots",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2607.04412",
-      "title": "LLM-as-a-Tutor: Policy-Aware Prompt Adaptation for Non-Verifiable RL",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2505.21034",
-      "title": "LLaMEA-BO: A Large Language Model Evolutionary Algorithm for Automatically Generating Bayesian Optimization Algorithms",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.17886",
-      "title": "Latent Preference Modeling for Multi-Session Personalized Tool Calling",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2404.09656",
-      "title": "Learn Your Reference Model for Real Good Alignment",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.03489",
-      "title": "Learn from Your Mistakes: Tree-like Self-Play for Secure Code LLMs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2602.16173",
-      "title": "Learning Personalized Agents from Human Feedback",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.04068",
-      "title": "Learning Steerable Clarification Policies with Collaborative Self-play",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.01386",
-      "title": "Learning by Doing: Autonomously Compiling and Curating Agent Skills from Verified Traces",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.15113",
-      "title": "Learning from Language Feedback via Variational Policy Distillation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2510.19897",
-      "title": "Learning from Supervision with Semantic and Episodic Memory: A Reflective Approach to Agent Adaptation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.18844",
-      "title": "Learning from Your Own Mistakes: Constructing Learnable Micro-Reflective Trajectories for Self-Distillation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.31365",
-      "title": "Learning to Adapt: Self-Improving Web Agent via Cognitive-Aware Exploration",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2410.02992",
-      "title": "Learning to Better Search with Language Models via Guided Reinforced Self-Training",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.14392",
-      "title": "Learning to Build the Environment: Self-Evolving Reasoning RL via Verifiable Environment Synthesis",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.30042",
-      "title": "Learning to Choose: An Empowerment-Guided Multi-Agent System with semantic communication for Adaptive Method Selection",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2501.18099",
-      "title": "Learning to Plan & Reason for Evaluation with Thinking-LLM-as-a-Judge",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2505.00031",
-      "title": "Learning to Plan Before Answering: Self-Teaching LLMs to Learn Abstract Plans for Problem Solving",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2602.07594",
-      "title": "Learning to Self-Verify Makes Language Models Better Reasoners",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2607.00016",
-      "title": "Libra: Training the Environment for Agentic Information Retrieval",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.29795",
-      "title": "MEMENTO: Leveraging Web as a Learning Signal for Low-Data Domains",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.09022",
-      "title": "MEMO: Memory-Augmented Model Context Optimization for Robust Multi-Turn Multi-Agent LLM Games",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.29604",
-      "title": "Mechanistically Eliciting Latent Behaviors in Language Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.16337",
-      "title": "Medical Heuristic Learning: An LLM-Driven Framework for Interpretable and Auditable Clinical Decision Rules",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2609.39765",
-      "title": "MemCodex: Self-Programming Hierarchical Memory for Language Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.07909",
-      "title": "MemToolAgent: Leveraging Memory for Tool-Using Agents Based on Environment and User Feedback",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2508.08641",
-      "title": "MiGrATe: Mixed-Policy GRPO for Adaptation at Test-Time",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2508.21589",
-      "title": "Middo: Model-Informed Dynamic Data Optimization for Enhanced LLM Fine-Tuning via Closed-Loop Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2602.05688",
-      "title": "Mining Generalizable Activation Functions",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.01640",
-      "title": "MobEvolve: An Agentic Self-Evolving Heuristic System for Interpretable Human Mobility Generation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2505.12299",
-      "title": "MobileIPL: Enhancing Mobile Agents Thinking Process via Iterative Preference Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2602.12574",
-      "title": "Monte Carlo Tree Search with Reasoning Path Refinement for Small Language Models in Conversational Text-to-NoSQL",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2608.30237",
-      "title": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2610.34260",
-      "title": "MultiEvoSkill: Structure-Aware Multi-Agent Skill Evolution for Generalizable Skill Artifacts",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2510.09201",
-      "title": "Multimodal Prompt Optimization: Why Not Leverage Multiple Modalities for MLLMs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.31126",
-      "title": "Not All Synthetic Data Is Yours to Learn From",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.05698",
-      "title": "OWL: Unsupervised 3D Object Detection by Occupancy Guided Warm-up and Large Model Priors Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.18953",
-      "title": "Object-Centric Residual RL for Zero-Shot Sim-to-Real VLA Enhancement",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2601.05184",
-      "title": "Observations and Remedies for Large Language Model Bias in Self-Consuming Performative Loop",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.15920",
-      "title": "OmniOPSD: Rationale-Privileged On-Policy Self-Distillation for Affective Computing",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.19769",
-      "title": "OpenComputer: Verifiable Software Worlds for Computer-Use Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.11680",
-      "title": "Organize then Retrieve: Hierarchical Memory Navigation for Efficient Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.07039",
-      "title": "PACEvolve++: Improving Test-time Learning for Evolutionary Search Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.05258",
-      "title": "PARNESS: A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cross-Run Knowledge Accumulation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.09348",
-      "title": "PBSD: Privileged Bayesian Self-Distillation for Long-Horizon Credit Assignment",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.29582",
-      "title": "PEARL: Training Socratic Tutors with Pedagogically Aligned Reinforcement Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2602.12561",
-      "title": "PLLM: Pseudo-Labeling Large Language Models for CAD Program Synthesis",
+      "title": "EDIT",
       "source": "theseus-labs",
       "year": "",
       "section": "theseus-labs",
@@ -14379,1208 +12915,8 @@
       "summary": ""
     },
     {
-      "arxiv_id": "2604.18354",
-      "title": "PRISMA: Preference-Reinforced Self-Training Approach for Interpretable Emotionally Intelligent Negotiation Dialogues",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2410.12375",
-      "title": "PRefLexOR: Preference-based Recursive Language Modeling for Exploratory Optimization of Reasoning and Agentic Thinking",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.08468",
-      "title": "PYTHALAB-MERA: Validation-Grounded Memory, Retrieval, and Acceptance Control for Frozen-LLM Coding Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2601.18207",
-      "title": "PaperSearchQA: Learning to Search and Reason over Scientific Papers with RLVR",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.27373",
-      "title": "Paying More Attention to Visual Tokens in Self-Evolving Large Multimodal Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.13356",
-      "title": "Peer-Predictive Self-Training for Language Model Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.26552",
-      "title": "Perception, Verdict, and Evolution: Hindsight-Driven Self-Refining Forensics Agent for AI-Generated Image Detection",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2602.03545",
-      "title": "Persona Generators: Generating Diverse Synthetic Personas for Arbitrary Contexts",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2504.21318",
-      "title": "Phi-4-reasoning Technical Report",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.23129",
-      "title": "Polaris: A Gödel Agent Framework for Small Language Models through Experience-Abstracted Policy Repair",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.06116",
-      "title": "Policy-Guided Stepwise Model Routing for Cost-Effective Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2602.00372",
-      "title": "Post-Training Probability Manifold Correction via Structured SVD Pruning and Self-Referential Distillation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.24020",
-      "title": "Poster: ClawdGo: Endogenous Security Awareness Training for Autonomous AI Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2501.00569",
-      "title": "Probing Visual Language Priors in VLMs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2607.01480",
-      "title": "Procedural Memory Distillation: Online Reflection for Self-Improving Language Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.11209",
-      "title": "ProcessThinker: Enhancing Multi-modal Large Language Models Reasoning via Rollout-based Process Reward",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.18803",
-      "title": "ProfiLLM: Utility-Aligned Agentic User Profiling for Industrial Ride-Hailing Dispatch",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.14019",
-      "title": "Program-Aided Patchable Skill Evolution",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.24965",
-      "title": "Project Auto-World: Towards Automated Benchmarking of Neural Relational Reasoners",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2310.16427",
-      "title": "PromptAgent: Strategic Planning with Language Models Enables Expert-level Prompt Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2405.18369",
-      "title": "PromptWizard: Task-Aware Prompt Optimization Framework",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.00931",
-      "title": "PsychAgent: An Experience-Driven Lifelong Learning Agent for Self-Evolving Psychological Counselor",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.12594",
-      "title": "Pythagoras-Prover: Advancing Efficient Formal Proving via Augmented Lean Formalisation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2412.20694",
-      "title": "QUBE: Enhancing Automatic Heuristic Design via Quality-Uncertainty Balanced Evolution",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.27492",
-      "title": "QueenBee Planner: Skill-Evolving Communication Topologies for Token-Efficient LLM Multi-Agent Systems",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2602.13103",
-      "title": "R-Diverse: Mitigating Diversity Illusion in Self-Play LLM Training",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.16496",
-      "title": "REFLEX: Reflective Evolution from LLM Experience",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2205.12548",
-      "title": "RLPrompt: Optimizing Discrete Text Prompts with Reinforcement Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2505.08827",
-      "title": "RLSR: Reinforcement Learning from Self Reward",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.28014",
-      "title": "ROSD: Reflective On-Policy Self-Distillation for Language Model Reasoning across Domains",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.28939",
-      "title": "ReGuide: From Test-Time Guidance to Self-Improving Diffusion Policies",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.23104",
-      "title": "ReNIO: Reweighting Negative Trajectory Importance for LLM On-Policy Distillation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2503.20207",
-      "title": "Reasoning and Learning a Perceptual Metric for Self-Training of Reflective Objects in Bin-Picking with a Low-cost Camera",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2501.04167",
-      "title": "Reasoning-Enhanced Self-Training for Long-Form Personalized Text Generation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2601.15715",
-      "title": "RebuttalAgent: Strategic Persuasion in Academic Rebuttal via Theory of Mind",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2510.07239",
-      "title": "Red-Bandit: Test-Time Adaptation for LLM Red-Teaming via Bandit-Guided LoRA Experts",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2510.12710",
-      "title": "Reflection-Based Task Adaptation for Self-Improving VLA",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.06049",
-      "title": "Reglos: A Self-Evolving Personal Memory Agent with Recursive Self-Improvement",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.17102",
-      "title": "Reinforcement Learning for Self-Improving Agent with Skill Library",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.05152",
-      "title": "Reinforcement Learning from Rich Feedback with Distributional DAgger",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.21089",
-      "title": "Repeated post-training is not Self-improving: Diagnosing Scientific Amnesia in Continual DPO Pipelines",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.02787",
-      "title": "Rethinking Code Similarity for Automated Algorithm Design with LLMs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.19327",
-      "title": "Rethinking Reward Supervision: Rubric-Conditioned Self-Distillation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.08561",
-      "title": "RetroAgent: From Solving to Evolving via Retrospective Dual Intrinsic Feedback",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2405.10276",
-      "title": "Revisiting OPRO: The Limitations of Small-Scale LLMs as Optimizers",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2607.01181",
-      "title": "Right in the Right Way: LM Training with Verifiable Rewards and Human Demonstrations",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.21406",
-      "title": "Robot Self-Improvement via Human-Video Dynamics Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2601.08192",
-      "title": "Route, Retrieve, Reflect, Repair: Self-Improving Agentic Framework for Visual Detection and Linguistic Reasoning in Medical Imaging",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.01561",
-      "title": "S-SPPO: Semantic-Calibrated Self-Play Preference Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.08496",
-      "title": "SAEExplainer: Interpreting SAE Features with Activation-Guided Preference Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.18299",
-      "title": "SD-Search: On-Policy Hindsight Self-Distillation for Search-Augmented Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.07465",
-      "title": "SEIF: Self-Evolving Reinforcement Learning for Instruction Following",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.18003",
-      "title": "SELF-EMO: Emotional Self-Evolution from Recognition to Consistent Expression",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.29713",
-      "title": "SEVA: Self-Evolving Verification Agent with Process Reward for Fact Attribution",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.03964",
-      "title": "SKILLFOUNDRY: Building Self-Evolving Agent Skill Libraries from Heterogeneous Scientific Resources",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.17351",
-      "title": "SOCIA-EVO: Automated Simulator Construction via Dual-Anchored Bi-Level Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.20189",
-      "title": "SOLAR: A Self-Optimizing Open-Ended Autonomous Agent for Lifelong Learning and Continual Adaptation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.05546",
-      "title": "SPARK: Self-Play with Asymmetric Reward from Knowledge Graphs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2502.13516",
-      "title": "SPPD: Self-training with Process Preference Learning Using Dynamic Value Margin",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2511.15605",
-      "title": "SRPO: Self-Referential Policy Optimization for Vision-Language-Action Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2412.00161",
-      "title": "STEP: Enhancing Video-LLMs' Compositional Reasoning by Spatio-Temporal Graph-guided Self-Training",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.28907",
-      "title": "STRIDE: Strategy-to-Tactics Retrieval-Guided Skill Disclosure and Evolution for Agentic Reinforcement Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.27147",
-      "title": "Safe Autoregressive Image Generation with Iterative Self-Improving Codebooks",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2607.01595",
-      "title": "Safe and Adaptive Cloud Healing: Verifying LLM-Generated Recovery Plans with a Neural-Symbolic World Model",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.25984",
-      "title": "SafeCtrl-RL: Inference-Time Adaptive Behaviour Control for LLM Dialogue via RL-Driven Prompt Optimisation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.02530",
-      "title": "SafeSteer: Localized On-Policy Distillation for Efficient Safety Alignment",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.03238",
-      "title": "ScienceCUA: Resource-to-Skill Construction and Execution-Guided Skill Evolution for Scientific Computer Use Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2510.18821",
-      "title": "Search Self-play: Pushing the Frontier of Agent Capability without Supervision",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.22511",
-      "title": "Search-E1: Self-Distillation Drives Self-Evolution in Search-Augmented Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.02456",
-      "title": "See, Think, Learn: A Self-Taught Multimodal Reasoner",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.11636",
-      "title": "Seirênes: Adversarial Self-Play with Evolving Distractions for LLM Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2502.08922",
-      "title": "Self-Consistency of the Internal Reward Models Improves Self-Rewarding Language Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.23112",
-      "title": "Self-Evolution for Multi-Turn Tool-Calling Agents via Divergence-Point Preference Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.01840",
-      "title": "Self-Evolving Agentic Workflows via Semantic Decomposition of Complex Tasks",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2506.06658",
-      "title": "Self-Improving Loops for Visual Robotic Planning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.18966",
-      "title": "Self-Improving Tabular Language Models via Iterative Reward-Guided Post-Training",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.05145",
-      "title": "Self-Improving VLM Judges Without Human Annotations",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.07977",
-      "title": "Self-Play Enhancement via Advantage-Weighted Refinement in Online Federated LLM Fine-Tuning with Real-Time Feedback",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.22675",
-      "title": "Self-Policy Distillation via Capability-Selective Subspace Projection",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2505.14116",
-      "title": "Self-Reasoning Language Models: Unfold Hidden Reasoning Chains with Few Reasoning Catalyst",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2505.16763",
-      "title": "Self-Rewarding Large Vision-Language Models for Optimizing Prompts in Text-to-Image Generation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2510.21090",
-      "title": "Self-Rewarding PPO: Aligning Large Language Models with Demonstrations Only",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2509.25534",
-      "title": "Self-Rewarding Rubric-Based Reinforcement Learning for Open-Ended Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.30290",
-      "title": "Self-Trained Verification for Training- and Test-Time Self-Improvement",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2404.04627",
-      "title": "Self-Training Large Language Models for Improved Visual Program Synthesis With Visual Reinforcement",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.07367",
-      "title": "Self-evolving LLM agents with in-distribution Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2502.19613",
-      "title": "Self-rewarding correction for mathematical reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2610.24630",
-      "title": "Selm: Self-Evolving Library Management for Multi-Skill Agent Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2601.12807",
-      "title": "Semi-supervised Instruction Tuning for Large Language Models on Text-Attributed Graphs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.05535",
-      "title": "SignalClaw: LLM-Guided Evolutionary Synthesis of Interpretable Traffic Signal Control Skills",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.09423",
-      "title": "SimWorld Studio: Automatic Environment Generation with Evolving Coding Agent for Embodied Agent Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.28791",
-      "title": "Skill-Conditioned Gated Self-Distillation for LLM Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.18890",
-      "title": "Skill-Guided Continuation Distillation for GUI Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.09359",
-      "title": "Skill-R1: Agent Skill Evolution via Reinforcement Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.10546",
-      "title": "SkillAxe: Sharpening LLM-Authored Agent Skills Through Evaluation-Guided Self-Refinement",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2607.01874",
-      "title": "SkillCoach: Self-Evolving Rubrics for Evaluating and Enhancing Agentic Skill-Use",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.20636",
-      "title": "SkillHarness: Harnessing Safe Skills for Computer-Use Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.08693",
-      "title": "SkillMaster: Toward Autonomous Skill Mastery in LLM Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.01139",
-      "title": "SkillRevise: Improving LLM-Authored Agent Skills via Trace-Conditioned Skill Revision",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.01314",
-      "title": "SkillSmith: Co-Evolving Skills and Tools for Self-Improving Agent Systems",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2610.35434",
-      "title": "Skill∞: Recursive Self-Improvement for Agent Skill Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.22322",
-      "title": "SmartSnap: Proactive Evidence Seeking for Self-Verifying Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.09887",
-      "title": "SocraticPO: Policy Optimization via Interactive Guidance",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.01101",
-      "title": "Soft-NBCE: Entropy-Weighted Chunk Fusion for Long-Context",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.04246",
-      "title": "StepPRM-RTL: Stepwise Process-Reward Guided LLM Fine-Tuning for Enhanced RTL Synthesis",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.17696",
-      "title": "Stratagem: Learning Transferable Reasoning via Trajectory-Modulated Game Self-Play",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2601.07180",
-      "title": "Structured Reasoning for Large Language Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.08077",
-      "title": "Support Vector Rubrics: Closing the Gap Between Self-Generated and Human Rubrics",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.27737",
-      "title": "Synergizing Discriminative Exemplars and Self-Refined Experience for MLLM-based In-Context Learning in Medical Diagnosis",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.28181",
-      "title": "Synthetic Computers at Scale for Long-Horizon Productivity Simulation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.14116",
-      "title": "TREX: Automating LLM Fine-tuning via Agent-Driven Tree-based Exploration",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.01599",
-      "title": "TRON: Targeted Rule-Verifiable Online Environments for Visual Reasoning RL",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.03297",
-      "title": "TTSR: Test-Time Self-Evolving via Reflection",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.19073",
-      "title": "Taming I2V models for Image HOI Editing: A Cognitive Benchmark and Agentic Self-Correcting Framework",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.25407",
-      "title": "Teach-to-Reason: Competition-Guided Reasoning with a Self-Improving Teacher",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2601.12720",
-      "title": "Teaching Large Reasoning Models Effective Reflection",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.09922",
-      "title": "Team-Based Self-Play With Dual Adaptive Weighting for Fine-Tuning LLMs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2508.06026",
-      "title": "Temporal Self-Rewarding Language Models: Decoupling Chosen-Rejected via Past-Future",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.08427",
-      "title": "The Attacker in the Mirror: Breaking Self-Consistency in Safety via Anchored Bipolicy Self-Play",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2511.06309",
-      "title": "The Station: An Open-World Environment for AI-Driven Discovery",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.24096",
-      "title": "The Time is Here for Just-in-Time Systems: Challenges and Opportunities",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2602.11748",
-      "title": "Think Longer to Explore Deeper: Learn to Explore In-Context via Length-Incentivized Reinforcement Learning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2502.17442",
-      "title": "Thinking Before Running! Efficient Code Generation with Thorough Exploration and Optimal Refinement",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2601.11658",
-      "title": "Towards AGI A Pragmatic Approach Towards Self Evolving Agent",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2510.14253",
-      "title": "Towards Agentic Self-Learning LLMs in Search Environment",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2511.23436",
-      "title": "Towards Continuous Intelligence Growth: Self-Training, Continual Learning, and Dual-Scale Memory in SuperIntelliAgent",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2510.27072",
-      "title": "Towards Understanding Self-play for LLM Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.13552",
-      "title": "Training-Free Test-Time Contrastive Learning for Large Language Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.10600",
-      "title": "Trajectory-Informed Memory Generation for Self-Improving Agent Systems",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2511.07378",
-      "title": "Transformers Provably Learn Chain-of-Thought Reasoning with Length Generalization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.17342",
-      "title": "Transitivity Meets Cyclicity: Explicit Preference Decomposition for Dynamic Large Language Model Alignment",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.23994",
-      "title": "Understanding the Challenges in Iterative Generative Optimization with LLMs",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.30227",
-      "title": "Unifying Temporal and Structural Credit Assignment in LLM-Based Multi-Agent Prompt Optimization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.10158",
-      "title": "Unsupervised Process Reward Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2604.11611",
-      "title": "Utilizing and Calibrating Hindsight Process Rewards via Reinforcement with Mutual Information Self-Evaluation",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2512.19458",
-      "title": "VASP Agent: An Agentic Framework for Autonomous First-principles Calculations",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.32480",
-      "title": "VISE: Verifier-Independent Skill Self-Evolution with Feedback from Tool Implementations",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.30451",
-      "title": "VeriGate: Verifier-Gated Step-Level Supervision for GRPO",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.06660",
-      "title": "Verifier-Backed Hard Problem Generation for Mathematical Reasoning",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.16140",
-      "title": "VibeThinker-3B: Exploring the Frontier of Verifiable Reasoning in Small Language Models",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2412.00624",
-      "title": "VideoSAVi: Self-Aligned Video Language Models without Human Supervision",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2507.21124",
-      "title": "VizGenie: Toward Self-Refining, Domain-Aware Workflows for Next-Generation Scientific Visualization",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2603.22352",
-      "title": "WIST: Web-Grounded Iterative Self-Play Tree for Domain-Targeted Reasoning Improvement",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.18818",
-      "title": "What to Practice Next? Latent Profile-Guided Task Selection for Skill-Evolving LLM Agents",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.14629",
-      "title": "When Good Verifiers Go Bad: Silent Negative Transfer in Verifier-Guided VLM Training",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2605.28918",
-      "title": "When LLM Reward Design Fails: Diagnostic-Driven Refinement for Sparse Structured RL",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2505.02888",
-      "title": "When Your Own Output Becomes Your Training Data: Noise-to-Meaning Loops and a Formal RSI Trigger",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2610.27227",
-      "title": "Which Agent's Skill Should Change? Group-Relative Credit Assignment for Evolving Multi-Agent Teams",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.12072",
-      "title": "World Model Self-Distillation: Training World Models to Solve General Tasks",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2606.08245",
-      "title": "ZAS-SQL: Distilling Rules from Failures for Zero-Shot Text-to-SQL",
-      "source": "theseus-labs",
-      "year": "",
-      "section": "theseus-labs",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2601.05877",
-      "title": "iReasoner: Trajectory-Aware Intrinsic Reasoning Supervision for Self-Evolving Large Multimodal Models",
+      "arxiv_id": "2611.18856",
+      "title": "SIM",
       "source": "theseus-labs",
       "year": "",
       "section": "theseus-labs",
@@ -15589,6 +12925,14 @@
     {
       "arxiv_id": "2511.10395",
       "title": "AgentEvolver",
+      "source": "vicfei",
+      "year": "",
+      "section": "vicfei",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2602.07594",
+      "title": "Learning to Self-Verify",
       "source": "vicfei",
       "year": "",
       "section": "vicfei",
@@ -16842,13 +14186,6 @@
       "summary": ""
     },
     {
-      "github_repo": "ruc-nlpir/flashrsi",
-      "title": "FlashRSI · RUC-NLPIR",
-      "source": "RZRZ-Q",
-      "year": "",
-      "summary": ""
-    },
-    {
       "github_repo": "yuhuajiang2002/harnessmm",
       "title": "HarnessMM",
       "source": "RZRZ-Q",
@@ -17012,13 +14349,6 @@
     {
       "github_repo": "uclaml/sppo",
       "title": "SPPO",
-      "source": "RZRZ-Q",
-      "year": "",
-      "summary": ""
-    },
-    {
-      "github_repo": "scaleapi/rsi-benchmark",
-      "title": "Scale RSI Bench",
       "source": "RZRZ-Q",
       "year": "",
       "summary": ""
@@ -17339,25 +14669,11 @@
       "summary": "— Agents build inference stacks from scratch on up to eight H200s, and a fresh container evaluates the final code on held-out traffic with a token-level verifier. One generic text-serving system score"
     },
     {
-      "github_repo": "infermatrixlab/inferrsi",
-      "title": "InferRSI",
-      "source": "fan1997",
-      "year": "",
-      "summary": "— A frozen workload and independent replay give a candidate a meaningful acceptance test. The Qwen-Image log records an RMSNorm/RoPE fusion that passed its operator test and failed full-image verifica"
-    },
-    {
       "github_repo": "jcaip/sglang-fork",
       "title": "InferenceForge",
       "source": "fan1997",
       "year": "",
       "summary": "— A long request in a mixed batch exposed a decode bottleneck. The team evaluates patches on an hour of AgentX traffic and reports 12.8k tok/s/GPU on 8×B300 for Kimi K3 while sustaining at least 30 to"
-    },
-    {
-      "github_repo": "openrsi-foundation/openrsi-index",
-      "title": "OpenRSI Index / RSI-Harness",
-      "source": "fan1997",
-      "year": "",
-      "summary": "— The Index defines tasks and their evaluators. The Harness runs long experiments from local Docker to multi-node clusters. The SGLang-Omni tasks show how a published case study becomes a workload ano"
     },
     {
       "github_repo": "sgl-project/sglang-omni",
@@ -17451,6 +14767,41 @@
       "summary": "- Interactive Chinese–English research landscape connecting model, harness, and joint self-improvement mechanisms to literature and research relationships. (2026)"
     },
     {
+      "github_repo": "eeroeternal/evalith",
+      "title": "Evalith",
+      "source": "lobehub",
+      "year": "",
+      "summary": "- Checks candidate serving engines against a baseline and can reject throughput gains when latency regresses on individual workloads, with [selected comparison records](https://github.com/EeroEternal/"
+    },
+    {
+      "github_repo": "infinigence/evoinf-evoinfer",
+      "title": "EvoInfer",
+      "source": "lobehub",
+      "year": "",
+      "summary": "- Profiles a running serving engine, hands kernel and decoder-layer tuning to a coding agent, and admits candidates only through controller-run A/B tests before vendoring them behind default-off switc"
+    },
+    {
+      "github_repo": "eeroeternal/evolith",
+      "title": "Evolith",
+      "source": "lobehub",
+      "year": "2026",
+      "summary": "- Retests inference settings with a fresh seed and carries approved changes into the next round, with [paired trials](https://github.com/EeroEternal/evolith/blob/main/docs/ppu-zw810e-dsv41-sail-2026-1"
+    },
+    {
+      "github_repo": "mit-han-lab/evolvinginfra",
+      "title": "Evolving Infra",
+      "source": "lobehub",
+      "year": "2026",
+      "summary": "- Packages SpecPilot's optimization loop as an agent skill that tests engine patches in paired runs, checks speed and output fidelity on unseen requests, and carries a passing version into the next ro"
+    },
+    {
+      "github_repo": "ruc-nlpir/flashrsi",
+      "title": "FlashRSI",
+      "source": "lobehub",
+      "year": "",
+      "summary": "- Shows how harness optimizers select candidates through recorded search histories and file changes in an [experiment explorer](https://ruc-nlpir.github.io/FlashRSI/experiments/) that omits test score"
+    },
+    {
       "github_repo": "eigenformai/habitat",
       "title": "Habitat",
       "source": "lobehub",
@@ -17463,6 +14814,13 @@
       "source": "lobehub",
       "year": "",
       "summary": "- Distills tested bug fixes from multiple coding-agent harnesses and languages into a LoRA adapter, then evaluates it in English and Chinese on 20 held-out SWE-bench Verified tasks."
+    },
+    {
+      "github_repo": "infermatrixlab/inferrsi",
+      "title": "InferRSI",
+      "source": "lobehub",
+      "year": "2026",
+      "summary": "- Tests inference engine edits for quality and speed against a fixed baseline and compares paired runs with and without shared skills, though some results lack public checkpoint links. (2026)"
     },
     {
       "github_repo": "mnemoverse/mcp-memory-server",
@@ -17486,6 +14844,13 @@
       "summary": "- Provides a personal agent runtime that checks edits to its own code and skill files, retains accepted changes on disk, and restores the previous contents when verification fails."
     },
     {
+      "github_repo": "openrsi-foundation/openrsi-index",
+      "title": "OpenRSI Index",
+      "source": "lobehub",
+      "year": "2026",
+      "summary": "- Evaluates successive agent submissions in fresh environments and reports a 2.27× geometric mean speedup for the leading agent across eight SGLang-Omni tasks, while some training tasks require privat"
+    },
+    {
       "github_repo": "openai/frontier-evals",
       "title": "PaperBench",
       "source": "lobehub",
@@ -17493,11 +14858,46 @@
       "summary": "- Evaluates agents on replicating state-of-the-art AI research from paper descriptions. (ICML 2025)"
     },
     {
+      "github_repo": "scaleapi/rsi-benchmark",
+      "title": "RSI Bench",
+      "source": "lobehub",
+      "year": "2026",
+      "summary": "- Evaluates agents on 45 AI research and engineering tasks with three attempts per task and releases [sample tasks](https://github.com/scaleapi/rsi-benchmark/tree/988ce13bacd3069206c1bc075d529a0f154eb"
+    },
+    {
       "github_repo": "sunghunkwag/rsi-bench",
       "title": "RSI-Bench",
       "source": "lobehub",
       "year": "2026",
       "summary": "- Provides an open-source six-axis framework for measuring self-modification depth, improvement trajectories, operator discovery, adaptation, safety, and goal generation. (community framework 2026)"
+    },
+    {
+      "github_repo": "gensi-thuair/rsibench-infra",
+      "title": "RSIBench-Infra: Evaluating AI Agents on Real, Production-Scale Infrastructure Optimization",
+      "source": "lobehub",
+      "year": "2026",
+      "summary": "- Scores the [OCI layers](https://github.com/GenSI-THUAIR/RSIBench-Infra) that coding agents submit against fixed SGLang, vLLM and vLLM-Omni baselines, gating each throughput gain on correctness and c"
+    },
+    {
+      "github_repo": "foundersandcoders/recursive-self-improvement",
+      "title": "Recursive Self-improvement",
+      "source": "lobehub",
+      "year": "",
+      "summary": "- Lets a parent agent rewrite its own sequence of instructions after a failed quiz item and archives the evaluated descendants in a teaching notebook that requires a paid model API."
+    },
+    {
+      "github_repo": "novalis78/battle-training-bench",
+      "title": "battle.training Bench v1.1",
+      "source": "lobehub",
+      "year": "2026",
+      "summary": "- Compares coding agents’ first and final controller submissions against fixed opponents on private maps across [15 valid pilot runs](https://battle.training/bench/v1.1/controlled-edition.json) with u"
+    },
+    {
+      "github_repo": "aznaik/recursive-self-improvement-demo",
+      "title": "recursive-self-improvement-demo",
+      "source": "lobehub",
+      "year": "",
+      "summary": "- Demonstrates a deterministic offline agent that changes three predefined ticket-routing rules and saves a revision only after development and regression checks."
     },
     {
       "github_repo": "scylj1/adias",
@@ -17593,6 +14993,13 @@
     {
       "github_repo": "rightnow-ai/autokernel",
       "title": "AutoKernel",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "summary": ""
+    },
+    {
+      "github_repo": "kuonoda/autoref",
+      "title": "AutoRef",
       "source": "pinkbubblebubble",
       "year": "",
       "summary": ""
