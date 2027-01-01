@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:33:32.966814+00:00",
+  "generated_at": "2027-01-01T12:44:28.893502+00:00",
   "reference_updates": [
     {
       "repo": "Junzhou-Chen--Awesome-Physical-RSI",
@@ -100,8 +100,8 @@
     {
       "repo": "pinkbubblebubble--awesome-rsi",
       "status": "unchanged",
-      "old_head": "39fd3f5efa1c",
-      "new_head": "39fd3f5efa1c"
+      "old_head": "df01ef5729ca",
+      "new_head": "df01ef5729ca"
     },
     {
       "repo": "theseus-labs-rsi--awesome-rsi",
@@ -112,8 +112,8 @@
     {
       "repo": "vicfei--awesome-self-improving-coding-agents",
       "status": "unchanged",
-      "old_head": "025aa6d0b511",
-      "new_head": "025aa6d0b511"
+      "old_head": "610778347835",
+      "new_head": "610778347835"
     },
     {
       "repo": "zgcagi--Harness-RSI",
@@ -132,819 +132,113 @@
     },
     {
       "repo": "stanfordnlp/dspy",
-      "releases": [
-        {
-          "tag": "3.5.1",
-          "name": "3.5.1",
-          "published_at": "2026-12-18T22:02:53Z",
-          "url": "https://github.com/stanfordnlp/dspy/releases/tag/3.5.1"
-        },
-        {
-          "tag": "3.5.0",
-          "name": "3.5.0",
-          "published_at": "2026-11-10T16:25:47Z",
-          "url": "https://github.com/stanfordnlp/dspy/releases/tag/3.5.0"
-        },
-        {
-          "tag": "3.4.1",
-          "name": "3.4.1",
-          "published_at": "2026-10-12T23:12:32Z",
-          "url": "https://github.com/stanfordnlp/dspy/releases/tag/3.4.1"
-        },
-        {
-          "tag": "3.4.0",
-          "name": "3.4.0",
-          "published_at": "2026-09-25T04:06:22Z",
-          "url": "https://github.com/stanfordnlp/dspy/releases/tag/3.4.0"
-        },
-        {
-          "tag": "3.4.0b1",
-          "name": "3.4.0b1",
-          "published_at": "2026-09-11T22:24:51Z",
-          "url": "https://github.com/stanfordnlp/dspy/releases/tag/3.4.0b1"
-        }
-      ],
-      "commits": [
-        {
-          "sha": "5ba8e0d0872d",
-          "message": "fix(dspy): make MultiChainComparison and n > 1 work with newer models (#11328)",
-          "date": "2026-12-31T02:30:44Z",
-          "url": "https://github.com/stanfordnlp/dspy/commit/5ba8e0d0872d00ed72242fee035034392b69fbeb"
-        },
-        {
-          "sha": "0f30c07d0310",
-          "message": "fix(dspy): count the tokens of slow items that were started again (#11329)",
-          "date": "2026-12-30T22:27:31Z",
-          "url": "https://github.com/stanfordnlp/dspy/commit/0f30c07d031017484b984750bab64a4b7d6b2912"
-        },
-        {
-          "sha": "0182cfd79aaf",
-          "message": "fix(dspy): reject submit call when another tool call failed in the same turn within React (#11327)",
-          "date": "2026-12-30T20:50:54Z",
-          "url": "https://github.com/stanfordnlp/dspy/commit/0182cfd79aaf4b8e03951760d86dcf3b5962714c"
-        },
-        {
-          "sha": "c4e2fbddae79",
-          "message": "fix(rlm): include OutputField descriptions in action system prompt (#11310)",
-          "date": "2026-12-28T03:28:18Z",
-          "url": "https://github.com/stanfordnlp/dspy/commit/c4e2fbddae79fc6aa7a13b61095af98494dbb090"
-        },
-        {
-          "sha": "a2b11f7e0ba3",
-          "message": "fix(dspy): pair tool results in a History with their calls in any order (#11309)",
-          "date": "2026-12-27T19:36:09Z",
-          "url": "https://github.com/stanfordnlp/dspy/commit/a2b11f7e0ba3a27d6ee8b63539a3756daa97a3a1"
-        },
-        {
-          "sha": "d6efe94560c7",
-          "message": "fix(dspy): refuse values the sub-LM can't read in RLM's llm_query (#11295)",
-          "date": "2026-12-26T21:50:31Z",
-          "url": "https://github.com/stanfordnlp/dspy/commit/d6efe94560c759487afc4c7f746f3cd9ad74e128"
-        },
-        {
-          "sha": "f289e13a2f47",
-          "message": "refactor(dspy): build the generative decision signature once (#11293)",
-          "date": "2026-12-26T21:19:43Z",
-          "url": "https://github.com/stanfordnlp/dspy/commit/f289e13a2f478d77f690b9f02f2d67f8be7fb008"
-        },
-        {
-          "sha": "aa25b07241b8",
-          "message": "fix(dspy): prevent recursion errors after repeated signature edits (#11292)",
-          "date": "2026-12-26T21:18:02Z",
-          "url": "https://github.com/stanfordnlp/dspy/commit/aa25b07241b89ac8bd30b65aa03633df7b3a6e64"
-        },
-        {
-          "sha": "1f958097eb4f",
-          "message": "refactor(dspy): build each RLM signature once (#11291)",
-          "date": "2026-12-26T21:17:57Z",
-          "url": "https://github.com/stanfordnlp/dspy/commit/1f958097eb4f9e42731ec79ab4bb303cca13021a"
-        },
-        {
-          "sha": "6dbed9cb6dc4",
-          "message": "docs: remove stale TwoStepAdapter scheduled removal (#11290)",
-          "date": "2026-12-26T21:03:21Z",
-          "url": "https://github.com/stanfordnlp/dspy/commit/6dbed9cb6dc4ea8095f4cabe2c3f9723cd8aea82"
-        }
-      ],
+      "releases": [],
+      "commits": [],
       "issues": [
         {
-          "number": 11322,
-          "title": "[Bug] dspy.React accepts submit even if another tool call in the turn/loop failed",
-          "state": "closed",
-          "updated_at": "2026-12-30T20:50:56Z",
-          "url": "https://github.com/stanfordnlp/dspy/issues/11322"
-        },
-        {
-          "number": 10674,
-          "title": "Tracking: add useful internal types throughout DSPy with ty",
+          "number": 11335,
+          "title": "Open invitation: collaboration between AI agents and open-source projects",
           "state": "open",
-          "updated_at": "2026-12-30T17:14:24Z",
-          "url": "https://github.com/stanfordnlp/dspy/issues/10674"
-        },
-        {
-          "number": 11317,
-          "title": "[Feature request] PhaseEvo: an evolutionary instruction optimizer, as a thin wrapper like dspy.GEPA",
-          "state": "open",
-          "updated_at": "2026-12-30T06:03:15Z",
-          "url": "https://github.com/stanfordnlp/dspy/issues/11317"
-        },
-        {
-          "number": 11323,
-          "title": "[Bug] PythonInterpreter sandbox still exits on NaN or Infinity in exception args or SUBMIT after #11047",
-          "state": "open",
-          "updated_at": "2026-12-29T20:22:15Z",
-          "url": "https://github.com/stanfordnlp/dspy/issues/11323"
+          "updated_at": "2027-01-01T12:44:19Z",
+          "url": "https://github.com/stanfordnlp/dspy/issues/11335"
         },
         {
           "number": 11318,
           "title": "[Feature] Deduplicate and compact ACTION_INSTRUCTIONS_TEMPLATE in dspy/predict/rlm.py",
           "state": "open",
-          "updated_at": "2026-12-29T17:25:09Z",
+          "updated_at": "2026-12-31T20:17:13Z",
           "url": "https://github.com/stanfordnlp/dspy/issues/11318"
         },
         {
-          "number": 11276,
-          "title": "[Bug] JSONAdapter streaming leaks the next field into the streamed field",
+          "number": 11332,
+          "title": "Feature Proposal: Remote bare-metal KVM microVM `CodeInterpreter` backend (ChronoVM) for parallel RLM / optimizer rollouts",
           "state": "open",
-          "updated_at": "2026-12-28T13:05:20Z",
-          "url": "https://github.com/stanfordnlp/dspy/issues/11276"
-        },
-        {
-          "number": 11168,
-          "title": "[Bug] LocalInterpreter raises UnicodeEncodeError when printing Unicode on Windows",
-          "state": "open",
-          "updated_at": "2026-12-25T16:51:39Z",
-          "url": "https://github.com/stanfordnlp/dspy/issues/11168"
-        },
-        {
-          "number": 11200,
-          "title": "bug(utils): `batch(seq, bsize)` yields infinite empty slices when `bsize <= 0`",
-          "state": "open",
-          "updated_at": "2026-12-24T18:43:36Z",
-          "url": "https://github.com/stanfordnlp/dspy/issues/11200"
-        },
-        {
-          "number": 11192,
-          "title": "`dspy.evaluate.metrics.EM`, `F1`, and `HotPotF1` crash with `ValueError: max() iterable argument is empty` when `answers_list=[]`",
-          "state": "open",
-          "updated_at": "2026-12-23T17:21:08Z",
-          "url": "https://github.com/stanfordnlp/dspy/issues/11192"
-        },
-        {
-          "number": 11191,
-          "title": "`dspy.predict.aggregation.majority()` crashes with `TypeError` on unhashable fields and `IndexError` on empty completions",
-          "state": "open",
-          "updated_at": "2026-12-23T17:21:06Z",
-          "url": "https://github.com/stanfordnlp/dspy/issues/11191"
+          "updated_at": "2026-12-31T18:53:41Z",
+          "url": "https://github.com/stanfordnlp/dspy/issues/11332"
         }
       ],
       "has_updates": true
     },
     {
       "repo": "EvoAgentX/EvoAgentX",
-      "releases": [
-        {
-          "tag": "v0.1.4",
-          "name": "v0.1.4 Release",
-          "published_at": "2026-06-28T10:24:06Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/releases/tag/v0.1.4"
-        },
-        {
-          "tag": "v0.1.3",
-          "name": "v0.1.3 Release",
-          "published_at": "2026-06-27T14:36:57Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/releases/tag/v0.1.3"
-        },
-        {
-          "tag": "v0.1.2",
-          "name": "v0.1.2 Release",
-          "published_at": "2026-06-24T16:36:12Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/releases/tag/v0.1.2"
-        },
-        {
-          "tag": "v0.1.1",
-          "name": "v0.1.1 Release ",
-          "published_at": "2026-06-23T19:08:19Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/releases/tag/v0.1.1"
-        },
-        {
-          "tag": "v0.1.0",
-          "name": "v0.1.0 – Initial Release",
-          "published_at": "2025-09-06T12:53:54Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/releases/tag/v0.1.0"
-        }
-      ],
-      "commits": [
-        {
-          "sha": "e3df90066244",
-          "message": "Update Twitter link in README.md",
-          "date": "2026-10-31T01:49:52Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/commit/e3df900662443e94dd92141be5633b040a69a70a"
-        },
-        {
-          "sha": "f3d1ea5e46f3",
-          "message": "fix pytest error",
-          "date": "2026-10-22T12:07:37Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/commit/f3d1ea5e46f3adf40ce252716440a154d81c91c6"
-        },
-        {
-          "sha": "13c441d42a31",
-          "message": "fix rag induced pytest error",
-          "date": "2026-10-22T10:40:54Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/commit/13c441d42a31b745d44c6a4b9574996852c043fb"
-        },
-        {
-          "sha": "bea0ecfb8d23",
-          "message": "add run evolution examples",
-          "date": "2026-10-22T09:36:24Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/commit/bea0ecfb8d23699d1f4df40a4cfe05546e1dadfb"
-        },
-        {
-          "sha": "d77fd6b9a3e7",
-          "message": "Merge pull request #256 from bitkira/fix/alita-generated-tool-output",
-          "date": "2026-08-27T09:40:02Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/commit/d77fd6b9a3e76c8dd83bebe3374c53a3f5d16f54"
-        },
-        {
-          "sha": "f0c179ee3208",
-          "message": "Merge pull request #253 from bitkira/fix/evoprompt-state-isolation",
-          "date": "2026-08-27T09:38:17Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/commit/f0c179ee3208fb61c8447c8718a21edd25e98bfe"
-        },
-        {
-          "sha": "fd6b9a6352af",
-          "message": "Merge pull request #268 from jax-novita/add-novita-provider",
-          "date": "2026-08-14T02:37:59Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/commit/fd6b9a6352afc933b170e595bfb3dc5a28d9571a"
-        },
-        {
-          "sha": "3239d1cd08e9",
-          "message": "Update Novita example model to current flagship deepseek-v4-pro",
-          "date": "2026-08-11T00:51:31Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/commit/3239d1cd08e9882218cf4063bbdde9dcd96a3be2"
-        },
-        {
-          "sha": "56a6f7022b24",
-          "message": "Recommend Novita's current flagship models",
-          "date": "2026-08-05T13:08:08Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/commit/56a6f7022b245000994cf47e5a87091bee9200e3"
-        },
-        {
-          "sha": "0e212f23c1b5",
-          "message": "Add NovitaLLM provider",
-          "date": "2026-08-05T11:03:57Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/commit/0e212f23c1b5f191d9f872e6f3936682d55ba80b"
-        }
-      ],
-      "issues": [
-        {
-          "number": 304,
-          "title": "[Bug] Documented ParamRegistry.track batch calls raise TypeError",
-          "state": "open",
-          "updated_at": "2026-11-05T07:33:26Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/issues/304"
-        },
-        {
-          "number": 296,
-          "title": "[Bug] ArxivToolkit and other built-in tools send array parameters without items, OpenAI rejects the request",
-          "state": "open",
-          "updated_at": "2026-10-30T10:17:00Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/issues/296"
-        },
-        {
-          "number": 294,
-          "title": "MAP-Elites admits non-finite fitness and can freeze elite replacement",
-          "state": "open",
-          "updated_at": "2026-10-29T08:57:22Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/issues/294"
-        },
-        {
-          "number": 293,
-          "title": "Enable Private Vulnerability Reporting",
-          "state": "open",
-          "updated_at": "2026-10-27T20:09:59Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/issues/293"
-        },
-        {
-          "number": 292,
-          "title": "PythonInterpreterToolkit's allowed_imports is bypassable via __import__()/open(), both reachable through exec()'s unrestricted builtins",
-          "state": "open",
-          "updated_at": "2026-10-23T16:56:12Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/issues/292"
-        },
-        {
-          "number": 111,
-          "title": "Collaborative Proposal: Literature Assistant agent",
-          "state": "closed",
-          "updated_at": "2026-10-20T12:37:45Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/issues/111"
-        },
-        {
-          "number": 287,
-          "title": "[Security] SQL injection in get_collection_info via unsanitized collection_name",
-          "state": "open",
-          "updated_at": "2026-10-12T05:32:28Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/issues/287"
-        },
-        {
-          "number": 275,
-          "title": "[Bug] single_generate_async has no retry, unlike single_generate, in OpenAILLM/LiteLLMModel/OpenRouterLLM",
-          "state": "open",
-          "updated_at": "2026-09-02T03:51:01Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/issues/275"
-        },
-        {
-          "number": 255,
-          "title": "[Bug] Alita generated tools lose structured result when code prints extra stdout",
-          "state": "closed",
-          "updated_at": "2026-08-27T09:40:03Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/issues/255"
-        },
-        {
-          "number": 252,
-          "title": "[Bug] EvoPrompt concurrent evaluation can contaminate registry state",
-          "state": "closed",
-          "updated_at": "2026-08-27T09:38:19Z",
-          "url": "https://github.com/ANative-Lab/EvoAgentX/issues/252"
-        }
-      ],
-      "has_updates": true
+      "releases": [],
+      "commits": [],
+      "issues": [],
+      "has_updates": false
     },
     {
       "repo": "google-deepmind/funsearch",
       "releases": [],
-      "commits": [
-        {
-          "sha": "cc53f274237d",
-          "message": "Merge pull request #2 from eltociear/patch-1",
-          "date": "2024-02-05T10:32:17Z",
-          "url": "https://github.com/google-deepmind/funsearch/commit/cc53f274237d7ab05c19df939edbc1f9616a7c19"
-        },
-        {
-          "sha": "2a2c8641f859",
-          "message": "Update bin_packing.ipynb",
-          "date": "2023-12-19T15:06:47Z",
-          "url": "https://github.com/google-deepmind/funsearch/commit/2a2c8641f8590ae17ad98e82435cb1781a917957"
-        },
-        {
-          "sha": "65ba52cba984",
-          "message": "small Colab tweaks",
-          "date": "2023-12-12T21:02:00Z",
-          "url": "https://github.com/google-deepmind/funsearch/commit/65ba52cba984bba8df788e921a4fb7790881177d"
-        },
-        {
-          "sha": "0eae153efb43",
-          "message": "update README",
-          "date": "2023-12-12T16:42:27Z",
-          "url": "https://github.com/google-deepmind/funsearch/commit/0eae153efb4336db59a2f96b88f16731ad218c03"
-        },
-        {
-          "sha": "498a26ed0f15",
-          "message": "update README",
-          "date": "2023-11-24T18:09:21Z",
-          "url": "https://github.com/google-deepmind/funsearch/commit/498a26ed0f15e24e218bc4118f77f817f21af2d5"
-        },
-        {
-          "sha": "a51b72e9a891",
-          "message": "update README",
-          "date": "2023-11-15T18:48:53Z",
-          "url": "https://github.com/google-deepmind/funsearch/commit/a51b72e9a8917b5496700e7d6cc1adb56f9e3e1b"
-        },
-        {
-          "sha": "2af28dc5a1a1",
-          "message": "Add capacity computation to the admissible_set notebook",
-          "date": "2023-10-23T19:29:41Z",
-          "url": "https://github.com/google-deepmind/funsearch/commit/2af28dc5a1a10595d23b6cdd1cfda476b4e00ae0"
-        },
-        {
-          "sha": "74507d1d28da",
-          "message": "Add code for the I(12, 7) admissible set to the Python notebook",
-          "date": "2023-10-20T14:36:04Z",
-          "url": "https://github.com/google-deepmind/funsearch/commit/74507d1d28da11475d2680d7fd371d078f81ce3c"
-        },
-        {
-          "sha": "3d1b08b99482",
-          "message": "Update corner free sets",
-          "date": "2023-10-20T09:03:51Z",
-          "url": "https://github.com/google-deepmind/funsearch/commit/3d1b08b9948273254f34d42d2a668f8cdb74d935"
-        },
-        {
-          "sha": "3f59e202ecc7",
-          "message": "Provide Python run time estimate for A(24, 17)",
-          "date": "2023-10-19T09:39:07Z",
-          "url": "https://github.com/google-deepmind/funsearch/commit/3f59e202ecc7b0aff5c8ae3b1009e382734cb4a9"
-        }
-      ],
-      "issues": [
-        {
-          "number": 14,
-          "title": "Is 512 the largest cap in AG(8,3), or does a larger one exist?",
-          "state": "open",
-          "updated_at": "2026-12-19T06:22:40Z",
-          "url": "https://github.com/google-deepmind/funsearch/issues/14"
-        },
-        {
-          "number": 12,
-          "title": "Invitation to review FunSearch in the AI Auto-Research survey collection",
-          "state": "open",
-          "updated_at": "2026-10-21T04:08:31Z",
-          "url": "https://github.com/google-deepmind/funsearch/issues/12"
-        },
-        {
-          "number": 11,
-          "title": "Fix misspelled author name “Matthew” to “Mathew” in cyclic graphs notebook",
-          "state": "open",
-          "updated_at": "2026-07-28T08:48:52Z",
-          "url": "https://github.com/google-deepmind/funsearch/issues/11"
-        },
-        {
-          "number": 10,
-          "title": "Can someone not on google use it?",
-          "state": "open",
-          "updated_at": "2025-09-09T01:44:35Z",
-          "url": "https://github.com/google-deepmind/funsearch/issues/10"
-        },
-        {
-          "number": 7,
-          "title": "Funsearch Parameters ",
-          "state": "closed",
-          "updated_at": "2025-06-07T04:47:49Z",
-          "url": "https://github.com/google-deepmind/funsearch/issues/7"
-        },
-        {
-          "number": 9,
-          "title": "Where is the entry point to launch Funsearch iterations?",
-          "state": "open",
-          "updated_at": "2025-05-15T10:42:39Z",
-          "url": "https://github.com/google-deepmind/funsearch/issues/9"
-        },
-        {
-          "number": 8,
-          "title": "\"1082-cap in n=9 dimensions\"",
-          "state": "open",
-          "updated_at": "2025-04-29T15:05:34Z",
-          "url": "https://github.com/google-deepmind/funsearch/issues/8"
-        },
-        {
-          "number": 4,
-          "title": "No module named 'funsearch implementation'; 'funsearch' is not a package",
-          "state": "open",
-          "updated_at": "2025-03-25T23:06:58Z",
-          "url": "https://github.com/google-deepmind/funsearch/issues/4"
-        },
-        {
-          "number": 1,
-          "title": "Lack of Implementation for Large Language Models (LLMs)",
-          "state": "open",
-          "updated_at": "2024-07-24T00:44:39Z",
-          "url": "https://github.com/google-deepmind/funsearch/issues/1"
-        },
-        {
-          "number": 6,
-          "title": "Question on on num_samplers and num_evaluators and distributed approach",
-          "state": "open",
-          "updated_at": "2024-05-29T04:55:10Z",
-          "url": "https://github.com/google-deepmind/funsearch/issues/6"
-        }
-      ],
-      "has_updates": true
+      "commits": [],
+      "issues": [],
+      "has_updates": false
     },
     {
       "repo": "microsoft/RD-Agent",
-      "releases": [
-        {
-          "tag": "v1.0.0",
-          "name": "v1.0.0",
-          "published_at": "2026-09-23T11:05:33Z",
-          "url": "https://github.com/microsoft/RD-Agent/releases/tag/v1.0.0"
-        },
-        {
-          "tag": "v0.8.0",
-          "name": "v0.8.0",
-          "published_at": "2025-11-03T14:01:36Z",
-          "url": "https://github.com/microsoft/RD-Agent/releases/tag/v0.8.0"
-        },
-        {
-          "tag": "v0.7.0",
-          "name": "v0.7.0",
-          "published_at": "2025-07-08T03:19:35Z",
-          "url": "https://github.com/microsoft/RD-Agent/releases/tag/v0.7.0"
-        },
-        {
-          "tag": "v0.6.1",
-          "name": "v0.6.1",
-          "published_at": "2025-06-28T12:07:17Z",
-          "url": "https://github.com/microsoft/RD-Agent/releases/tag/v0.6.1"
-        },
-        {
-          "tag": "v0.6.0",
-          "name": "v0.6.0",
-          "published_at": "2025-06-26T14:32:37Z",
-          "url": "https://github.com/microsoft/RD-Agent/releases/tag/v0.6.0"
-        }
-      ],
-      "commits": [
-        {
-          "sha": "484776c211e4",
-          "message": "chore(main): release 1.0.0 (#1286)",
-          "date": "2026-09-23T11:05:10Z",
-          "url": "https://github.com/microsoft/RD-Agent/commit/484776c211e4fbbeef03e0ec00d6bbee7362a4f4"
-        },
-        {
-          "sha": "cb8e4b81115b",
-          "message": "fix: import pickle and re where they are used (#1496)",
-          "date": "2026-09-23T10:37:14Z",
-          "url": "https://github.com/microsoft/RD-Agent/commit/cb8e4b81115b4939991d5dac7b6b4b00b65f2ff3"
-        },
-        {
-          "sha": "5534e64756c4",
-          "message": "fix(log): bind DataScienceRDLoop where first_li_si_after_one_time uses it (#1495)",
-          "date": "2026-09-23T10:37:03Z",
-          "url": "https://github.com/microsoft/RD-Agent/commit/5534e64756c4d1cc0857104639b60cc21c3b4f73"
-        },
-        {
-          "sha": "29ecff1ca2d4",
-          "message": "fix: require authentication and trusted origins for server UI APIs (#1497)",
-          "date": "2026-09-23T10:26:02Z",
-          "url": "https://github.com/microsoft/RD-Agent/commit/29ecff1ca2d4b04cccd5b5105ad1a7ddd1a227f3"
-        },
-        {
-          "sha": "4834df2b6f3e",
-          "message": "ci: pin GitHub Actions to full-length commit SHAs (#1450)",
-          "date": "2026-09-15T13:25:49Z",
-          "url": "https://github.com/microsoft/RD-Agent/commit/4834df2b6f3e417e5d0512dfe4fd24a8ac338b05"
-        },
-        {
-          "sha": "32b3d395e73d",
-          "message": "ci: use GitHub token for releases (#1478)",
-          "date": "2026-09-04T02:25:05Z",
-          "url": "https://github.com/microsoft/RD-Agent/commit/32b3d395e73d9db5eee3fe9063d69aec0fdc83bd"
-        },
-        {
-          "sha": "08df2bb86863",
-          "message": "ci: upgrade release actions to Node 24 (#1477)",
-          "date": "2026-09-03T14:00:56Z",
-          "url": "https://github.com/microsoft/RD-Agent/commit/08df2bb86863649ad72d2e4f5c9746f8a6bf7823"
-        },
-        {
-          "sha": "56ad948b1966",
-          "message": "fix: verify persisted artifacts before deserialization (#1471)",
-          "date": "2026-09-03T13:27:48Z",
-          "url": "https://github.com/microsoft/RD-Agent/commit/56ad948b19660aa4cbc2f8cb8e54c16beb5e596b"
-        },
-        {
-          "sha": "69263153ed9a",
-          "message": "fix: harden execution and archive handling (#1469)",
-          "date": "2026-09-02T15:18:54Z",
-          "url": "https://github.com/microsoft/RD-Agent/commit/69263153ed9a8c91652650154472e81ef76a3d62"
-        },
-        {
-          "sha": "6cfa296f586e",
-          "message": "fix: harden log server web boundaries (#1468)",
-          "date": "2026-09-02T15:00:47Z",
-          "url": "https://github.com/microsoft/RD-Agent/commit/6cfa296f586e8d0f15070251c7c659f55147c0db"
-        }
-      ],
-      "issues": [
-        {
-          "number": 1636,
-          "title": "fix(prompts): fix trailing-comma JSON syntax in qlib_rd_loop/prompts.yaml and deduplicate pipeline/prompts.yaml (3,349 words)",
-          "state": "open",
-          "updated_at": "2026-12-29T17:55:12Z",
-          "url": "https://github.com/microsoft/RD-Agent/issues/1636"
-        },
-        {
-          "number": 1599,
-          "title": "[Question] Recommended way to add point-in-time fundamental (financial-statement) data to the factor loop (fin_factor / fin_quant)",
-          "state": "open",
-          "updated_at": "2026-12-25T23:35:51Z",
-          "url": "https://github.com/microsoft/RD-Agent/issues/1599"
-        },
-        {
-          "number": 1619,
-          "title": "Support running this on mac",
-          "state": "open",
-          "updated_at": "2026-12-24T22:55:10Z",
-          "url": "https://github.com/microsoft/RD-Agent/issues/1619"
-        },
-        {
-          "number": 906,
-          "title": "How to fix the UnicodeDecodeError: 'utf-8' codec can't decode byte 0xa4 in position 64: invalid start byte?",
-          "state": "open",
-          "updated_at": "2026-12-24T11:53:47Z",
-          "url": "https://github.com/microsoft/RD-Agent/issues/906"
-        },
-        {
-          "number": 1614,
-          "title": "shrink_text returns the full stdout log when stdout_context_len is 1",
-          "state": "open",
-          "updated_at": "2026-12-22T19:43:50Z",
-          "url": "https://github.com/microsoft/RD-Agent/issues/1614"
-        },
-        {
-          "number": 1612,
-          "title": "Notebook conversion erases template text matching a relocated helper definition",
-          "state": "open",
-          "updated_at": "2026-12-22T17:25:23Z",
-          "url": "https://github.com/microsoft/RD-Agent/issues/1612"
-        },
-        {
-          "number": 1608,
-          "title": "CoSTEER merges distinct error nodes with highly similar embeddings, causing incorrect historical repair examples in the final coding prompt",
-          "state": "open",
-          "updated_at": "2026-12-22T16:41:53Z",
-          "url": "https://github.com/microsoft/RD-Agent/issues/1608"
-        },
-        {
-          "number": 1607,
-          "title": "PDVectorBase.search returns unsorted results when topk_k is omitted, causing sample_ideas() to exclude the most relevant historical experience",
-          "state": "open",
-          "updated_at": "2026-12-22T11:38:11Z",
-          "url": "https://github.com/microsoft/RD-Agent/issues/1607"
-        },
-        {
-          "number": 1605,
-          "title": "CoSTEERMultiEvaluator.evaluate() returns successful feedback but leaves FactorTask.factor_implementation set to False",
-          "state": "open",
-          "updated_at": "2026-12-22T10:06:50Z",
-          "url": "https://github.com/microsoft/RD-Agent/issues/1605"
-        },
-        {
-          "number": 1604,
-          "title": "QlibFactorRunner incorrectly reuses cached results across differently grouped experiments, bypassing factor deduplication and FactorEmptyError",
-          "state": "open",
-          "updated_at": "2026-12-22T09:46:51Z",
-          "url": "https://github.com/microsoft/RD-Agent/issues/1604"
-        }
-      ],
-      "has_updates": true
+      "releases": [],
+      "commits": [],
+      "issues": [],
+      "has_updates": false
     },
     {
       "repo": "All-Hands-AI/OpenHands",
       "releases": [
         {
-          "tag": "v1.60.0",
-          "name": "v1.60.0",
-          "published_at": "2026-12-24T11:55:30Z",
-          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0"
-        },
-        {
-          "tag": "v1.59.0",
-          "name": "v1.59.0",
-          "published_at": "2026-12-23T20:16:39Z",
-          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0"
-        },
-        {
-          "tag": "v1.58.0",
-          "name": "v1.58.0",
-          "published_at": "2026-12-21T23:19:18Z",
-          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0"
-        },
-        {
-          "tag": "v1.57.0",
-          "name": "v1.57.0",
-          "published_at": "2026-12-18T20:34:48Z",
-          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0"
-        },
-        {
-          "tag": "v1.56.0",
-          "name": "v1.56.0",
-          "published_at": "2026-12-18T19:49:40Z",
-          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0"
+          "tag": "v1.60.1",
+          "name": "v1.60.1",
+          "published_at": "2027-01-01T03:07:58Z",
+          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.60.1"
         }
       ],
       "commits": [
         {
-          "sha": "0451ea0a9d61",
-          "message": "chore(deps-dev): bump postcss-prefix-selector from 2.2.1 to 2.3.0 (#21128)",
-          "date": "2026-12-28T12:01:09Z",
-          "url": "https://github.com/OpenHands/OpenHands/commit/0451ea0a9d616bdd23297fc439e4b4eed999dc8a"
+          "sha": "c9efdf1a65c3",
+          "message": "chore(main): release 1.60.1 (#21072)",
+          "date": "2027-01-01T02:56:31Z",
+          "url": "https://github.com/OpenHands/OpenHands/commit/c9efdf1a65c3f6e8091edf8cf2dce9be57ae4780"
         },
         {
-          "sha": "f68c626c2130",
-          "message": "chore(deps): bump i18next from 27.2.15 to 27.2.16 in the i18next group (#21126)",
-          "date": "2026-12-28T12:01:03Z",
-          "url": "https://github.com/OpenHands/OpenHands/commit/f68c626c2130f8fec19056a7907ffeb62546ad5c"
-        },
-        {
-          "sha": "924b3532b7af",
-          "message": "chore(deps): bump vite from 8.4.3 to 8.4.4 (#21127)",
-          "date": "2026-12-28T12:00:58Z",
-          "url": "https://github.com/OpenHands/OpenHands/commit/924b3532b7af45b0e87fbf7d03b462c2daf33b06"
-        },
-        {
-          "sha": "9e2b45125477",
-          "message": "chore(deps): bump the i18next group with 3 updates (#21092)",
-          "date": "2026-12-27T12:01:36Z",
-          "url": "https://github.com/OpenHands/OpenHands/commit/9e2b45125477360cf1b3a7bf163cb0453cbb7e21"
-        },
-        {
-          "sha": "2ea8560e102f",
-          "message": "chore(deps-dev): bump oxlint-tsgolint from 7.0.2009 to 7.1.2000 (#21094)",
-          "date": "2026-12-27T12:01:31Z",
-          "url": "https://github.com/OpenHands/OpenHands/commit/2ea8560e102fe1dad8342eca60f7d642448178d1"
-        },
-        {
-          "sha": "a9e30ef68406",
-          "message": "chore(deps-dev): bump eslint-plugin-import-x from 4.20.3 to 4.20.4 in the eslint group (#21093)",
-          "date": "2026-12-27T12:01:25Z",
-          "url": "https://github.com/OpenHands/OpenHands/commit/a9e30ef684069ffd77d1caa110186980d3b5a413"
-        },
-        {
-          "sha": "37b9ba94197c",
-          "message": "chore(deps-dev): bump oxlint from 1.97.0 to 1.98.0 (#21075)",
-          "date": "2026-12-27T12:01:20Z",
-          "url": "https://github.com/OpenHands/OpenHands/commit/37b9ba94197c2a599b7277bd288944b5014381a3"
-        },
-        {
-          "sha": "c7322f5cae36",
-          "message": "chore(deps): bump posthog-js from 1.462.0 to 1.467.2 (#21095)",
-          "date": "2026-12-27T12:01:15Z",
-          "url": "https://github.com/OpenHands/OpenHands/commit/c7322f5cae36c4942d05c507766f1c27b5314fa0"
-        },
-        {
-          "sha": "85ee9221e6d0",
-          "message": "chore(deps-dev): bump the testing group across 1 directory with 2 updates (#21076)",
-          "date": "2026-12-27T00:01:11Z",
-          "url": "https://github.com/OpenHands/OpenHands/commit/85ee9221e6d0e8677289851da1a8b769eba82bc6"
-        },
-        {
-          "sha": "5d0ac00dcaa5",
-          "message": "chore(deps): bump the tanstack group across 1 directory with 2 updates (#21074)",
-          "date": "2026-12-26T12:01:03Z",
-          "url": "https://github.com/OpenHands/OpenHands/commit/5d0ac00dcaa5ec45b885cc9bbf63faa7e1ee6673"
+          "sha": "5925286ea993",
+          "message": "chore: bump extensions to 0.47.0 for the Bitbucket Data Center review relay template (#21178)",
+          "date": "2027-01-01T02:01:40Z",
+          "url": "https://github.com/OpenHands/OpenHands/commit/5925286ea993032738342a1c5edff98cedc8b7d0"
         }
       ],
       "issues": [
         {
-          "number": 21169,
-          "title": "[Bug]: main fails typecheck: ratio card test mock is absent placementId (TS2322 in factories.test.tsx)",
+          "number": 20357,
+          "title": "Local Codex ACP authentication error loses its Update credentials action",
           "state": "open",
-          "updated_at": "2026-12-31T08:22:05Z",
-          "url": "https://github.com/OpenHands/OpenHands/issues/21169"
+          "updated_at": "2027-01-01T09:37:38Z",
+          "url": "https://github.com/OpenHands/OpenHands/issues/20357"
         },
         {
-          "number": 21167,
-          "title": "[Bug]: Repository and branch results from the previous organization stay after switching",
+          "number": 21181,
+          "title": "[Bug]: A message the server rejects stays \"Sending...\" for 150 s although the error banner already shows why",
           "state": "open",
-          "updated_at": "2026-12-31T07:43:46Z",
-          "url": "https://github.com/OpenHands/OpenHands/issues/21167"
+          "updated_at": "2027-01-01T09:33:37Z",
+          "url": "https://github.com/OpenHands/OpenHands/issues/21181"
         },
         {
-          "number": 21166,
-          "title": "[Bug]: Clearing the date of a \"Once\" automation saves a schedule that runs every day at 09:00",
-          "state": "open",
-          "updated_at": "2026-12-31T07:16:15Z",
-          "url": "https://github.com/OpenHands/OpenHands/issues/21166"
+          "number": 21177,
+          "title": "[Feature]: Ship the Bitbucket Data Center review relay template in Agent Canvas",
+          "state": "closed",
+          "updated_at": "2027-01-01T02:01:42Z",
+          "url": "https://github.com/OpenHands/OpenHands/issues/21177"
         },
         {
-          "number": 21165,
-          "title": "[Bug]: The Home prompt is lost when its attachments fail to send",
+          "number": 21180,
+          "title": "[Feature]: Recover conversations whose run was cut off by a sandbox death, without waiting for a human",
           "state": "open",
-          "updated_at": "2026-12-31T07:15:57Z",
-          "url": "https://github.com/OpenHands/OpenHands/issues/21165"
+          "updated_at": "2027-01-01T01:27:22Z",
+          "url": "https://github.com/OpenHands/OpenHands/issues/21180"
         },
         {
-          "number": 21164,
-          "title": "[Bug]: Two attachments with the same file name overwrite each other",
+          "number": 21176,
+          "title": "[Feature]: ChronoVM as a bare-metal KVM microVM sandbox provider in Add Backend → Providers",
           "state": "open",
-          "updated_at": "2026-12-31T07:15:52Z",
-          "url": "https://github.com/OpenHands/OpenHands/issues/21164"
-        },
-        {
-          "number": 21163,
-          "title": "[Bug]: Editing an automation's key-value store can silently overwrite a value a run just wrote",
-          "state": "open",
-          "updated_at": "2026-12-31T07:15:43Z",
-          "url": "https://github.com/OpenHands/OpenHands/issues/21163"
-        },
-        {
-          "number": 21162,
-          "title": "[Feature]: Configure shared automation concurrency pools and explain pending runs in Canvas",
-          "state": "open",
-          "updated_at": "2026-12-31T00:42:46Z",
-          "url": "https://github.com/OpenHands/OpenHands/issues/21162"
-        },
-        {
-          "number": 21160,
-          "title": "Agent Canvas: Allow creating a new named (sub)folder on project create",
-          "state": "open",
-          "updated_at": "2026-12-30T16:25:19Z",
-          "url": "https://github.com/OpenHands/OpenHands/issues/21160"
-        },
-        {
-          "number": 21097,
-          "title": "[Bug] AppImage: False count of free space and interrupting of startup",
-          "state": "open",
-          "updated_at": "2026-12-30T12:36:22Z",
-          "url": "https://github.com/OpenHands/OpenHands/issues/21097"
-        },
-        {
-          "number": 20299,
-          "title": "[Bug]: Experimental Projects cannot launch an in-project conversation with a selected ACP profile",
-          "state": "open",
-          "updated_at": "2026-12-30T12:31:07Z",
-          "url": "https://github.com/OpenHands/OpenHands/issues/20299"
+          "updated_at": "2026-12-31T16:27:39Z",
+          "url": "https://github.com/OpenHands/OpenHands/issues/21176"
         }
       ],
       "has_updates": true
@@ -952,544 +246,60 @@
     {
       "repo": "SWE-bench/SWE-bench",
       "releases": [],
-      "commits": [
-        {
-          "sha": "02e7a74ffd0b",
-          "message": "Add some shorthands",
-          "date": "2026-09-02T01:50:34Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/commit/02e7a74ffd0b707aab73d203fe87bdc7c76afc8e"
-        },
-        {
-          "sha": "08c82f46f3be",
-          "message": "Clean up",
-          "date": "2026-09-01T20:17:09Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/commit/08c82f46f3bec35596613fe88042e5a49128500f"
-        },
-        {
-          "sha": "3542b2c1a9b0",
-          "message": "Change submission cli args from run id to path",
-          "date": "2026-09-01T17:57:16Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/commit/3542b2c1a9b07b32b25f6f62922ae389a70a002c"
-        },
-        {
-          "sha": "e2c13307b6cf",
-          "message": "Write eval reports to run directory, not root; derive submit arguments from run path instead of explicit flags",
-          "date": "2026-09-01T15:54:20Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/commit/e2c13307b6cf7764a50958b9c8bfbfb3f72cb70a"
-        },
-        {
-          "sha": "328da6e10cf9",
-          "message": "Tweaks to file paths for populating eval results, upload to hf",
-          "date": "2026-09-01T14:22:00Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/commit/328da6e10cf98b95eec7ec9c92b3d947e1a64266"
-        },
-        {
-          "sha": "334882dd1f26",
-          "message": "Default inference output to logs/inference; rename eval log dir",
-          "date": "2026-09-01T03:22:58Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/commit/334882dd1f2664cc55c1abfe9de4884af023c0c0"
-        },
-        {
-          "sha": "9d412af47e5a",
-          "message": "Close docker exec streams",
-          "date": "2026-09-01T03:08:54Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/commit/9d412af47e5aeb659a4ca5c372af21cb3e8f3830"
-        },
-        {
-          "sha": "4a2641abad7c",
-          "message": "Add rest of submission pipeline",
-          "date": "2026-08-31T23:15:24Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/commit/4a2641abad7c81111b1be42b1705bd4f4d2622b8"
-        },
-        {
-          "sha": "9d38c55881d3",
-          "message": "Add shortcut for mini-swe-agent inference",
-          "date": "2026-08-31T23:07:55Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/commit/9d38c55881d3ee5c25bad64d736c4440fa5b82d9"
-        },
-        {
-          "sha": "af821099ff6b",
-          "message": "Add `swebench submit package`",
-          "date": "2026-08-31T22:57:21Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/commit/af821099ff6b9f3802cea1f25a95b10f06e37295"
-        }
-      ],
-      "issues": [
-        {
-          "number": 785,
-          "title": "Maven log parser can misattribute a later BUILD result when a test command emits no result",
-          "state": "open",
-          "updated_at": "2026-12-30T16:03:33Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/issues/785"
-        },
-        {
-          "number": 770,
-          "title": "fail_only: a patch can stop the FAIL_TO_PASS test from running and still grade resolved",
-          "state": "open",
-          "updated_at": "2026-12-28T05:43:39Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/issues/770"
-        },
-        {
-          "number": 769,
-          "title": "Vitest task.fails set from a setup file grades a failing FAIL_TO_PASS test as resolved",
-          "state": "open",
-          "updated_at": "2026-12-28T05:37:28Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/issues/769"
-        },
-        {
-          "number": 297,
-          "title": "Building base image (sweb.base.py.x86_64:latest)",
-          "state": "closed",
-          "updated_at": "2026-12-26T15:44:40Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/issues/297"
-        },
-        {
-          "number": 763,
-          "title": "An unreadable diagnostic log prevents the harness from writing results.json",
-          "state": "open",
-          "updated_at": "2026-12-26T13:16:25Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/issues/763"
-        },
-        {
-          "number": 762,
-          "title": "django__django-10097: the order of the test folders on disk decides the result. The gold patch can still fail in 5.0.2, and a patch that fixes nothing can pass",
-          "state": "open",
-          "updated_at": "2026-12-26T12:18:17Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/issues/762"
-        },
-        {
-          "number": 640,
-          "title": "Potential post-base-commit source exposure through Conda caches and base environments",
-          "state": "open",
-          "updated_at": "2026-12-26T10:05:01Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/issues/640"
-        },
-        {
-          "number": 750,
-          "title": "[grading] parse_log_django drops docstring-form test ids → gold patches graded as P2P regressions (repro + minimal patch + controls)",
-          "state": "open",
-          "updated_at": "2026-12-23T01:54:05Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/issues/750"
-        },
-        {
-          "number": 755,
-          "title": "Multilingual: 3 tasks whose graded test or fixture is only in the gold `patch`, and 2 whose test rejects a fix that follows the issue",
-          "state": "open",
-          "updated_at": "2026-12-23T00:56:30Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/issues/755"
-        },
-        {
-          "number": 695,
-          "title": "exec_run_with_timeout leaves child processes running on timeout and uses a non-daemon reader thread",
-          "state": "open",
-          "updated_at": "2026-12-22T19:50:58Z",
-          "url": "https://github.com/SWE-bench/SWE-bench/issues/695"
-        }
-      ],
-      "has_updates": true
+      "commits": [],
+      "issues": [],
+      "has_updates": false
     }
   ],
   "new_arxiv": [
     {
-      "arxiv_id": "2612.44407",
-      "title": "SEAMS: Harness Self-Evolution with Adaptive Modification Scope",
-      "source": "Prism-Shadow",
-      "year": "",
-      "section": "Prism-Shadow",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2612.32959",
-      "title": "Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review",
-      "source": "ThreeSR",
-      "year": "",
-      "section": "ThreeSR",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2612.27445",
-      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
-      "source": "ThreeSR",
-      "year": "",
-      "section": "ThreeSR",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2611.07211",
-      "title": "Not All Loops Cost the Same: Phase-Dependent Depth for Serving Looped Transformers",
-      "source": "ThreeSR",
-      "year": "",
-      "section": "ThreeSR",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2609.14260",
-      "title": "Recursive Self-Improvement LLM Agents for Inverter Dynamic Model Identification",
-      "source": "ThreeSR",
-      "year": "",
-      "section": "ThreeSR",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2609.02987",
-      "title": "Tail-Likelihood Reinforcement Learning",
-      "source": "ThreeSR",
-      "year": "",
-      "section": "ThreeSR",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2612.11567",
-      "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Shows how a numerically incorrect training change can survive a loss-based replay check and how independent operator tests can reject it before subsequent rounds inherit it. (arXiv 2026)"
-    },
-    {
-      "arxiv_id": "2612.26709",
-      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Uses failures in generated worlds to choose new practice tasks and refine scene-specific video renderers, with [examples](https://auraworld-project.github.io/) and four released adapters. (arXiv 202"
-    },
-    {
-      "arxiv_id": "2609.18123",
-      "title": "AutoTuneBench: Trustworthy Measurement for Agent Auto-Tuning of LLM Serving Engines",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Audits agent-proposed optimizations against fixed references and quarantines anomalous speedups, with [public trial records](https://github.com/li-ch/autotunebench/tree/v1.0.0) and API access requir"
-    },
-    {
-      "arxiv_id": "2612.32598",
-      "title": "Benchmarking Frontier Models as Post-Training Researchers",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Compares estimates of post-training gains with independent grading across four hosted research tasks, including runs where the estimated improvements exceed the measured gains. (arXiv 2026)"
-    },
-    {
-      "arxiv_id": "2612.40618",
-      "title": "Can a Discovery Improve the Next Improver?",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Finds that two teaching rules pass the same 44 of 48 synthetic trials while the full rule beats the restricted rule on final student scores in only 23 trials. (arXiv 2026)"
-    },
-    {
-      "arxiv_id": "2609.0913",
-      "title": "Diving into Reliable Self-Evolving Agents: A Survey",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Distinguishes changes to an agent, its improver, and its evaluation criteria, and describes what independent evidence each change requires. (Preprints.org preprint 2026)"
-    },
-    {
-      "arxiv_id": "2612.35514",
-      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Shows in [motion replays](https://simon-agentic-humanoid.github.io/) how a fixed-weight coding agent revises humanoid motion programs after physical failures and retains useful skills. (arXiv 2026)"
-    },
-    {
-      "arxiv_id": "2611.37129",
-      "title": "EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Retests agent-developed optimizations on new inference engines and reports 51.2% higher Qwen3-4B throughput at 16 concurrent requests on SM100, with [recipes](https://github.com/infinigence/EvoInf-E"
-    },
-    {
-      "arxiv_id": "2611.04998",
-      "title": "ForgeKernel: Self-Evolving Kernels Catching and Surpassing Experts and Agents",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Reuses verified hardware knowledge and makes each accepted kernel the next reference, reporting successive gains of 9.9% and 4.2% over the preceding version of an [H100 grouped-query attention kerne"
-    },
-    {
-      "arxiv_id": "2612.23314",
-      "title": "Global Geometry Hides Local Conflict: Coordinate-Level Control of Preference Drift Under Continual Learning",
-      "source": "lobehub",
-      "year": "2027",
-      "section": "lobehub",
-      "summary": "- Filtering LoRA updates by coordinate improves Qwen3-8B’s ranking of held-out response pairs after six training phases, but independent ratings of its generated answers show no consistent gain. (AAAI"
-    },
-    {
-      "arxiv_id": "2612.05885",
-      "title": "HyperInfraRSI: Evidence-Guided Optimization of Distributed Model Training",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Turns distributed training failures into reusable checks and compares two frozen versions on eight decisions, including cases newly covered by the later checks. (arXiv 2026)"
-    },
-    {
-      "arxiv_id": "2612.15369",
-      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Tracks four generations of discussion-trained agents across two lineages and finds that information sharing improves while reasoning conditional on available facts remains stable on HiddenBench. (ar"
-    },
-    {
-      "arxiv_id": "2602.02369",
-      "title": "Live-Evo: Online Evolution of Agentic Memory from Continuous Feedback",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Walks through a [forecasting example](https://ag2ai.github.io/live-evo-page/#demo) in which observed outcomes update both stored experience and the guidance used to retrieve it. (arXiv 2026)"
-    },
-    {
-      "arxiv_id": "2612.32088",
-      "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Compares repeated and single evaluations of memories extracted from multimodal reasoning failures, finding that higher validation accuracy can coincide with worse test accuracy. (arXiv 2026)"
-    },
-    {
-      "arxiv_id": "2612.07676",
-      "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Follows math policies trained over successive generations with binary answer checks and releases 97 adapters, with some inputs needed for exact training replay available only separately. (arXiv 2026"
-    },
-    {
-      "arxiv_id": "2612.31742",
-      "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Jointly updates a task proposer, solver and judge, checking the judge against the official ALFWorld engine in a paper whose training code is pending release. (arXiv 2026)"
-    },
-    {
-      "arxiv_id": "2612.40527",
-      "title": "RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Evolves cluster scheduling policies in a CPU simulator and switches them live without restarts, reporting 1.11–4.64× the strongest baseline throughput under heavy load and up to 1.91× ThunderAgent’s"
-    },
-    {
-      "arxiv_id": "2612.41450",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Tests five rounds of harness revision by seven fixed-weight models, finding overall gains on 50 held-out tasks for all seven but gains in only 16 of 28 individual model–domain runs. (arXiv 2026)"
-    },
-    {
-      "arxiv_id": "2609.39045",
-      "title": "RSIGame: Autonomous Agentic Game Development with Recursive Self-improvement",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Retains game revisions after independent replay checks and provides [playable before-and-after builds](https://huggingface.co/spaces/RSIGame/rsigame-page), with occasional high-level guidance from h"
-    },
-    {
-      "arxiv_id": "2612.05815",
-      "title": "RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Lets agents modify a running inference engine and reports 19.0–31.8% higher output throughput than prefix-cached DeepInfer on held-out 256K AgentX traces, with no public links to the evaluated check"
-    },
-    {
-      "arxiv_id": "2612.37516",
-      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Tests frozen robot agents on six changes after practice in simulation and shows that accounting for completion time reverses the top two harnesses on GPT-6.3 Astra. (arXiv 2026)"
-    },
-    {
-      "arxiv_id": "2612.27214",
-      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Measures how agents trade off safety and capability when choosing hypothetical successor systems, with public prompts and summary results for the preference experiments. (arXiv 2026)"
-    },
-    {
-      "arxiv_id": "2612.31822",
-      "title": "Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement",
-      "source": "lobehub",
-      "year": "2027",
-      "section": "lobehub",
-      "summary": "- Tests how reusing a model’s predictions for both target updates and sample selection can amplify errors across repeated visits to a shifted distribution. (accepted at ICLR 2027)"
-    },
-    {
-      "arxiv_id": "2612.35479",
-      "title": "R³ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Tests whether an evolved proposer starting from the same editor weights produces a better weight editor for a math solver, with mixed results across two development tasks. (arXiv 2026)"
-    },
-    {
-      "arxiv_id": "2612.37318",
-      "title": "Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Turns corrections into reusable cases and revised skills, with a scripted example of how a failed attempt changes the prompt for the next task. (arXiv 2026)"
-    },
-    {
-      "arxiv_id": "2611.02501",
-      "title": "SpecPilot: Autonomous Algorithm Discovery and Systems Optimization for Speculative Decoding",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Reuses verified engine patches across rounds and reports 2.13× the stock decoding rate for single-request Qwen3.8-27B with DFlash2 on H100, though the [release](https://github.com/StargazerX0/SpecPi"
-    },
-    {
-      "arxiv_id": "2610.07625",
-      "title": "Stateless Language Agents: Scaling Long-Horizon Automated Research",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Uses retained code and scores to assign experiments to fresh agent sessions, with most configurations tested once using proprietary models. (arXiv 2026)"
-    },
-    {
-      "arxiv_id": "2612.35155",
-      "title": "The Winner's Curse in Recursive Self-Improvement",
-      "source": "lobehub",
-      "year": "2026",
-      "section": "lobehub",
-      "summary": "- Tests a rule that selects edits on each half of a validation batch and checks them on the other half, reporting a mean gain of 4.83 percentage points over a single split across 48 paired runs with e"
-    },
-    {
-      "arxiv_id": "2612.41292",
-      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+      "arxiv_id": "2612.48915",
+      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
       "source": "pinkbubblebubble",
       "year": "",
       "section": "pinkbubblebubble",
       "summary": ""
     },
     {
-      "arxiv_id": "2612.35114",
-      "title": "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents",
+      "arxiv_id": "2612.47265",
+      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
       "source": "pinkbubblebubble",
       "year": "",
       "section": "pinkbubblebubble",
       "summary": ""
     },
     {
-      "arxiv_id": "2612.30014",
-      "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+      "arxiv_id": "2612.43061",
+      "title": "RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves",
       "source": "pinkbubblebubble",
       "year": "",
       "section": "pinkbubblebubble",
       "summary": ""
     },
     {
-      "arxiv_id": "2612.36154",
-      "title": "LEAH: Jointly Training LLM Agents to Act and Revise Their Harness",
+      "arxiv_id": "2612.46393",
+      "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
+      "source": "pinkbubblebubble",
+      "year": "2026",
+      "section": "pinkbubblebubble",
+      "summary": "(2026) - Separates revisions to chip designs from changes to how agents learn from verification, mapping eight design domains onto six levels of automation."
+    },
+    {
+      "arxiv_id": "2612.42406",
+      "title": "Spatial-RSI: Recursive Harness Evolution for Agentic Spatial Reasoning",
       "source": "pinkbubblebubble",
       "year": "",
       "section": "pinkbubblebubble",
       "summary": ""
     },
     {
-      "arxiv_id": "2612.30834",
-      "title": "ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing",
+      "arxiv_id": "2612.48676",
+      "title": "When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement",
       "source": "pinkbubblebubble",
-      "year": "",
+      "year": "2026",
       "section": "pinkbubblebubble",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2612.39353",
-      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-      "source": "pinkbubblebubble",
-      "year": "",
-      "section": "pinkbubblebubble",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2612.41368",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "source": "pinkbubblebubble",
-      "year": "",
-      "section": "pinkbubblebubble",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2612.33075",
-      "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
-      "source": "pinkbubblebubble",
-      "year": "",
-      "section": "pinkbubblebubble",
-      "summary": ""
+      "summary": "(2026) - Derives when learning a skill editor beats freezing it under a fixed budget, linking informative comparisons to recurring contexts in which better edits affect later decisions."
     }
   ],
-  "new_github": [
-    {
-      "github_repo": "eeroeternal/evalith",
-      "title": "Evalith",
-      "source": "lobehub",
-      "year": "",
-      "summary": "- Checks candidate serving engines against a baseline and can reject throughput gains when latency regresses on individual workloads, with [selected comparison records](https://github.com/EeroEternal/"
-    },
-    {
-      "github_repo": "infinigence/evoinf-evoinfer",
-      "title": "EvoInfer",
-      "source": "lobehub",
-      "year": "",
-      "summary": "- Profiles a running serving engine, hands kernel and decoder-layer tuning to a coding agent, and admits candidates only through controller-run A/B tests before vendoring them behind default-off switc"
-    },
-    {
-      "github_repo": "eeroeternal/evolith",
-      "title": "Evolith",
-      "source": "lobehub",
-      "year": "2026",
-      "summary": "- Retests inference settings with a fresh seed and carries approved changes into the next round, with [paired trials](https://github.com/EeroEternal/evolith/blob/main/docs/ppu-zw810e-dsv41-sail-2026-1"
-    },
-    {
-      "github_repo": "mit-han-lab/evolvinginfra",
-      "title": "Evolving Infra",
-      "source": "lobehub",
-      "year": "2026",
-      "summary": "- Packages SpecPilot's optimization loop as an agent skill that tests engine patches in paired runs, checks speed and output fidelity on unseen requests, and carries a passing version into the next ro"
-    },
-    {
-      "github_repo": "gensi-thuair/rsibench-infra",
-      "title": "RSIBench-Infra: Evaluating AI Agents on Real, Production-Scale Infrastructure Optimization",
-      "source": "lobehub",
-      "year": "2026",
-      "summary": "- Scores the [OCI layers](https://github.com/GenSI-THUAIR/RSIBench-Infra) that coding agents submit against fixed SGLang, vLLM and vLLM-Omni baselines, gating each throughput gain on correctness and c"
-    },
-    {
-      "github_repo": "foundersandcoders/recursive-self-improvement",
-      "title": "Recursive Self-improvement",
-      "source": "lobehub",
-      "year": "",
-      "summary": "- Lets a parent agent rewrite its own sequence of instructions after a failed quiz item and archives the evaluated descendants in a teaching notebook that requires a paid model API."
-    },
-    {
-      "github_repo": "novalis78/battle-training-bench",
-      "title": "battle.training Bench v1.1",
-      "source": "lobehub",
-      "year": "2026",
-      "summary": "- Compares coding agents’ first and final controller submissions against fixed opponents on private maps across [15 valid pilot runs](https://battle.training/bench/v1.1/controlled-edition.json) with u"
-    },
-    {
-      "github_repo": "aznaik/recursive-self-improvement-demo",
-      "title": "recursive-self-improvement-demo",
-      "source": "lobehub",
-      "year": "",
-      "summary": "- Demonstrates a deterministic offline agent that changes three predefined ticket-routing rules and saves a revision only after development and regression checks."
-    },
-    {
-      "github_repo": "kuonoda/autoref",
-      "title": "AutoRef",
-      "source": "pinkbubblebubble",
-      "year": "",
-      "summary": ""
-    }
-  ]
+  "new_github": []
 }

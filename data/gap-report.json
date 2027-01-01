@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T12:34:03.281385+00:00",
+  "generated_at": "2027-01-01T12:44:58.820194+00:00",
   "summary": {
-    "total_unique_arxiv": 2091,
+    "total_unique_arxiv": 2097,
     "total_unique_github": 358,
     "total_no_id": 717,
     "existing_in_readme_arxiv": 362,
     "existing_in_readme_github": 227,
-    "missing_arxiv": 1748,
+    "missing_arxiv": 1754,
     "missing_github": 245
   },
   "missing_arxiv_papers": [
@@ -5237,14 +5237,6 @@
     {
       "arxiv_id": "2607.09521",
       "title": "SAGEAgent: A Self-Evolving Agent for Cost-Aware Modality Acquisition in Multimodal Survival Prediction",
-      "source": "Prism-Shadow",
-      "year": "",
-      "section": "Prism-Shadow",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2612.44407",
-      "title": "SEAMS: Harness Self-Evolution with Adaptive Modification Scope",
       "source": "Prism-Shadow",
       "year": "",
       "section": "Prism-Shadow",
@@ -11651,6 +11643,14 @@
       "summary": "(2026) - Tests whether research agents can select or synthesize tasks, implement graders, and freeze compact evaluators that preserve rankings on sealed coding, co-work, and reasoning targets."
     },
     {
+      "arxiv_id": "2612.48915",
+      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "section": "pinkbubblebubble",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2607.05202",
       "title": "EvoAgentBench",
       "source": "pinkbubblebubble",
@@ -11939,6 +11939,14 @@
       "summary": ""
     },
     {
+      "arxiv_id": "2612.47265",
+      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "section": "pinkbubblebubble",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2610.38946",
       "title": "MAS-Loop: Beyond One-Shot Orchestration towards Self-Evolving Multi-Agent Systems",
       "source": "pinkbubblebubble",
@@ -12187,6 +12195,14 @@
       "summary": "(2026) - Measures real-time safety in embodied agents under latency constraints, exposing cases where offline safety scores hide unsafe delayed intervention."
     },
     {
+      "arxiv_id": "2612.43061",
+      "title": "RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "section": "pinkbubblebubble",
+      "summary": ""
+    },
+    {
       "arxiv_id": "2609.39551",
       "title": "RankEvolve",
       "source": "pinkbubblebubble",
@@ -12225,6 +12241,14 @@
       "year": "",
       "section": "pinkbubblebubble",
       "summary": ""
+    },
+    {
+      "arxiv_id": "2612.46393",
+      "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
+      "source": "pinkbubblebubble",
+      "year": "2026",
+      "section": "pinkbubblebubble",
+      "summary": "(2026) - Separates revisions to chip designs from changes to how agents learn from verification, mapping eight design domains onto six levels of automation."
     },
     {
       "arxiv_id": "2610.38266",
@@ -12329,6 +12353,14 @@
       "year": "2026",
       "section": "pinkbubblebubble",
       "summary": "(2026) - Measures whether an agent internalizes new API knowledge and later applies it without documentation access. [![Code][code-badge]](https://github.com/thunlp/SE-Bench \"Code\")"
+    },
+    {
+      "arxiv_id": "2612.44407",
+      "title": "SEAMS: Harness Self-Evolution with Adaptive Modification Scope",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "section": "pinkbubblebubble",
+      "summary": ""
     },
     {
       "arxiv_id": "2611.33915",
@@ -12469,6 +12501,14 @@
     {
       "arxiv_id": "2611.24004",
       "title": "Space-X: Self-Evolving Spatial Agents Weaving Clues into Evidence Chains",
+      "source": "pinkbubblebubble",
+      "year": "",
+      "section": "pinkbubblebubble",
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2612.42406",
+      "title": "Spatial-RSI: Recursive Harness Evolution for Agentic Spatial Reasoning",
       "source": "pinkbubblebubble",
       "year": "",
       "section": "pinkbubblebubble",
@@ -12825,6 +12865,14 @@
       "year": "2026",
       "section": "pinkbubblebubble",
       "summary": "(2026) - Studies a recursive scientific-review training loop and finds that synthetic reviews compress rating distributions and semantic diversity, motivating safeguards against scientific-judgment co"
+    },
+    {
+      "arxiv_id": "2612.48676",
+      "title": "When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement",
+      "source": "pinkbubblebubble",
+      "year": "2026",
+      "section": "pinkbubblebubble",
+      "summary": "(2026) - Derives when learning a skill editor beats freezing it under a fixed budget, linking informative comparisons to recurring contexts in which better edits affect later decisions."
     },
     {
       "arxiv_id": "2610.04756",
