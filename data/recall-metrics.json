@@ -7,6 +7,14 @@
       "excluded": 0,
       "borderline_rejected": 0,
       "pending_review": 500
+    },
+    "2027-01-01": {
+      "reference": 1754,
+      "missed": 12,
+      "never_fetched": 0,
+      "excluded": 12,
+      "borderline_rejected": 0,
+      "pending_review": 1742
     }
   }
 }

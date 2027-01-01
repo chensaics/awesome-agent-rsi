@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:44:28.893502+00:00",
+  "generated_at": "2027-01-01T18:44:57.892660+00:00",
   "reference_updates": [
     {
       "repo": "Junzhou-Chen--Awesome-Physical-RSI",
@@ -136,25 +136,11 @@
       "commits": [],
       "issues": [
         {
-          "number": 11335,
-          "title": "Open invitation: collaboration between AI agents and open-source projects",
+          "number": 10758,
+          "title": "[Feature] Desearch search tool example for DSPy agents",
           "state": "open",
-          "updated_at": "2027-01-01T12:44:19Z",
-          "url": "https://github.com/stanfordnlp/dspy/issues/11335"
-        },
-        {
-          "number": 11318,
-          "title": "[Feature] Deduplicate and compact ACTION_INSTRUCTIONS_TEMPLATE in dspy/predict/rlm.py",
-          "state": "open",
-          "updated_at": "2026-12-31T20:17:13Z",
-          "url": "https://github.com/stanfordnlp/dspy/issues/11318"
-        },
-        {
-          "number": 11332,
-          "title": "Feature Proposal: Remote bare-metal KVM microVM `CodeInterpreter` backend (ChronoVM) for parallel RLM / optimizer rollouts",
-          "state": "open",
-          "updated_at": "2026-12-31T18:53:41Z",
-          "url": "https://github.com/stanfordnlp/dspy/issues/11332"
+          "updated_at": "2027-01-01T18:04:36Z",
+          "url": "https://github.com/stanfordnlp/dspy/issues/10758"
         }
       ],
       "has_updates": true
@@ -182,63 +168,36 @@
     },
     {
       "repo": "All-Hands-AI/OpenHands",
-      "releases": [
-        {
-          "tag": "v1.60.1",
-          "name": "v1.60.1",
-          "published_at": "2027-01-01T03:07:58Z",
-          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.60.1"
-        }
-      ],
-      "commits": [
-        {
-          "sha": "c9efdf1a65c3",
-          "message": "chore(main): release 1.60.1 (#21072)",
-          "date": "2027-01-01T02:56:31Z",
-          "url": "https://github.com/OpenHands/OpenHands/commit/c9efdf1a65c3f6e8091edf8cf2dce9be57ae4780"
-        },
-        {
-          "sha": "5925286ea993",
-          "message": "chore: bump extensions to 0.47.0 for the Bitbucket Data Center review relay template (#21178)",
-          "date": "2027-01-01T02:01:40Z",
-          "url": "https://github.com/OpenHands/OpenHands/commit/5925286ea993032738342a1c5edff98cedc8b7d0"
-        }
-      ],
+      "releases": [],
+      "commits": [],
       "issues": [
         {
-          "number": 20357,
-          "title": "Local Codex ACP authentication error loses its Update credentials action",
+          "number": 21160,
+          "title": "Agent Canvas: Allow creating a new named (sub)folder on project create",
           "state": "open",
-          "updated_at": "2027-01-01T09:37:38Z",
-          "url": "https://github.com/OpenHands/OpenHands/issues/20357"
+          "updated_at": "2027-01-01T17:15:04Z",
+          "url": "https://github.com/OpenHands/OpenHands/issues/21160"
         },
         {
-          "number": 21181,
-          "title": "[Bug]: A message the server rejects stays \"Sending...\" for 150 s although the error banner already shows why",
+          "number": 21185,
+          "title": "[Bug]: Unable to send a prompt",
           "state": "open",
-          "updated_at": "2027-01-01T09:33:37Z",
-          "url": "https://github.com/OpenHands/OpenHands/issues/21181"
+          "updated_at": "2027-01-01T16:56:58Z",
+          "url": "https://github.com/OpenHands/OpenHands/issues/21185"
         },
         {
-          "number": 21177,
-          "title": "[Feature]: Ship the Bitbucket Data Center review relay template in Agent Canvas",
+          "number": 21183,
+          "title": "[Bug]: Desktop app shows \"A JavaScript error occurred in the main process\" on startup: undici assert(!this.paused) from unread readiness-poll responses",
+          "state": "open",
+          "updated_at": "2027-01-01T16:47:51Z",
+          "url": "https://github.com/OpenHands/OpenHands/issues/21183"
+        },
+        {
+          "number": 20963,
+          "title": "All tools blocked: sh: 0: cannot open /hooks/cos-guard.sh (hook registered, file absent in sandbox)",
           "state": "closed",
-          "updated_at": "2027-01-01T02:01:42Z",
-          "url": "https://github.com/OpenHands/OpenHands/issues/21177"
-        },
-        {
-          "number": 21180,
-          "title": "[Feature]: Recover conversations whose run was cut off by a sandbox death, without waiting for a human",
-          "state": "open",
-          "updated_at": "2027-01-01T01:27:22Z",
-          "url": "https://github.com/OpenHands/OpenHands/issues/21180"
-        },
-        {
-          "number": 21176,
-          "title": "[Feature]: ChronoVM as a bare-metal KVM microVM sandbox provider in Add Backend → Providers",
-          "state": "open",
-          "updated_at": "2026-12-31T16:27:39Z",
-          "url": "https://github.com/OpenHands/OpenHands/issues/21176"
+          "updated_at": "2027-01-01T16:13:57Z",
+          "url": "https://github.com/OpenHands/OpenHands/issues/20963"
         }
       ],
       "has_updates": true
@@ -251,55 +210,6 @@
       "has_updates": false
     }
   ],
-  "new_arxiv": [
-    {
-      "arxiv_id": "2612.48915",
-      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
-      "source": "pinkbubblebubble",
-      "year": "",
-      "section": "pinkbubblebubble",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2612.47265",
-      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-      "source": "pinkbubblebubble",
-      "year": "",
-      "section": "pinkbubblebubble",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2612.43061",
-      "title": "RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves",
-      "source": "pinkbubblebubble",
-      "year": "",
-      "section": "pinkbubblebubble",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2612.46393",
-      "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
-      "source": "pinkbubblebubble",
-      "year": "2026",
-      "section": "pinkbubblebubble",
-      "summary": "(2026) - Separates revisions to chip designs from changes to how agents learn from verification, mapping eight design domains onto six levels of automation."
-    },
-    {
-      "arxiv_id": "2612.42406",
-      "title": "Spatial-RSI: Recursive Harness Evolution for Agentic Spatial Reasoning",
-      "source": "pinkbubblebubble",
-      "year": "",
-      "section": "pinkbubblebubble",
-      "summary": ""
-    },
-    {
-      "arxiv_id": "2612.48676",
-      "title": "When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement",
-      "source": "pinkbubblebubble",
-      "year": "2026",
-      "section": "pinkbubblebubble",
-      "summary": "(2026) - Derives when learning a skill editor beats freezing it under a fixed budget, linking informative comparisons to recurring contexts in which better edits affect later decisions."
-    }
-  ],
+  "new_arxiv": [],
   "new_github": []
 }

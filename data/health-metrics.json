@@ -1,13 +1,17 @@
 {
   "weeks": {
     "2026-W53": {
-      "total": 593,
+      "total": 2863,
       "states": {
+        "classified": 1969,
+        "discovered": 270,
         "pending_review": 586,
-        "rejected": 7
+        "rejected": 38
       },
       "license_classes": {
-        "unknown": 593
+        "unknown": 2784,
+        "permissive": 78,
+        "copyleft": 1
       },
       "judge_total": 0,
       "judge_verified": 0,

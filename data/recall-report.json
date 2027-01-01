@@ -1,10 +1,85 @@
 {
-  "checked_at": "2026-12-29T07:54:16.435045+00:00",
-  "reference_count": 500,
-  "missed": 0,
-  "reasons": {},
-  "pending_review": 500,
+  "checked_at": "2027-01-01T18:52:06.668840+00:00",
+  "reference_count": 1754,
+  "missed": 12,
+  "reasons": {
+    "excluded": 12
+  },
+  "pending_review": 1742,
   "suggested_keywords": [],
-  "misses": [],
-  "summary": "参照 500 篇，漏判 0 篇（从未抓到 0）→ 建议关键词：暂无"
+  "misses": [
+    {
+      "arxiv_id": "2608.02276",
+      "title": "Harness-R1",
+      "reason": "excluded",
+      "source": "adongwanai"
+    },
+    {
+      "arxiv_id": "2611.12304",
+      "title": "Evolving Infra",
+      "reason": "excluded",
+      "source": "fan1997"
+    },
+    {
+      "arxiv_id": "2609.40306",
+      "title": "DynaHarness",
+      "reason": "excluded",
+      "source": "pinkbubblebubble"
+    },
+    {
+      "arxiv_id": "2610.39744",
+      "title": "PAPERBENCHX",
+      "reason": "excluded",
+      "source": "pinkbubblebubble"
+    },
+    {
+      "arxiv_id": "2609.37950",
+      "title": "Video-RSI",
+      "reason": "excluded",
+      "source": "pinkbubblebubble"
+    },
+    {
+      "arxiv_id": "2605.21240",
+      "title": "APEX",
+      "reason": "excluded",
+      "source": "theseus-labs"
+    },
+    {
+      "arxiv_id": "2409.09047",
+      "title": "{AI",
+      "reason": "excluded",
+      "source": "zgcagi-harness"
+    },
+    {
+      "arxiv_id": "2608.06144",
+      "title": "{FinEvo",
+      "reason": "excluded",
+      "source": "zgcagi-harness"
+    },
+    {
+      "arxiv_id": "2609.24974",
+      "title": "{Harness-Zero",
+      "reason": "excluded",
+      "source": "zgcagi-harness"
+    },
+    {
+      "arxiv_id": "2606.28434",
+      "title": "{SWE",
+      "reason": "excluded",
+      "source": "zgcagi-harness"
+    },
+    {
+      "arxiv_id": "2601.16746",
+      "title": "{SWE",
+      "reason": "excluded",
+      "source": "zgcagi-harness"
+    },
+    {
+      "arxiv_id": "2610.02616",
+      "title": "{VERSE",
+      "reason": "excluded",
+      "source": "zgcagi-harness"
+    }
+  ],
+  "summary": "参照 1754 篇，漏判 12 篇（从未抓到 0）→ 建议关键词：暂无"
 }
