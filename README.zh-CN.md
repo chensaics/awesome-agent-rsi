@@ -7,12 +7,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Updated](https://img.shields.io/badge/Updated-2026--12-2563eb)
+![Updated](https://img.shields.io/badge/Updated-2027--01-2563eb)
 
 [English](README.md) | **中文**
 
 系统收集 Agent 自我改进领域的**开源项目、学术论文、基准测试、数据集与综述**，
-覆盖从「有界自我精炼」到「持久自我改进」再到「递归自我提升」的完整谱系。共 430 条精选条目。
+覆盖从「有界自我精炼」到「持久自我改进」再到「递归自我提升」的完整谱系。共 431 条精选条目。
 
 [入门路径](#start) · [术语与条目格式](#glossary) · [目录](#toc) · [贡献指南](#contributing) · [分类边界](docs/taxonomy.md) · [完整目录](CATALOG.md)
 
@@ -204,6 +204,7 @@
 
 | 工作 | 年份 | 类型 | 开源 | 强度 | 简介 |
 | --- | --- | --- | --- | --- | --- |
+| [Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations (PersonaEvolve)](https://arxiv.org/abs/2509.16457) | 2025 | 论文 | ✅ 开源 | 持久 | 迭代改写社会模拟中智能体的人设提示词，使群体行为分布贴近专家预期（EMNLP 2025）。**机制**：LLM 优化器 + 群体行为分布差异反馈。**贡献**：主动枪击事件模拟中，分布差异较无引导平均降低 84%（作者报告），优化后的人设可迁移到相近场景。[代码](https://github.com/HATS-ICT/PersonaEvolve) |
 | [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457) | 2025 | 论文 | ✅ 开源 | 持久 | 用执行轨迹反思进化提示词，Pareto 选择保留互补候选（ICLR 2026 Oral）。**机制**：反思式变异 + Pareto 档案。**贡献**：以远少于 GRPO 的 rollout 超过 RL，样本效率标杆。[代码](https://github.com/gepa-ai/gepa) |
 | [metaTextGrad](https://arxiv.org/abs/2505.18524) | 2025 | 论文 | ❔ 未确认 | 递归 | 优化「优化器自身的提示」，仅在验证集改进时接受更新。**机制**：元级文本梯度。**贡献**：改进器自我改进的提示级实例。 |
 | [TextGrad: Automatic "Differentiation" via Text](https://arxiv.org/abs/2406.07496) | 2024 | 论文 | ✅ 开源 | 持久 | 把文本批评沿 LLM 调用图反向传播，优化提示、代码等任意文本变量（Nature 2025）。**机制**：文本梯度。**贡献**：复合 AI 系统优化的通用框架。[代码](https://github.com/zou-group/textgrad) |
