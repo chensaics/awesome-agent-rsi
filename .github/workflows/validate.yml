@@ -9,9 +9,10 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
           cache: pip
@@ -24,7 +25,7 @@ jobs:
       - name: Check for duplicates (near-dup = warn only)
         run: python scripts/dedup_check.py
       - name: Restore link cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: .link-check-cache.json
           key: link-cache-${{ hashFiles('README.md') }}
