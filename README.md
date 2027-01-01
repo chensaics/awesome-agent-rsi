@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Updated](https://img.shields.io/badge/Updated-2026--12-2563eb)
+![Updated](https://img.shields.io/badge/Updated-2027--01-2563eb)
 
 **English** | [中文](README.zh-CN.md)
 
-A systematic collection of **open-source projects, papers, benchmarks, datasets and surveys** on agent self-improvement, spanning the full spectrum from *bounded self-refinement* to *persistent self-improvement* to *recursive self-improvement*. 430 curated entries.
+A systematic collection of **open-source projects, papers, benchmarks, datasets and surveys** on agent self-improvement, spanning the full spectrum from *bounded self-refinement* to *persistent self-improvement* to *recursive self-improvement*. 431 curated entries.
 
 [Getting Started](#start) · [Glossary & Entry Format](#glossary) · [Contents](#toc) · [Contributing](#contributing) · [Taxonomy](docs/taxonomy.md) · [Full Catalog](CATALOG.md)
 
@@ -203,6 +203,7 @@ Optimizing prompts/instructions, driving "gradients" with textual feedback, and 
 
 | Work | Year | Type | Openness | Strength | Summary |
 | --- | --- | --- | --- | --- | --- |
+| [Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations (PersonaEvolve)](https://arxiv.org/abs/2509.16457) | 2025 | Paper | ✅ Open | Persistent | Iteratively rewrites the persona prompts of agents in a social simulation so that the crowd's collective behavior matches expert expectations (EMNLP 2025). **Mechanism**: LLM optimizer + distributional-divergence feedback on crowd behavior. **Contribution**: 84% lower average divergence than no steering in an active shooter simulation (author-reported); refined personas transfer to related scenarios. [Code](https://github.com/HATS-ICT/PersonaEvolve) |
 | [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457) | 2025 | Paper | ✅ Open | Persistent | Evolves prompts through reflection on execution trajectories, with Pareto selection keeping complementary candidates (ICLR 2026 Oral). **Mechanism**: reflective mutation + Pareto archive. **Contribution**: beats RL with far fewer rollouts than GRPO; a sample-efficiency benchmark. [Code](https://github.com/gepa-ai/gepa) |
 | [metaTextGrad](https://arxiv.org/abs/2505.18524) | 2025 | Paper | ❔ Unverified | Recursive | Optimizes the optimizer's own prompts, accepting updates only when the validation set improves. **Mechanism**: meta-level textual gradients. **Contribution**: prompt-level instance of the improver improving itself. |
 | [TextGrad: Automatic "Differentiation" via Text](https://arxiv.org/abs/2406.07496) | 2024 | Paper | ✅ Open | Persistent | Backpropagates textual criticism along the LLM call graph to optimize prompts, code, and any textual variable (Nature 2025). **Mechanism**: textual gradients. **Contribution**: general framework for compound AI system optimization. [Code](https://github.com/zou-group/textgrad) |

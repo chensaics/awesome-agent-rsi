@@ -514,6 +514,15 @@
           "title": "提示词优化",
           "entries": [
             {
+              "title": "Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations (PersonaEvolve)",
+              "url": "https://arxiv.org/abs/2509.16457",
+              "year": "2025",
+              "type": "论文",
+              "openness": "✅ 开源",
+              "strength": "持久",
+              "desc": "迭代改写社会模拟中智能体的人设提示词，使群体行为分布贴近专家预期（EMNLP 2025）。**机制**：LLM 优化器 + 群体行为分布差异反馈。**贡献**：主动枪击事件模拟中，分布差异较无引导平均降低 84%（作者报告），优化后的人设可迁移到相近场景。[代码](https://github.com/HATS-ICT/PersonaEvolve)"
+            },
+            {
               "title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
               "url": "https://arxiv.org/abs/2507.19457",
               "year": "2025",
@@ -4206,5 +4215,5 @@
       "toc": "一手技术报告、讲座、社区追踪与同类清单"
     }
   ],
-  "count": 430
+  "count": 431
 }
