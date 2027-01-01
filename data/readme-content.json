@@ -1472,9 +1472,9 @@
               "url": "https://arxiv.org/abs/2504.02495",
               "year": "2025",
               "type": "论文",
-              "openness": "✅ 开源",
+              "openness": "❔ 未确认",
               "strength": "持久",
-              "desc": "SPCT 自生成原则与批评，使生成式奖励模型随推理采样变强。**机制**：Self-Principled Critique Tuning。**贡献**：奖励模型推理时扩展的关键工作。[代码](https://github.com/deepseek-ai/DeepSeek-GRM)"
+              "desc": "SPCT 自生成原则与批评，使生成式奖励模型随推理采样变强。**机制**：Self-Principled Critique Tuning。**贡献**：奖励模型推理时扩展的关键工作。"
             },
             {
               "title": "Self-Taught Evaluators",
@@ -1690,7 +1690,7 @@
               "type": "论文",
               "openness": "✅ 开源",
               "strength": "持久",
-              "desc": "在任意文本上学习生成有用内部推理（COLM 2024）。**机制**：逐 token 理由自举。**贡献**：STaR 从问答推广到通用文本。[代码](https://github.com/ezelikman/qstar)"
+              "desc": "在任意文本上学习生成有用内部推理（COLM 2024）。**机制**：逐 token 理由自举。**贡献**：STaR 从问答推广到通用文本。[代码](https://github.com/ezelikman/quiet-star)"
             },
             {
               "title": "Beyond Human Data: Scaling Self-Training for Problem-Solving (ReST-EM)",
@@ -2037,9 +2037,9 @@
               "url": "https://arxiv.org/abs/2606.28438",
               "year": "2026",
               "type": "论文",
-              "openness": "✅ 开源",
+              "openness": "❔ 未确认",
               "strength": "支撑",
-              "desc": "自评审 increasingly 接受生成代码而基准正确率恶化。**机制**：过滤门对照（编译/静态/自评审）。**贡献**：模型耦合验证的失败证据。[代码](https://github.com/Hik289/code-retraining)"
+              "desc": "自评审越来越多地接受生成代码而基准正确率恶化。**机制**：过滤门对照（编译/静态/自评审）。**贡献**：模型耦合验证的失败证据。"
             },
             {
               "title": "Self-Evolution Generalization Gap",

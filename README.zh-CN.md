@@ -362,7 +362,7 @@
 
 | 工作 | 年份 | 类型 | 开源 | 强度 | 简介 |
 | --- | --- | --- | --- | --- | --- |
-| [Inference-Time Scaling for Generalist Reward Modeling (DeepSeek-GRM)](https://arxiv.org/abs/2504.02495) | 2025 | 论文 | ✅ 开源 | 持久 | SPCT 自生成原则与批评，使生成式奖励模型随推理采样变强。**机制**：Self-Principled Critique Tuning。**贡献**：奖励模型推理时扩展的关键工作。[代码](https://github.com/deepseek-ai/DeepSeek-GRM) |
+| [Inference-Time Scaling for Generalist Reward Modeling (DeepSeek-GRM)](https://arxiv.org/abs/2504.02495) | 2025 | 论文 | ❔ 未确认 | 持久 | SPCT 自生成原则与批评，使生成式奖励模型随推理采样变强。**机制**：Self-Principled Critique Tuning。**贡献**：奖励模型推理时扩展的关键工作。 |
 | [Self-Taught Evaluators](https://arxiv.org/abs/2408.02666) | 2024 | 论文 | 🔓 部分开源 | 持久 | 无人工偏好标注，自举评估器并生成偏好数据反哺自身。**机制**：对比响应 + 合成判断迭代训练。**贡献**：评判器自进化的代表（Meta RAM 项目）。[工件](https://github.com/facebookresearch/RAM/tree/main/projects/self_taught_evaluator) |
 | [Meta-Rewarding Language Models: Self-Improving Alignment with LLM-as-a-Meta-Judge](https://arxiv.org/abs/2407.19594) | 2024 | 论文 | ❔ 未确认 | 持久 | 模型评判自己的评判，迭代改进评估与指令遵循（EMNLP 2025）。**机制**：元评判循环。**贡献**：「评判者也被改进」的早期系统。 |
 
@@ -400,7 +400,7 @@
 | --- | --- | --- | --- | --- | --- |
 | [rStar-Math: Small LLMs Can Master Math Reasoning with Self-Evolved Deep Thinking](https://arxiv.org/abs/2501.04519) | 2025 | 论文 | ✅ 开源 | 持久 | MCTS + 自进化训练数据 + 过程偏好模型，4 轮自进化把 MATH 从 58.8% 提到 90.0%（ICML 2025，作者报告）。**机制**：搜索生成轨迹→自训练。**贡献**：小模型数学推理自举标杆。[代码](https://github.com/microsoft/rStar) |
 | [ReST-MCTS*: LLM Self-Training via Process Reward Guided Tree Search](https://arxiv.org/abs/2406.03816) | 2024 | 论文 | ✅ 开源 | 持久 | 过程奖励引导树搜索推断步级价值，策略与 PRM 在筛选轨迹上迭代训练（NeurIPS 2024）。**机制**：搜索-自训练交替。**贡献**：免步级人工标注的自训练。[代码](https://github.com/THUDM/ReST-MCTS) |
-| [Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking](https://arxiv.org/abs/2403.09629) | 2024 | 论文 | ✅ 开源 | 持久 | 在任意文本上学习生成有用内部推理（COLM 2024）。**机制**：逐 token 理由自举。**贡献**：STaR 从问答推广到通用文本。[代码](https://github.com/ezelikman/qstar) |
+| [Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking](https://arxiv.org/abs/2403.09629) | 2024 | 论文 | ✅ 开源 | 持久 | 在任意文本上学习生成有用内部推理（COLM 2024）。**机制**：逐 token 理由自举。**贡献**：STaR 从问答推广到通用文本。[代码](https://github.com/ezelikman/quiet-star) |
 | [Beyond Human Data: Scaling Self-Training for Problem-Solving (ReST-EM)](https://arxiv.org/abs/2312.06585) | 2023 | 论文 | ❔ 未确认 | 持久 | 迭代采样-过滤-重训，使自训练超越人类示范（TMLR 2024）。**机制**：EM 式自训练。**贡献**：PaLM-2 上 MATH/APPS 的规模化证据。 |
 | [Reinforced Self-Training (ReST) for Language Modeling](https://arxiv.org/abs/2308.08998) | 2023 | 论文 | ❔ 未确认 | 持久 | 「生成样本→奖励过滤→离线训练」交替的经典范式。**机制**：Grow-Improve 双循环。**贡献**：后续 RSI 训练的常见骨架。 |
 | [Large Language Models Can Self-Improve](https://arxiv.org/abs/2210.11610) | 2022 | 论文 | ❔ 未确认 | 持久 | 高置信自生成答案作伪标签迭代微调推理任务（EMNLP 2023）。**机制**：自一致性伪标签。**贡献**：无标注自改进的早期证明。 |
@@ -461,7 +461,7 @@
 | 工作 | 年份 | 类型 | 开源 | 强度 | 简介 |
 | --- | --- | --- | --- | --- | --- |
 | [Self-Improvement Can Self-Regress: The Rise-and-Collapse Failure Mode](https://arxiv.org/abs/2606.21090) | 2026 | 论文 | ❔ 未确认 | 支撑 | REINFORCE 后训练数十步内先升后崩，KL/EWC 约束不能阻止。**机制**：失败模式受控实验。**贡献**：自训练稳定性的关键警示。 |
-| [Recursive Code Self-Training Collapse](https://arxiv.org/abs/2606.28438) | 2026 | 论文 | ✅ 开源 | 支撑 | 自评审 increasingly 接受生成代码而基准正确率恶化。**机制**：过滤门对照（编译/静态/自评审）。**贡献**：模型耦合验证的失败证据。[代码](https://github.com/Hik289/code-retraining) |
+| [Recursive Code Self-Training Collapse](https://arxiv.org/abs/2606.28438) | 2026 | 论文 | ❔ 未确认 | 支撑 | 自评审越来越多地接受生成代码而基准正确率恶化。**机制**：过滤门对照（编译/静态/自评审）。**贡献**：模型耦合验证的失败证据。 |
 | [Self-Evolution Generalization Gap](https://arxiv.org/abs/2606.01075) | 2026 | 论文 | ❔ 未确认 | 支撑 | 仅内部监督的闭环自进化持续超基座但过早平台，与 oracle 监督存在差距（ICML 2026）。**机制**：闭环 vs oracle 对照。**贡献**：自进化收益上界的实证。 |
 | [Cognitive Behaviors that Enable Self-Improving Reasoners](https://arxiv.org/abs/2503.01307) | 2025 | 论文 | ❔ 未确认 | 支撑 | 验证/回溯/子目标/逆向推理四类初始认知行为决定 RL 中能否自改进。**机制**：行为-能力因果分析。**贡献**：解释「为何 Qwen 能自改进而 Llama 不能」。 |
 | [Escaping Model Collapse via Synthetic Data Verification](https://arxiv.org/abs/2510.16657) | 2025 | 论文 | ✅ 开源 | 支撑 | 迭代自训何时坍缩、外部验证如何稳定近期收益及其长期极限。**机制**：验证过滤收敛分析。**贡献**：模型坍缩的理论+实证。[代码](https://github.com/liuqiyuanhhh/Verified-Synthetic-Data) |
