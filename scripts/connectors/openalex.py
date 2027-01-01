@@ -6,9 +6,10 @@
 """
 from __future__ import annotations
 
+import re
 from urllib.parse import urlencode
 
-from common import get_logger, norm_doi
+from common import get_logger, norm_doi, normalize_arxiv_id
 from connectors.http import RateLimiter, http_json
 
 LOG = get_logger("rsi.openalex")
@@ -20,6 +21,13 @@ def _norm_work(w: dict) -> dict:
     ids = w.get("ids", {}) or {}
     doi = norm_doi(ids.get("doi", "") or "")
     arxiv = ""
+    # arXiv 预印本 DOI（10.48550/arXiv.XXXX）反推 arxiv_id，与 arxiv 源天然同键去重
+    m = re.match(r"10\.48550/arxiv\.(.+)$", doi, re.I)
+    if m:
+        try:
+            arxiv = normalize_arxiv_id(m.group(1))
+        except ValueError:
+            pass
     loc = w.get("primary_location", {}) or {}
     src = (loc.get("source") or {})
     license_ = (w.get("license") or "")
@@ -32,7 +40,8 @@ def _norm_work(w: dict) -> dict:
         "doi": doi,
         "arxiv_id": arxiv,
         "title": w.get("title") or w.get("display_name") or "",
-        "url": ids.get("doi") or loc.get("landing_page_url") or "",
+        "url": (f"https://arxiv.org/abs/{arxiv}" if arxiv
+                else ids.get("doi") or loc.get("landing_page_url") or ""),
         "year": str(w.get("publication_year") or ""),
         "venue": src.get("display_name", ""),
         "license_name": license_,

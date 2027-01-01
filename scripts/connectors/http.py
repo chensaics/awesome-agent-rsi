@@ -86,3 +86,62 @@ def http_text(url: str, limiter: RateLimiter | None = None, timeout: int = 30,
                 continue
             return None
     return None
+
+
+def _post_envelope(url: str, data: bytes, hdrs: dict, limiter: RateLimiter | None,
+                   timeout: int, retries: int) -> dict | None:
+    """POST 原始 envelope: {"status": int, "headers": {小写键}, "body": str}。
+
+    HTTP 错误状态也返回 envelope（调用方自行处理 401/403）；
+    网络失败重试耗尽返回 None。429/503 按 Retry-After 退避。
+    body 不解析（JSON/SSE 由调用方处理）。
+    """
+    for attempt in range(retries + 1):
+        if limiter:
+            limiter.wait()
+        req = urllib.request.Request(url, data=data, headers=hdrs, method="POST")
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return {"status": r.status,
+                        "headers": {k.lower(): v for k, v in r.headers.items()},
+                        "body": r.read().decode("utf-8", errors="replace")}
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503) and attempt < retries:
+                retry_after = e.headers.get("Retry-After")
+                delay = float(retry_after) if retry_after and retry_after.isdigit() else 5 * (attempt + 1)
+                LOG.warning("HTTP %s on POST %s; sleep %.1fs", e.code, url, delay)
+                time.sleep(delay)
+                continue
+            return {"status": e.code,
+                    "headers": {k.lower(): v for k, v in (e.headers or {}).items()},
+                    "body": e.read().decode("utf-8", errors="replace") if e.fp else ""}
+        except Exception as e:  # noqa: BLE001
+            if attempt < retries:
+                time.sleep(2 * (attempt + 1))
+                continue
+            LOG.warning("POST failed %s: %s", url, e)
+            return None
+    return None
+
+
+def http_post_json(url: str, payload: dict, limiter: RateLimiter | None = None,
+                   timeout: int = 30, retries: int = 2,
+                   headers: dict | None = None) -> dict | None:
+    """POST JSON，返回原始 envelope（见 _post_envelope）。"""
+    hdrs = dict(UA)
+    hdrs["Content-Type"] = "application/json"
+    if headers:
+        hdrs.update(headers)
+    return _post_envelope(url, json.dumps(payload).encode("utf-8"), hdrs, limiter, timeout, retries)
+
+
+def http_post_form(url: str, fields: dict, limiter: RateLimiter | None = None,
+                   timeout: int = 30, retries: int = 1,
+                   headers: dict | None = None) -> dict | None:
+    """POST form-encoded（OAuth token 交换等），返回原始 envelope。"""
+    from urllib.parse import urlencode
+    hdrs = dict(UA)
+    hdrs["Content-Type"] = "application/x-www-form-urlencoded"
+    if headers:
+        hdrs.update(headers)
+    return _post_envelope(url, urlencode(fields).encode("utf-8"), hdrs, limiter, timeout, retries)

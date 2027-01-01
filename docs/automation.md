@@ -32,7 +32,8 @@ python scripts/health.py                               # 周健康指标 + docs/
 ```
 
 阶段说明：
-- **discover**：参考仓库提取 + 9 连接器（arxiv/s2/openalex/crossref/dblp/doaj/github/gitlab/hf）。
+- **discover**：参考仓库提取 + 在线连接器（arxiv/github/gitlab/hf/dblp/doaj/s2/openalex/consensus）。
+  s2/openalex 同时用于 discover 与 enrich；consensus 需 `CONSENSUS_ACCESS_TOKEN` secret，无 token 自动跳过。
   arXiv export API 对 CI 数据中心 IP 可能返回 406，此时自动回退抓取 `/list/<cat>/new` HTML。
 - **dedup**：5 层去重（精确键 → 标题 slug → 模糊 → 版本感知 → 代码镜像）。
 - **classify**：规则映射 13 章节 + 10 细粒度标签。
@@ -176,6 +177,38 @@ python -m pytest scripts/tests/ -v
 "agent memory self-improvement"、"self-rewarding language model"、"multi-agent self-evolution"、
 "automated AI research"、"agent tool creation" 等组合。
 
+## 论文发现源
+
+每日 `Watch Repos & Pipeline`（UTC 04:17）的 discover 阶段在线搜索以下源：
+
+| 源 | 查询词配置键（sources.yaml 覆盖） | 鉴权 | 说明 |
+| --- | --- | --- | --- |
+| arXiv | `arxiv_queries` | 无 | 8 组 ti:/abs: 布尔查询；CI IP 被 406 时回退 /list/new |
+| GitHub | `github_queries` | GH_TOKEN | 9 组仓库搜索 |
+| GitLab / HF | 内置 | 无 | datasets/spaces/papers 各一次 |
+| DBLP / DOAJ | 复用 arxiv_queries 关键词 | 无 | 会议论文 / 开放期刊 |
+| Semantic Scholar | `s2_queries` | `S2_API_KEY`（可选） | 自然语言；无 key 用共享配额易 429，建议申请免费 key |
+| OpenAlex | `openalex_queries` | 无（polite pool mailto） | 自然语言；arXiv DOI 自动反推 arxiv_id 同键去重 |
+| Consensus | `consensus_queries` | `CONSENSUS_ACCESS_TOKEN` | MCP 语义搜索；**无 token 自动跳过** |
+
+per-source 开关：`discover_sources: {s2: true, openalex: true, consensus: true}`（缺省全开）。
+候选统一走 rank → dedup → scope 门控 → top 20 candidate Issue，不会造成 Issue 洪水。
+
+### Consensus 授权步骤
+
+1. 在**不受限网络**（公司网络拦截 consensus.app）运行：
+   ```bash
+   python scripts/consensus_auth.py
+   ```
+   浏览器完成 Consensus 登录授权（免费账号即可，有月度额度），脚本打印 access_token。
+2. GitHub 仓库 → Settings → Secrets and variables → Actions 新增：
+   - `CONSENSUS_ACCESS_TOKEN`（必需）
+   - 可选：`CONSENSUS_REFRESH_TOKEN` / `CONSENSUS_CLIENT_ID` / `CONSENSUS_CLIENT_SECRET` /
+     `CONSENSUS_TOKEN_ENDPOINT`（token 过期时 CI 自动刷新一次）
+3. 手动触发 `Watch Repos & Pipeline`（stage=discover）验证召回。
+
+注意：refresh token 若发生轮换，CI 无法回写 secret；长期过期需重跑授权脚本。
+
 ## 数据存储
 
 ```
@@ -220,9 +253,15 @@ gh auth login
 
 arXiv API 有频率限制。脚本内置退避重试；持续失败时减小 `--limit` 或分批运行。
 
+### "consensus 无候选"
+
+先确认 `CONSENSUS_ACCESS_TOKEN` secret 已配置（未配置时日志显示
+"CONSENSUS_ACCESS_TOKEN not set; skip"，属预期）；已配置则查 CI 日志中
+initialize / tools-call 的状态码与错误（401 → token 过期，重跑 consensus_auth.py）。
+
 ### "No tests found"
 
-运行 `python -m pytest scripts/tests/ -v`（当前 86 个单元测试，全部离线可跑）。
+运行 `python -m pytest scripts/tests/ -v`（当前 105 个单元测试，全部离线可跑）。
 若提示找不到测试，确认从仓库根目录运行且 `scripts/tests/conftest.py` 存在。
 
 ### 缓存污染

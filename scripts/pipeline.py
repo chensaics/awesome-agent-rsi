@@ -22,7 +22,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from common import (ROOT, get_logger, get_queries, get_github_queries, load_existing_ids,
-                    save_json, setup_logging, format_readme_entry)
+                    save_json, setup_logging, format_readme_entry,
+                    get_s2_queries, get_openalex_queries, get_consensus_queries, source_enabled)
 from state import StateStore, make_item_id
 import dedup as dedup_mod
 import classify as classify_mod
@@ -39,7 +40,7 @@ def _connectors_discover(offline: bool) -> list[dict]:
     cands: list[dict] = []
     if offline:
         return cands
-    from connectors import arxiv, github as gh, gitlab, hf, dblp, doaj
+    from connectors import arxiv, github as gh, gitlab, hf, dblp, doaj, s2, openalex as oa, consensus
     arxiv_count = 0
     for name, q in get_queries().items():
         try:
@@ -75,6 +76,25 @@ def _connectors_discover(offline: bool) -> list[dict]:
         cands += hf.search_papers("self-improving", limit=10)
     except Exception as e:  # noqa: BLE001
         LOG.warning("hf papers failed: %s", e)
+    # S2 / OpenAlex / Consensus: 学术源接入 discover（各自限速，独立容错）
+    if source_enabled("s2"):
+        for q in get_s2_queries():
+            try:
+                cands += s2.search(q, limit=25)
+            except Exception as e:  # noqa: BLE001
+                LOG.warning("s2 discover %s failed: %s", q, e)
+    if source_enabled("openalex"):
+        for q in get_openalex_queries():
+            try:
+                cands += oa.search(q, per_page=25)
+            except Exception as e:  # noqa: BLE001
+                LOG.warning("openalex discover %s failed: %s", q, e)
+    if source_enabled("consensus"):
+        for q in get_consensus_queries():
+            try:
+                cands += consensus.search(q, page_size=10)
+            except Exception as e:  # noqa: BLE001
+                LOG.warning("consensus discover %s failed: %s", q, e)
     # DBLP + DOAJ: 每个 RSI 关键词组分别搜索
     for name, q in get_queries().items():
         # 提取纯文本关键词

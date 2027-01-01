@@ -257,6 +257,26 @@ def get_github_queries() -> list:
     return cfg.get("github_queries", GITHUB_QUERIES)
 
 
+def get_s2_queries() -> list:
+    cfg = load_sources_config()
+    return cfg.get("s2_queries", S2_QUERIES)
+
+
+def get_openalex_queries() -> list:
+    cfg = load_sources_config()
+    return cfg.get("openalex_queries", OPENALEX_QUERIES)
+
+
+def get_consensus_queries() -> list:
+    cfg = load_sources_config()
+    return cfg.get("consensus_queries", CONSENSUS_QUERIES)
+
+
+def source_enabled(name: str) -> bool:
+    """discover 阶段 per-source 开关（sources.yaml discover_sources）；缺省全部启用。"""
+    return bool(load_sources_config().get("discover_sources", {}).get(name, True))
+
+
 def get_watched_repos() -> list:
     cfg = load_sources_config()
     return cfg.get("watched_repos", [])
@@ -317,6 +337,33 @@ GITHUB_QUERIES = [
     "multi-agent self-evolution",
     "automated AI research agent",
     "agent tool creation self-improve",
+]
+
+# S2 / OpenAlex 发现查询：自然语言（两家的 search 不认 arXiv 的 ti:/abs: 布尔语法），
+# 主题与 ARXIV_QUERIES 一一对应。
+S2_QUERIES = [
+    "self-improving agent",
+    "self-evolving agent",
+    "recursive self-improvement language model",
+    "agent experience memory reflexion",
+    "self-rewarding language models",
+    "self-modifying agent godel machine",
+    "multi-agent self-evolution",
+    "automated AI research agent tool creation",
+]
+
+OPENALEX_QUERIES = S2_QUERIES  # 初始同词表，可在 sources.yaml 独立覆盖
+
+# Consensus 发现查询：自然语言问句（语义搜索）
+CONSENSUS_QUERIES = [
+    "LLM agent self-improvement",
+    "recursive self-improvement language models",
+    "prompt optimization evolutionary",
+    "agent memory self-evolution",
+    "self-rewarding language models",
+    "automated skill discovery LLM agents",
+    "self-evolving multi-agent systems",
+    "AI scientist automated research",
 ]
 
 

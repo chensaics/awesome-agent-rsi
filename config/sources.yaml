@@ -90,3 +90,15 @@ license_policy:
 # 可选 LLM 增强（默认关闭；开启后结果仍需人工审核）
 llm:
   enabled: false
+
+# 论文发现源查询词覆盖（自然语言；不填用 common.py 默认词表）
+# s2_queries: [...]
+# openalex_queries: [...]
+# consensus_queries: [...]
+
+# discover 阶段 per-source 开关（仅作用于 s2/openalex/consensus；缺省 true）
+# consensus 另需 CONSENSUS_ACCESS_TOKEN secret，无 token 自动跳过
+# discover_sources:
+#   s2: true
+#   openalex: true
+#   consensus: true
