@@ -47,6 +47,10 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           S2_API_KEY: ${{ secrets.S2_API_KEY }}
           RSI_WEBHOOK_URL: ${{ secrets.RSI_WEBHOOK_URL }}
+          CONSENSUS_ACCESS_TOKEN: ${{ secrets.CONSENSUS_ACCESS_TOKEN }}
+          CONSENSUS_REFRESH_TOKEN: ${{ secrets.CONSENSUS_REFRESH_TOKEN }}
+          CONSENSUS_CLIENT_ID: ${{ secrets.CONSENSUS_CLIENT_ID }}
+          CONSENSUS_CLIENT_SECRET: ${{ secrets.CONSENSUS_CLIENT_SECRET }}
         run: |
           OFFLINE_FLAG=""
           if [ "${{ inputs.offline }}" = "true" ]; then OFFLINE_FLAG="--offline"; fi
