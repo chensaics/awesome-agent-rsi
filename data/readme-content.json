@@ -9,6 +9,15 @@
           "title": "综述",
           "entries": [
             {
+              "title": "What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement",
+              "url": "https://arxiv.org/abs/2611.37168",
+              "year": "2026",
+              "type": "综述",
+              "openness": "❔ 未确认",
+              "strength": "支撑",
+              "desc": "以「改什么 × 谁来驱动」双轴组织可靠 RSI 路线图：输出精炼、基础模型训练、外壳演化、环境构建、反馈自动化、协同演化到递归自改进的七级里程碑，附目标/反馈双视角评测与可信性挑战。**机制**：七里程碑分类框架。**贡献**：把环境工程与反馈自动化纳入 RSI 主线。[清单](https://github.com/DEEP-JLU/Awesome-RSI)"
+            },
+            {
               "title": "Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops",
               "url": "https://arxiv.org/abs/2607.07663",
               "year": "2026",
@@ -4208,6 +4217,15 @@
               "openness": "✅ 开源",
               "strength": "支撑",
               "desc": "《Self-Improvements in Modern Agentic Systems: A Survey》（[§1](#sec-1)）配套清单。"
+            },
+            {
+              "title": "DEEP-JLU/Awesome-RSI",
+              "url": "https://github.com/DEEP-JLU/Awesome-RSI",
+              "year": "2026",
+              "type": "清单",
+              "openness": "✅ 开源",
+              "strength": "支撑",
+              "desc": "《What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement》（[§1](#sec-1)）配套清单，按七里程碑组织：输出精炼、基础模型训练、外壳演化、环境构建、反馈自动化、协同演化与递归自改进，含基准、开源库与应用分区（MIT）。"
             }
           ]
         }
@@ -4215,5 +4233,5 @@
       "toc": "一手技术报告、讲座、社区追踪与同类清单"
     }
   ],
-  "count": 431
+  "count": 433
 }

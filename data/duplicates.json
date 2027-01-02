@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T05:09:53.491043+00:00",
+  "generated_at": "2027-01-02T06:02:33.066348+00:00",
   "summary": {
-    "total_entries": 431,
-    "with_arxiv_id": 361,
-    "with_github_repo": 229,
+    "total_entries": 433,
+    "with_arxiv_id": 362,
+    "with_github_repo": 231,
     "no_standard_id": 16,
     "exact_duplicates": 0,
     "near_duplicates": 0,
@@ -14,82 +14,82 @@
   "project_paper_pairs": [],
   "no_id_entries": [
     {
-      "line": 141,
+      "line": 142,
       "name": "The Economics of Recursive Self-Improvement",
       "url": "https://elasticity.institute/rsi-paper.pdf"
     },
     {
-      "line": 149,
+      "line": 150,
       "name": "Intelligence Explosion Microeconomics",
       "url": "https://intelligence.org/files/IEM.pdf"
     },
     {
-      "line": 150,
+      "line": 151,
       "name": "The Singularity: A Philosophical Analysis",
       "url": "https://consc.net/papers/singularity.pdf"
     },
     {
-      "line": 153,
+      "line": 154,
       "name": "Evolutionary Principles in Self-Referential Learning（1987 毕业论文）",
       "url": "https://people.idsia.ch/~juergen/diploma1987ocr.pdf"
     },
     {
-      "line": 154,
+      "line": 155,
       "name": "Speculations Concerning the First Ultraintelligent Machine",
       "url": "https://www.sciencedirect.com/science/article/pii/S0065245808604180"
     },
     {
-      "line": 383,
+      "line": 384,
       "name": "Richelieu: Self-Evolving LLM-Based Agents for AI Diplomacy",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/df2d62b96a4003203450cf89cd338bb7-Abstract-Conference.html"
     },
     {
-      "line": 651,
+      "line": 652,
       "name": "Self-Improving Vision-Language-Action Models with Data Generation via Residual RL",
       "url": "https://iclr.cc/virtual/2026/poster/10008318"
     },
     {
-      "line": 753,
+      "line": 754,
       "name": "OpenAI AI Self-Improvement Evaluations",
       "url": "https://deploymentsafety.openai.com/gpt-5-6"
     },
     {
-      "line": 754,
+      "line": 755,
       "name": "Google DeepMind Frontier Safety Framework: ML R&D",
       "url": "https://deepmind.google/blog/strengthening-our-frontier-safety-framework/"
     },
     {
-      "line": 755,
+      "line": 756,
       "name": "Anthropic Autonomous AI R&D Evaluations",
       "url": "https://www.anthropic.com/transparency/model-report"
     },
     {
-      "line": 763,
+      "line": 764,
       "name": "TaskTrove",
       "url": "https://huggingface.co/datasets/open-thoughts/TaskTrove"
     },
     {
-      "line": 802,
+      "line": 803,
       "name": "From Shortcuts to Sabotage: Natural Emergent Misalignment from Reward Hacking",
       "url": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking"
     },
     {
-      "line": 803,
+      "line": 804,
       "name": "METR: Recent Reward Hacking in Frontier Models",
       "url": "https://metr.org/blog/2025-06-05-recent-reward-hacking"
     },
     {
-      "line": 804,
+      "line": 805,
       "name": "Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models",
       "url": "https://www.anthropic.com/research/reward-tampering"
     },
     {
-      "line": 822,
+      "line": 823,
       "name": "Safely Interruptible Agents",
       "url": "https://auai.org/~w-auai/uai2016/proceedings/papers/68.pdf"
     },
     {
-      "line": 893,
+      "line": 894,
       "name": "HAL: Holistic Agent Leaderboard",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a0928f924a344aaebbb7f6cd8d56e34c-Paper-Conference.pdf"
     }

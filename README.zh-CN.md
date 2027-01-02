@@ -12,7 +12,7 @@
 [English](README.md) | **中文**
 
 系统收集 Agent 自我改进领域的**开源项目、学术论文、基准测试、数据集与综述**，
-覆盖从「有界自我精炼」到「持久自我改进」再到「递归自我提升」的完整谱系。共 431 条精选条目。
+覆盖从「有界自我精炼」到「持久自我改进」再到「递归自我提升」的完整谱系。共 433 条精选条目。
 
 [入门路径](#start) · [术语与条目格式](#glossary) · [目录](#toc) · [贡献指南](#contributing) · [分类边界](docs/taxonomy.md) · [完整目录](CATALOG.md)
 
@@ -90,7 +90,7 @@
 
 > 💡 各章条目表默认折叠——点击 ▶ 摘要行展开；章末「⬆ 返回目录」可回到这里。浏览器页内搜索不覆盖折叠内容，全文检索请用[完整目录](CATALOG.md)。
 
-1. [综述与理论方法](#sec-1) — 领域地图、形式化定义、经典自指机器与极限分析（26 条）
+1. [综述与理论方法](#sec-1) — 领域地图、形式化定义、经典自指机器与极限分析（27 条）
 2. [记忆与经验积累](#sec-2) — 反思、经验库、上下文工程、技能文档与记忆架构（25 条）
 3. [提示词与工作流自我改进](#sec-3) — 提示优化、文本梯度、工作流与拓扑搜索（20 条）
 4. [工具创造与环境交互](#sec-4) — 可执行技能库、工具合成、环境生成、计算机操作（16 条）
@@ -104,7 +104,7 @@
 12. [基准、数据集与环境](#sec-12) — 直接 RSI 评测、能力代理基准、训练数据与测试床（64 条）
 13. [安全、对齐与内省](#sec-13) — 误进化、目标漂移、奖励篡改、安全门控与自我建模（32 条）
 14. [开源框架与基础设施](#sec-14) — 可自我改进运行时、记忆/训练/评测基建（29 条）
-15. [博客、演讲与相关清单](#sec-15) — 一手技术报告、讲座、社区追踪与同类清单（21 条）
+15. [博客、演讲与相关清单](#sec-15) — 一手技术报告、讲座、社区追踪与同类清单（22 条）
 
 ---
 
@@ -115,12 +115,13 @@
 领域地图、形式化定义、经典自指机器，以及「自我改进何时有效、何时到达极限」的理论分析。
 
 <details>
-<summary>📂 展开条目表（26 条 · 2 个小节）</summary>
+<summary>📂 展开条目表（27 条 · 2 个小节）</summary>
 
 ### 综述
 
 | 工作 | 年份 | 类型 | 开源 | 强度 | 简介 |
 | --- | --- | --- | --- | --- | --- |
+| [What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement](https://arxiv.org/abs/2611.37168) | 2026 | 综述 | ❔ 未确认 | 支撑 | 以「改什么 × 谁来驱动」双轴组织可靠 RSI 路线图：输出精炼、基础模型训练、外壳演化、环境构建、反馈自动化、协同演化到递归自改进的七级里程碑，附目标/反馈双视角评测与可信性挑战。**机制**：七里程碑分类框架。**贡献**：把环境工程与反馈自动化纳入 RSI 主线。[清单](https://github.com/DEEP-JLU/Awesome-RSI) |
 | [Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops](https://arxiv.org/abs/2607.07663) | 2026 | 综述 | ❔ 未确认 | 支撑 | 按更新目标与闭环程度综述近期工作，明确区分有界精炼与开放式 RSI。**机制**：loop closure 分类。**贡献**：给出「哪些步骤仍依赖人」的判据。 |
 | [Self-Improvements in Modern Agentic Systems: A Survey](https://arxiv.org/abs/2607.13104) | 2026 | 综述 | ✅ 开源 | 支撑 | 从系统级视角统一「基础模型更新」与「脚手架更新」两条路线。**机制**：冻结参数下的模型/外壳二分。**贡献**：强调独立评估与组件对照。[清单](https://github.com/selfimproving-agent/awesome-Self-Improving-Agents) |
 | [Self-Evolving Agent Harness（Harness Self-Evolution）](https://arxiv.org/abs/2610.18813) | 2026 | 综述 | ✅ 开源 | 支撑 | 66 页综述：固定基座模型下，执行经验如何成为持久外壳状态；含更新机制、进化搜索、continual PAC 分析与证据审计。**机制**：解释型/可执行型更新目标二分 + 选择/激活/归因/改进四类证据。**贡献**：对 93 组已报告对比做了证据分级。[仓库](https://github.com/zgcagi/Harness-RSI) |
@@ -909,7 +910,7 @@
 一手技术报告与演讲已按主题归入各章（如 [§12](#sec-12) 前沿实验室评估、[§13](#sec-13) 安全博客）；本章收录社区维护的同类清单与追踪资源。全部参考仓库的原始条目见 [CATALOG.md](CATALOG.md)；未收录候选经 `scripts/extract_all.py` 比对后进入审核管线（见 [docs/automation.md](docs/automation.md)）。Harness-RSI 阅读清单已随其综述收录于 [§1](#sec-1)。
 
 <details>
-<summary>📂 展开条目表（21 条 · 1 个小节）</summary>
+<summary>📂 展开条目表（22 条 · 1 个小节）</summary>
 
 ### 相关清单
 
@@ -936,6 +937,7 @@
 | [MdMahadiHasan1/Awesome-Medical-Recursive-Self-Improvement](https://github.com/MdMahadiHasan1/Awesome-Medical-Recursive-Self-Improvement) | 2026 | 清单 | ✅ 开源 | 支撑 | 医疗领域自改进 AI：论文、数据集、模型、环境、评估器与资源。 |
 | [EvoAgentX/Awesome-Self-Evolving-Agents](https://github.com/EvoAgentX/Awesome-Self-Evolving-Agents) | 2026 | 清单 | ✅ 开源 | 支撑 | 《A Comprehensive Survey of Self-Evolving AI Agents》（[§1](#sec-1)）配套的持续维护论文清单。 |
 | [selfimproving-agent/awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/awesome-Self-Improving-Agents) | 2026 | 清单 | ✅ 开源 | 支撑 | 《Self-Improvements in Modern Agentic Systems: A Survey》（[§1](#sec-1)）配套清单。 |
+| [DEEP-JLU/Awesome-RSI](https://github.com/DEEP-JLU/Awesome-RSI) | 2026 | 清单 | ✅ 开源 | 支撑 | 《What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement》（[§1](#sec-1)）配套清单，按七里程碑组织：输出精炼、基础模型训练、外壳演化、环境构建、反馈自动化、协同演化与递归自改进，含基准、开源库与应用分区（MIT）。 |
 
 [⬆ 返回目录](#toc)
 

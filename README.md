@@ -11,7 +11,7 @@
 
 **English** | [中文](README.zh-CN.md)
 
-A systematic collection of **open-source projects, papers, benchmarks, datasets and surveys** on agent self-improvement, spanning the full spectrum from *bounded self-refinement* to *persistent self-improvement* to *recursive self-improvement*. 431 curated entries.
+A systematic collection of **open-source projects, papers, benchmarks, datasets and surveys** on agent self-improvement, spanning the full spectrum from *bounded self-refinement* to *persistent self-improvement* to *recursive self-improvement*. 433 curated entries.
 
 [Getting Started](#start) · [Glossary & Entry Format](#glossary) · [Contents](#toc) · [Contributing](#contributing) · [Taxonomy](docs/taxonomy.md) · [Full Catalog](CATALOG.md)
 
@@ -89,7 +89,7 @@ Each chapter is organized into sections rendered as **tables**:
 
 > 💡 Entry tables are collapsed by default — click the ▶ summary line to expand a chapter; the ⬆ link at each chapter's end returns here. Browser in-page search skips collapsed content; use the [Full Catalog](CATALOG.md) for full-text search.
 
-1. [Surveys & Theoretical Foundations](#sec-1) — Field maps, formal definitions, classical self-referential machines, limit analyses (26 entries)
+1. [Surveys & Theoretical Foundations](#sec-1) — Field maps, formal definitions, classical self-referential machines, limit analyses (27 entries)
 2. [Memory & Experience Accumulation](#sec-2) — Reflection, experience libraries, context engineering, skill documents, memory architectures (25 entries)
 3. [Prompt & Workflow Self-Improvement](#sec-3) — Prompt optimization, textual gradients, workflow and topology search (20 entries)
 4. [Tool Creation & Environment Interaction](#sec-4) — Executable skill libraries, tool synthesis, environment generation, computer operation (16 entries)
@@ -103,7 +103,7 @@ Each chapter is organized into sections rendered as **tables**:
 12. [Benchmarks, Datasets & Environments](#sec-12) — Direct RSI evaluation, capability proxies, training data, testbeds (64 entries)
 13. [Safety, Alignment & Introspection](#sec-13) — Misevolution, goal drift, reward tampering, safety gating, self-modeling (32 entries)
 14. [Open-Source Frameworks & Infrastructure](#sec-14) — Self-improvable runtimes, memory/training/evaluation infrastructure (29 entries)
-15. [Blogs, Talks & Related Lists](#sec-15) — First-hand reports, talks, community tracking, related lists (21 entries)
+15. [Blogs, Talks & Related Lists](#sec-15) — First-hand reports, talks, community tracking, related lists (22 entries)
 
 ---
 
@@ -114,12 +114,13 @@ Each chapter is organized into sections rendered as **tables**:
 Field maps, formal definitions, classical self-referential machines, and theoretical analyses of when self-improvement works and where it hits limits.
 
 <details>
-<summary>📂 Expand entry tables (26 entries · 2 sections)</summary>
+<summary>📂 Expand entry tables (27 entries · 2 sections)</summary>
 
 ### Surveys
 
 | Work | Year | Type | Openness | Strength | Summary |
 | --- | --- | --- | --- | --- | --- |
+| [What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement](https://arxiv.org/abs/2611.37168) | 2026 | Survey | ❔ Unverified | Supporting | Roadmap for reliable RSI organized by what improves × who drives it: seven milestones from output refinement, foundation-model training, harness evolution, environment building, feedback automation and co-evolution to recursive self-improvement, plus target/feedback evaluation axes and trustworthiness challenges. **Mechanism**: seven-milestone taxonomy. **Contribution**: brings environment engineering and feedback automation into the RSI mainline. [List](https://github.com/DEEP-JLU/Awesome-RSI) |
 | [Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops](https://arxiv.org/abs/2607.07663) | 2026 | Survey | ❔ Unverified | Supporting | Surveys recent work by update target and degree of loop closure, explicitly separating bounded refinement from open-ended RSI. **Mechanism**: loop-closure taxonomy. **Contribution**: criteria for which steps still depend on humans. |
 | [Self-Improvements in Modern Agentic Systems: A Survey](https://arxiv.org/abs/2607.13104) | 2026 | Survey | ✅ Open | Supporting | Unifies the two routes of foundation-model updates and scaffold updates from a systems perspective. **Mechanism**: model/harness dichotomy under frozen parameters. **Contribution**: emphasizes independent evaluation and component ablations. [List](https://github.com/selfimproving-agent/awesome-Self-Improving-Agents) |
 | [Self-Evolving Agent Harness（Harness Self-Evolution）](https://arxiv.org/abs/2610.18813) | 2026 | Survey | ✅ Open | Supporting | 66-page survey: how execution experience becomes persistent harness state under a fixed base model; covers update mechanisms, evolutionary search, continual PAC analysis and evidence auditing. **Mechanism**: interpretive/executable update-target dichotomy + four evidence classes (selection/activation/attribution/improvement). **Contribution**: evidence grading of 93 reported comparisons. [Repo](https://github.com/zgcagi/Harness-RSI) |
@@ -908,7 +909,7 @@ Self-improvable runtimes (RSI substrates), harness evolution engineering, and me
 First-hand technical reports and talks are placed in their topic chapters (e.g. frontier-lab evaluations in [§12](#sec-12), safety blogs in [§13](#sec-13)); this chapter collects community-maintained lists and tracking resources. [CATALOG.md](CATALOG.md) aggregates the raw entries extracted from all reference repos; uncurated candidates enter the review pipeline via `scripts/extract_all.py` (see [docs/automation.md](docs/automation.md)). The Harness-RSI reading list is included with its survey in [§1](#sec-1).
 
 <details>
-<summary>📂 Expand entry tables (21 entries · 1 section)</summary>
+<summary>📂 Expand entry tables (22 entries · 1 section)</summary>
 
 ### Related Awesome Lists
 
@@ -935,6 +936,7 @@ First-hand technical reports and talks are placed in their topic chapters (e.g. 
 | [MdMahadiHasan1/Awesome-Medical-Recursive-Self-Improvement](https://github.com/MdMahadiHasan1/Awesome-Medical-Recursive-Self-Improvement) | 2026 | List | ✅ Open | Supporting | Self-improving medical AI: papers, datasets, models, environments, evaluators and resources. |
 | [EvoAgentX/Awesome-Self-Evolving-Agents](https://github.com/EvoAgentX/Awesome-Self-Evolving-Agents) | 2026 | List | ✅ Open | Supporting | Continuously maintained companion paper list of "A Comprehensive Survey of Self-Evolving AI Agents" ([§1](#sec-1)). |
 | [selfimproving-agent/awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/awesome-Self-Improving-Agents) | 2026 | List | ✅ Open | Supporting | Companion list of "Self-Improvements in Modern Agentic Systems: A Survey" ([§1](#sec-1)). |
+| [DEEP-JLU/Awesome-RSI](https://github.com/DEEP-JLU/Awesome-RSI) | 2026 | List | ✅ Open | Supporting | Companion list of "What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement" ([§1](#sec-1)); organized by seven milestones (output refinement, foundation-model training, harness evolution, environment building, feedback automation, co-evolution, RSI), with benchmark/library/application sections (MIT). |
 
 [⬆ Back to Contents](#toc)
 

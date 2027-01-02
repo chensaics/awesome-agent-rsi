@@ -19,5 +19,6 @@
   "https://github.com/ThreeSR/Awesome-Inference-Time-Scaling": "Comprehensive inference-time scaling paper list with a \"Self-Improvement and RSI\" section; this list mainly draws on that section.",
   "https://github.com/MdMahadiHasan1/Awesome-Medical-Recursive-Self-Improvement": "Self-improving medical AI: papers, datasets, models, environments, evaluators and resources.",
   "https://github.com/EvoAgentX/Awesome-Self-Evolving-Agents": "Continuously maintained companion paper list of \"A Comprehensive Survey of Self-Evolving AI Agents\" ([§1](#sec-1)).",
-  "https://github.com/selfimproving-agent/awesome-Self-Improving-Agents": "Companion list of \"Self-Improvements in Modern Agentic Systems: A Survey\" ([§1](#sec-1))."
+  "https://github.com/selfimproving-agent/awesome-Self-Improving-Agents": "Companion list of \"Self-Improvements in Modern Agentic Systems: A Survey\" ([§1](#sec-1)).",
+  "https://github.com/DEEP-JLU/Awesome-RSI": "Companion list of \"What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement\" ([§1](#sec-1)); organized by seven milestones (output refinement, foundation-model training, harness evolution, environment building, feedback automation, co-evolution, RSI), with benchmark/library/application sections (MIT)."
 }
