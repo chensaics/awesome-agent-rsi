@@ -85,13 +85,33 @@ def render_chapters(content: dict, meta: dict, en_entries: dict[str, str],
         parts = [f'<a id="sec-{num}"></a>', "", f"## {num}. {title}", ""]
         if intro:
             parts += [intro, ""]
-        for i, sec in enumerate(ch["sections"]):
-            sec_title = sec["title"]
-            if lang == "en" and i < len(en_sections):
-                sec_title = en_sections[i]
-            if sec_title:
-                parts += [f"### {sec_title}", ""]
-            parts += [render_table(sec["entries"], lang, meta, en_entries, fallbacks), ""]
+        n_entries = sum(len(s["entries"]) for s in ch["sections"])
+        if n_entries:
+            # 只数有标题的小节（第 4/6/9/11/15 章为单个无标题小节）
+            n_sec = 0
+            for i, sec in enumerate(ch["sections"]):
+                t = en_sections[i] if (lang == "en" and i < len(en_sections)) else sec["title"]
+                n_sec += bool(t)
+            if lang == "zh":
+                sec_part = f" · {n_sec} 个小节" if n_sec else ""
+                summary = f"<summary>📂 展开条目表（{n_entries} 条{sec_part}）</summary>"
+                back = "[⬆ 返回目录](#toc)"
+            else:
+                ew = "entry" if n_entries == 1 else "entries"
+                sec_part = f" · {n_sec} section{'s' if n_sec != 1 else ''}" if n_sec else ""
+                summary = f"<summary>📂 Expand entry tables ({n_entries} {ew}{sec_part})</summary>"
+                back = "[⬆ Back to Contents](#toc)"
+            # </summary> 后的空行是 GitHub 渲染 details 内 markdown 表格的硬要求；
+            # 锚点/## 标题/intro 保持在 details 外（CHAPTER_RE 与 #sec-N 深链契约）
+            parts += ["<details>", summary, ""]
+            for i, sec in enumerate(ch["sections"]):
+                sec_title = sec["title"]
+                if lang == "en" and i < len(en_sections):
+                    sec_title = en_sections[i]
+                if sec_title:
+                    parts += [f"### {sec_title}", ""]
+                parts += [render_table(sec["entries"], lang, meta, en_entries, fallbacks), ""]
+            parts += [back, "", "</details>"]
         blocks.append("\n".join(parts).rstrip() + "\n")
     return "\n".join(blocks)
 
@@ -104,7 +124,10 @@ def render_toc(content: dict, meta: dict, lang: str) -> str:
         title = (mch.get("title") or ch["title"]) if lang == "en" else ch["title"]
         toc = (mch.get("toc") or ch.get("toc", "")) if lang == "en" else ch.get("toc", "")
         suffix = f" — {toc}" if toc else ""
-        lines.append(f"{num}. [{title}](#sec-{num}){suffix}")
+        count = sum(len(s["entries"]) for s in ch["sections"])
+        cnt = (f"（{count} 条）" if lang == "zh"
+               else f" ({count} {'entry' if count == 1 else 'entries'})")
+        lines.append(f"{num}. [{title}](#sec-{num}){suffix}{cnt}")
     return "\n".join(lines)
 
 

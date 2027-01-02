@@ -45,6 +45,9 @@ A systematic collection of **open-source projects, papers, benchmarks, datasets 
 
 ## 📖 Glossary & Entry Format
 
+<details>
+<summary>📖 Core terms, column definitions & evidence note (click to expand)</summary>
+
 ### Core Terms
 
 | Term | 中文 | Meaning |
@@ -78,9 +81,13 @@ Each chapter is organized into sections rendered as **tables**:
 
 > ⚠️ **Evidence note**: all performance numbers are **author-reported** unless stated otherwise; vendor blog claims are not independent verification. "Structurally self-referential" does not mean "the improvement mechanism is proven to get stronger". Entries within each section are ordered by year, newest first.
 
+</details>
+
 <a id="toc"></a>
 
 ## 🗂️ Contents
+
+> 💡 Entry tables are collapsed by default — click the ▶ summary line to expand a chapter; the ⬆ link at each chapter's end returns here. Browser in-page search skips collapsed content; use the [Full Catalog](CATALOG.md) for full-text search.
 
 {{TOC}}
 

@@ -45,6 +45,9 @@ A systematic collection of **open-source projects, papers, benchmarks, datasets 
 
 ## 📖 Glossary & Entry Format
 
+<details>
+<summary>📖 Core terms, column definitions & evidence note (click to expand)</summary>
+
 ### Core Terms
 
 | Term | 中文 | Meaning |
@@ -78,25 +81,29 @@ Each chapter is organized into sections rendered as **tables**:
 
 > ⚠️ **Evidence note**: all performance numbers are **author-reported** unless stated otherwise; vendor blog claims are not independent verification. "Structurally self-referential" does not mean "the improvement mechanism is proven to get stronger". Entries within each section are ordered by year, newest first.
 
+</details>
+
 <a id="toc"></a>
 
 ## 🗂️ Contents
 
-1. [Surveys & Theoretical Foundations](#sec-1) — Field maps, formal definitions, classical self-referential machines, limit analyses
-2. [Memory & Experience Accumulation](#sec-2) — Reflection, experience libraries, context engineering, skill documents, memory architectures
-3. [Prompt & Workflow Self-Improvement](#sec-3) — Prompt optimization, textual gradients, workflow and topology search
-4. [Tool Creation & Environment Interaction](#sec-4) — Executable skill libraries, tool synthesis, environment generation, computer operation
-5. [Self-Modifying Agents & Code Self-Improvement](#sec-5) — Agents rewriting their own implementation, software-engineering experience reuse
-6. [Multi-Agent Collaboration & Co-Evolution](#sec-6) — Debate, team evolution, experience sharing, evaluator co-evolution
-7. [Automated Evaluation & Feedback](#sec-7) — Self-correction foundations, judge training, evaluation methodology, evidence auditing
-8. [Training & Distillation](#sec-8) — Bootstrapped reasoning, self-generated data, self-play, test-time training, failure modes
-9. [Open-Ended Exploration & Evolutionary Search](#sec-9) — Quality diversity, program evolution, automatic curricula, open-ended discovery
-10. [Automated AI R&D & Scientific Discovery](#sec-10) — Automated research loops, ML engineering automation, AI scientists
-11. [Embodied & Physical Self-Improvement](#sec-11) — Self-improvement of robot policies, skills and world models
-12. [Benchmarks, Datasets & Environments](#sec-12) — Direct RSI evaluation, capability proxies, training data, testbeds
-13. [Safety, Alignment & Introspection](#sec-13) — Misevolution, goal drift, reward tampering, safety gating, self-modeling
-14. [Open-Source Frameworks & Infrastructure](#sec-14) — Self-improvable runtimes, memory/training/evaluation infrastructure
-15. [Blogs, Talks & Related Lists](#sec-15) — First-hand reports, talks, community tracking, related lists
+> 💡 Entry tables are collapsed by default — click the ▶ summary line to expand a chapter; the ⬆ link at each chapter's end returns here. Browser in-page search skips collapsed content; use the [Full Catalog](CATALOG.md) for full-text search.
+
+1. [Surveys & Theoretical Foundations](#sec-1) — Field maps, formal definitions, classical self-referential machines, limit analyses (26 entries)
+2. [Memory & Experience Accumulation](#sec-2) — Reflection, experience libraries, context engineering, skill documents, memory architectures (25 entries)
+3. [Prompt & Workflow Self-Improvement](#sec-3) — Prompt optimization, textual gradients, workflow and topology search (20 entries)
+4. [Tool Creation & Environment Interaction](#sec-4) — Executable skill libraries, tool synthesis, environment generation, computer operation (16 entries)
+5. [Self-Modifying Agents & Code Self-Improvement](#sec-5) — Agents rewriting their own implementation, software-engineering experience reuse (41 entries)
+6. [Multi-Agent Collaboration & Co-Evolution](#sec-6) — Debate, team evolution, experience sharing, evaluator co-evolution (13 entries)
+7. [Automated Evaluation & Feedback](#sec-7) — Self-correction foundations, judge training, evaluation methodology, evidence auditing (28 entries)
+8. [Training & Distillation](#sec-8) — Bootstrapped reasoning, self-generated data, self-play, test-time training, failure modes (43 entries)
+9. [Open-Ended Exploration & Evolutionary Search](#sec-9) — Quality diversity, program evolution, automatic curricula, open-ended discovery (24 entries)
+10. [Automated AI R&D & Scientific Discovery](#sec-10) — Automated research loops, ML engineering automation, AI scientists (30 entries)
+11. [Embodied & Physical Self-Improvement](#sec-11) — Self-improvement of robot policies, skills and world models (19 entries)
+12. [Benchmarks, Datasets & Environments](#sec-12) — Direct RSI evaluation, capability proxies, training data, testbeds (64 entries)
+13. [Safety, Alignment & Introspection](#sec-13) — Misevolution, goal drift, reward tampering, safety gating, self-modeling (32 entries)
+14. [Open-Source Frameworks & Infrastructure](#sec-14) — Self-improvable runtimes, memory/training/evaluation infrastructure (29 entries)
+15. [Blogs, Talks & Related Lists](#sec-15) — First-hand reports, talks, community tracking, related lists (21 entries)
 
 ---
 
@@ -105,6 +112,9 @@ Each chapter is organized into sections rendered as **tables**:
 ## 1. Surveys & Theoretical Foundations
 
 Field maps, formal definitions, classical self-referential machines, and theoretical analyses of when self-improvement works and where it hits limits.
+
+<details>
+<summary>📂 Expand entry tables (26 entries · 2 sections)</summary>
 
 ### Surveys
 
@@ -142,11 +152,18 @@ Field maps, formal definitions, classical self-referential machines, and theoret
 | [Evolutionary Principles in Self-Referential Learning（1987 毕业论文）](https://people.idsia.ch/~juergen/diploma1987ocr.pdf) | 1987 | Paper | ❔ Unverified | Recursive | Meta-evolution of recursive improvement learning methods and self-referential learning mechanisms (1987 diploma thesis). **Mechanism**: meta-meta-…-hook. **Contribution**: Schmidhuber's starting point for self-referential learning. |
 | [Speculations Concerning the First Ultraintelligent Machine](https://www.sciencedirect.com/science/article/pii/S0065245808604180) | 1965 | Paper | ❔ Unverified | Supporting | The source of the intelligence-explosion argument: a machine that can improve machine design triggers accelerating capability growth (Advances in Computers). **Mechanism**: thought experiment. **Contribution**: I. J. Good's original formulation. |
 
+[⬆ Back to Contents](#toc)
+
+</details>
+
 <a id="sec-2"></a>
 
 ## 2. Memory & Experience Accumulation
 
 The update target is **textual knowledge**: episodic memory, cross-task experience, context playbooks, Markdown skill documents, and memory architectures themselves. Executable code skills live in [§4](#sec-4); coding-specific experience libraries in [§5](#sec-5).
+
+<details>
+<summary>📂 Expand entry tables (25 entries · 4 sections)</summary>
 
 ### Reflection & Experience Libraries
 
@@ -193,11 +210,18 @@ The update target is **textual knowledge**: episodic memory, cross-task experien
 | [Library Drift: Diagnosing and Fixing Silent Drift in Self-Evolving Skill Libraries](https://arxiv.org/abs/2605.19576) | 2026 | Paper | ✅ Open | Supporting | Diagnoses silent drift in skill libraries, periodically retiring low-contribution skills with capacity caps. **Mechanism**: contribution auditing + retirement policy. **Contribution**: empirical study of long-term skill-library health. [Code](https://github.com/amazon-science/Self-Evolving-Agents-Ratchet) |
 | [Useful Memories Become Faulty When Continuously Updated by LLMs](https://arxiv.org/abs/2605.12978) | 2026 | Paper | ✅ Open | Supporting | Empirical evidence that continual LLM memory consolidation degrades memories; keeping raw episodes is more stable. **Mechanism**: controlled comparison of memory update policies. **Contribution**: important counterexample to the more-editing-is-better intuition. [Code](https://github.com/DylanZSZ/Memory-Collapse-Eval) |
 
+[⬆ Back to Contents](#toc)
+
+</details>
+
 <a id="sec-3"></a>
 
 ## 3. Prompt & Workflow Self-Improvement
 
 Optimizing prompts/instructions, driving "gradients" with textual feedback, and searching workflow graphs and multi-agent topologies. Work where the improver rewrites its own code lives in [§5](#sec-5).
+
+<details>
+<summary>📂 Expand entry tables (20 entries · 2 sections)</summary>
 
 ### Prompt Optimization
 
@@ -229,11 +253,18 @@ Optimizing prompts/instructions, driving "gradients" with textual feedback, and 
 | [Symbolic Learning Enables Self-Evolving Agents](https://arxiv.org/abs/2406.18532) | 2024 | Paper | ✅ Open | Persistent | Jointly revises pipeline structure, prompts and tools via backpropagation of linguistic losses (AI Open 2025). **Mechanism**: symbolic gradients + network-level updates. **Contribution**: treats the whole agent network as trainable. [Code](https://github.com/aiwaves-cn/agents) |
 | [DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines](https://arxiv.org/abs/2310.03714) | 2023 | Paper | ✅ Open | Persistent | Compiles declarative LM programs against user metrics, optimizing prompts and demonstrations (ICLR 2024). **Mechanism**: modular programs + teleprompter optimizers. **Contribution**: de facto standard for programmatic LM optimization. [Code](https://github.com/stanfordnlp/dspy) |
 
+[⬆ Back to Contents](#toc)
+
+</details>
+
 <a id="sec-4"></a>
 
 ## 4. Tool Creation & Environment Interaction
 
 Synthesizing **executable** tools and code skills, generating/adapting training environments, and accumulating capability in computer and GUI operation. Textual skill documents live in [§2](#sec-2).
+
+<details>
+<summary>📂 Expand entry tables (16 entries)</summary>
 
 | Work | Year | Type | Openness | Strength | Summary |
 | --- | --- | --- | --- | --- | --- |
@@ -254,11 +285,18 @@ Synthesizing **executable** tools and code skills, generating/adapting training 
 | [Large Language Models as Tool Makers (LATM)](https://arxiv.org/abs/2305.17126) | 2023 | Paper | ❔ Unverified | Persistent | Strong models make reusable tools (functions); weak models call them to solve problems (ICLR 2024). **Mechanism**: tool maker-user division of labor. **Contribution**: representative cost-reducing tool synthesis. |
 | [CREATOR: Tool Creation for Disentangling Abstract and Concrete Reasoning](https://arxiv.org/abs/2305.14318) | 2023 | Paper | ❔ Unverified | Supporting | Creates tools via documentation, disentangling abstract design from concrete execution. **Mechanism**: documentation → tool creation. **Contribution**: early comparison point for the tool-creation paradigm. |
 
+[⬆ Back to Contents](#toc)
+
+</details>
+
 <a id="sec-5"></a>
 
 ## 5. Self-Modifying Agents & Code Self-Improvement
 
 Agents that **rewrite their own implementation/control logic** and carry the changes into subsequent rounds — the core RSI lineage; plus experience reuse and repair training in software engineering.
+
+<details>
+<summary>📂 Expand entry tables (41 entries · 3 sections)</summary>
 
 ### Self-Referential & Self-Modifying Systems
 
@@ -316,11 +354,18 @@ Agents that **rewrite their own implementation/control logic** and carry the cha
 | [Teaching Large Language Models to Self-Debug](https://arxiv.org/abs/2304.05128) | 2023 | Paper | ❔ Unverified | Supporting | Teaches models to inspect execution results, explain code, and iteratively repair (ICLR 2024). **Mechanism**: execution feedback + iterative prompting. **Contribution**: foundational self-debugging method (current-round improvement). |
 | [AgentCoder: Multi-Agent Code Generation with Iterative Testing and Optimisation](https://arxiv.org/abs/2312.13010) | 2023 | Paper | ❔ Unverified | Supporting | Programmer/test-designer/test-executor three-agent feedback loop iteratively repairs code. **Mechanism**: test-driven multi-agent loop. **Contribution**: classic comparison point for current-round code repair. |
 
+[⬆ Back to Contents](#toc)
+
+</details>
+
 <a id="sec-6"></a>
 
 ## 6. Multi-Agent Collaboration & Co-Evolution
 
 Improvement arises from **inter-agent interaction or population structure**: team evolution, experience sharing, social self-play, evaluator co-evolution. Self-play training whose main product is weight updates lives in [§8](#sec-8).
+
+<details>
+<summary>📂 Expand entry tables (13 entries)</summary>
 
 | Work | Year | Type | Openness | Strength | Summary |
 | --- | --- | --- | --- | --- | --- |
@@ -338,11 +383,18 @@ Improvement arises from **inter-agent interaction or population structure**: tea
 | [Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://arxiv.org/abs/2305.14325) | 2023 | Paper | ❔ Unverified | Supporting | Multiple instances iteratively propose and critique each other, converging to more accurate answers (ICML 2024). **Mechanism**: debate-style current-round improvement. **Contribution**: founded multi-agent debate (no persistent change). |
 | [Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate](https://arxiv.org/abs/2305.19118) | 2023 | Paper | ❔ Unverified | Supporting | Adversarial debate + a judge counteracts thought degeneration in iterative reflection (EMNLP 2024). **Mechanism**: adversarial debate. **Contribution**: important comparison point for debate mechanisms. |
 
+[⬆ Back to Contents](#toc)
+
+</details>
+
 <a id="sec-7"></a>
 
 ## 7. Automated Evaluation & Feedback
 
 Foundational self-correction and verification methods, judge/reward-model training, and the methodology and evidence auditing of "how to measure self-improvement correctly". Concrete benchmarks live in [§12](#sec-12).
+
+<details>
+<summary>📂 Expand entry tables (28 entries · 3 sections)</summary>
 
 ### Self-Correction & Verification Foundations
 
@@ -387,11 +439,18 @@ Foundational self-correction and verification methods, judge/reward-model traini
 | [Spontaneous Reward Hacking in Iterative Self-Refinement](https://arxiv.org/abs/2407.04549) | 2024 | Paper | ❔ Unverified | Supporting | Documents judge-score inflation without real quality gains in iterative self-refinement. **Mechanism**: judge-inflation empirics. **Contribution**: early evidence that self-feedback is unreliable. |
 | [SWE-bench+: Are Coding Agents Really Resolving Issues?](https://arxiv.org/abs/2410.06992) | 2024 | Paper | ❔ Unverified | Supporting | Reveals solution leakage and weak assertions simultaneously contaminating promotion and reporting. **Mechanism**: benchmark audit + hardening. **Contribution**: required reading on coding self-improvement evaluation. |
 
+[⬆ Back to Contents](#toc)
+
+</details>
+
 <a id="sec-8"></a>
 
 ## 8. Training & Distillation
 
 The main product is **weight updates**: bootstrapped reasoning, self-generated data, self-reward, self-play, test-time training, model-harness co-evolution, and the limits and failure modes of self-training.
+
+<details>
+<summary>📂 Expand entry tables (43 entries · 6 sections)</summary>
 
 ### Bootstrapped Reasoning & Self-Generated Data
 
@@ -466,11 +525,18 @@ The main product is **weight updates**: bootstrapped reasoning, self-generated d
 | [Escaping Model Collapse via Synthetic Data Verification](https://arxiv.org/abs/2510.16657) | 2025 | Paper | ✅ Open | Supporting | When iterative self-training collapses, how external verification stabilizes near-term gains, and its long-term limits. **Mechanism**: verification-filtering convergence analysis. **Contribution**: theory + empirics of model collapse. [Code](https://github.com/liuqiyuanhhh/Verified-Synthetic-Data) |
 | [Guided Self-Improvement (GSI)](https://arxiv.org/abs/2411.00750) | 2024 | Paper | ✅ Open | Supporting | Repeated self-training loses hard examples; Socratic prompting restores sampling coverage. **Mechanism**: difficulty-aware guidance. **Contribution**: mitigation of self-training coverage degeneration. [Code](https://github.com/Yiwen-Ding/Guided-Self-Improvement) |
 
+[⬆ Back to Contents](#toc)
+
+</details>
+
 <a id="sec-9"></a>
 
 ## 9. Open-Ended Exploration & Evolutionary Search
 
 Quality diversity, environment-agent co-evolution, LLM-guided program evolution, and automatic curricula. Work whose evolution target is the agent's own code lives in [§5](#sec-5).
+
+<details>
+<summary>📂 Expand entry tables (24 entries)</summary>
 
 | Work | Year | Type | Openness | Strength | Summary |
 | --- | --- | --- | --- | --- | --- |
@@ -499,11 +565,18 @@ Quality diversity, environment-agent co-evolution, LLM-guided program evolution,
 | [Illuminating Search Spaces by Mapping Elites (MAP-Elites)](https://arxiv.org/abs/1504.04909) | 2015 | Paper | ❔ Unverified | Supporting | Quality diversity: discovers an archive of diverse, locally optimal solutions. **Mechanism**: behavior-space grid archive. **Contribution**: founded QD algorithms; one intellectual source of the DGM archive. |
 | [POWERPLAY: Training an Increasingly General Problem Solver by Continually Searching for the Simplest Still Unsolvable Problem](https://arxiv.org/abs/1112.5309) | 2011 | Paper | ❔ Unverified | Persistent | Alternates inventing new tasks with modifying the solver; the verified skill set keeps expanding. **Mechanism**: simplest-unsolvable-problem search. **Contribution**: pre-LLM classic of automatic curricula. |
 
+[⬆ Back to Contents](#toc)
+
+</details>
+
 <a id="sec-10"></a>
 
 ## 10. Automated AI R&D & Scientific Discovery
 
 Closed-loop automated research (idea → experiment → paper), ML engineering automation, and scientific discovery agents. Evaluation of research capability lives in [§12](#sec-12).
+
+<details>
+<summary>📂 Expand entry tables (30 entries · 2 sections)</summary>
 
 ### Automated AI R&D & ML Engineering
 
@@ -545,11 +618,18 @@ Closed-loop automated research (idea → experiment → paper), ML engineering a
 | [Autonomous Chemical Research with Large Language Models (Coscientist)](https://doi.org/10.1038/s41586-023-06792-0) | 2023 | Paper | ✅ Open | Supporting | GPT-4 reads hardware documentation and writes code to drive liquid handlers/cloud labs (Nature). **Mechanism**: LLM orchestration of experimental hardware. **Contribution**: milestone of autonomous chemical research. [Code](https://github.com/gomesgroup/coscientist) |
 | [An Autonomous Laboratory for the Accelerated Synthesis of Novel Materials (A-Lab)](https://doi.org/10.1038/s41586-023-06734-w) | 2023 | Paper | ✅ Open | Supporting | Literature-LM recipes + active-learning refinement synthesize 36/57 target materials in 17 days (Nature). **Mechanism**: synthesis-characterization-learning loop. **Contribution**: benchmark autonomous materials lab. [Code](https://github.com/CederGroupHub/alabos) |
 
+[⬆ Back to Contents](#toc)
+
+</details>
+
 <a id="sec-11"></a>
 
 ## 11. Embodied & Physical Self-Improvement
 
 Self-improvement of robot policies, skills, world models, and hardware, plus experience accumulation in simulated embodied agents. Embodied benchmarks live in [§12](#sec-12); surveys in [§1](#sec-1).
+
+<details>
+<summary>📂 Expand entry tables (19 entries)</summary>
 
 | Work | Year | Type | Openness | Strength | Summary |
 | --- | --- | --- | --- | --- | --- |
@@ -573,11 +653,18 @@ Self-improvement of robot policies, skills, world models, and hardware, plus exp
 | [LRLL: Lifelong Robot Library Learning](https://arxiv.org/abs/2406.18746) | 2024 | Paper | ❔ Unverified | Persistent | Self-growing compositional skill library via LLM coding + memory retrieval + experience distillation (ICRA 2024). **Mechanism**: lifelong skill-library learning. **Contribution**: gradient-free robot skill accumulation. [Project](https://gtziafas.github.io/LRLL_project) |
 | [RoboCat: A Self-Improving Robotic Agent](https://arxiv.org/abs/2306.11706) | 2023 | Paper | 🔒 Closed | Persistent | Fine-tunes task branches, collects practice trajectories, merges with demonstrations to retrain the generalist model (DeepMind). **Mechanism**: self-generated-experience retraining. **Contribution**: early milestone of robot self-improvement training. [Blog](https://deepmind.google/blog/robocat-a-self-improving-robotic-agent/) |
 
+[⬆ Back to Contents](#toc)
+
+</details>
+
 <a id="sec-12"></a>
 
 ## 12. Benchmarks, Datasets & Environments
 
 Direct RSI evaluation, lifelong-learning testbeds, capability proxy benchmarks, training data, and executable environments. Evaluation **methodology** research lives in [§7](#sec-7).
+
+<details>
+<summary>📂 Expand entry tables (64 entries · 8 sections)</summary>
 
 ### Direct RSI & Self-Improvement Evaluation
 
@@ -683,11 +770,18 @@ Direct RSI evaluation, lifelong-learning testbeds, capability proxy benchmarks, 
 | [AgentGym](https://arxiv.org/abs/2406.04151) | 2024 | Dataset | ✅ Open | Supporting | Platform and benchmark suite for evolving LLM agents across diverse environments, with the AgentEvol method. **Mechanism**: multi-environment training platform. **Contribution**: agent-evolution training infrastructure. [Code](https://github.com/WooooDyy/AgentGym) |
 | [SWE-Gym](https://arxiv.org/abs/2412.21139) | 2024 | Dataset | ✅ Open | Supporting | Executable repo tasks and trajectories for training SWE agents and inference-time verifiers (ICML 2025). **Mechanism**: training environments + trajectories. **Contribution**: standard data for SWE self-training. [Code](https://github.com/SWE-Gym/SWE-Gym) |
 
+[⬆ Back to Contents](#toc)
+
+</details>
+
 <a id="sec-13"></a>
 
 ## 13. Safety, Alignment & Introspection
 
 Misevolution, goal drift, reward tampering, evaluation deception, safety gating mechanisms, and the introspection/self-modeling capabilities that support self-improvement. Safety surveys live in [§1](#sec-1); safety benchmarks in [§12](#sec-12).
+
+<details>
+<summary>📂 Expand entry tables (32 entries · 5 sections)</summary>
 
 ### Misevolution & Drift Risks
 
@@ -746,11 +840,18 @@ Misevolution, goal drift, reward tampering, evaluation deception, safety gating 
 | [Recursive Introspection: Teaching Language Model Agents How to Self-Improve](https://arxiv.org/abs/2407.18219) | 2024 | Paper | ❔ Unverified | Supporting | Trains models to inspect failed attempts and recursively improve responses across rounds (NeurIPS 2024). **Mechanism**: recursive-introspection fine-tuning. **Contribution**: introspective capability is trainable. |
 | [Language Models (Mostly) Know What They Know](https://arxiv.org/abs/2207.05221) | 2022 | Paper | ❔ Unverified | Supporting | Models can evaluate their own claims and predict which questions they know how to answer. **Mechanism**: self-knowledge measurement. **Contribution**: foundations of self-calibration. |
 
+[⬆ Back to Contents](#toc)
+
+</details>
+
 <a id="sec-14"></a>
 
 ## 14. Open-Source Frameworks & Infrastructure
 
 Self-improvable runtimes (RSI substrates), harness evolution engineering, and memory/training/evaluation infrastructure. Method systems with papers live in their respective method chapters.
+
+<details>
+<summary>📂 Expand entry tables (29 entries · 3 sections)</summary>
 
 ### Self-Improving Runtimes & RSI Substrates
 
@@ -796,11 +897,18 @@ Self-improvable runtimes (RSI substrates), harness evolution engineering, and me
 | [ART](https://github.com/OpenPipe/ART) | 2025 | Project | ✅ Open | Supporting | Training framework for agent RL from scored trajectories. **Mechanism**: trajectory RL. **Contribution**: self-improvement training infrastructure. |
 | [verl](https://github.com/verl-project/verl) | 2024 | Project | ✅ Open | Supporting | Distributed training framework with custom rollout/reward/policy-update loops. **Mechanism**: flexible RL training. **Contribution**: underlying infrastructure for self-play/self-training. |
 
+[⬆ Back to Contents](#toc)
+
+</details>
+
 <a id="sec-15"></a>
 
 ## 15. Blogs, Talks & Related Lists
 
 First-hand technical reports and talks are placed in their topic chapters (e.g. frontier-lab evaluations in [§12](#sec-12), safety blogs in [§13](#sec-13)); this chapter collects community-maintained lists and tracking resources. [CATALOG.md](CATALOG.md) aggregates the raw entries extracted from all reference repos; uncurated candidates enter the review pipeline via `scripts/extract_all.py` (see [docs/automation.md](docs/automation.md)). The Harness-RSI reading list is included with its survey in [§1](#sec-1).
+
+<details>
+<summary>📂 Expand entry tables (21 entries · 1 section)</summary>
 
 ### Related Awesome Lists
 
@@ -827,6 +935,10 @@ First-hand technical reports and talks are placed in their topic chapters (e.g. 
 | [MdMahadiHasan1/Awesome-Medical-Recursive-Self-Improvement](https://github.com/MdMahadiHasan1/Awesome-Medical-Recursive-Self-Improvement) | 2026 | List | ✅ Open | Supporting | Self-improving medical AI: papers, datasets, models, environments, evaluators and resources. |
 | [EvoAgentX/Awesome-Self-Evolving-Agents](https://github.com/EvoAgentX/Awesome-Self-Evolving-Agents) | 2026 | List | ✅ Open | Supporting | Continuously maintained companion paper list of "A Comprehensive Survey of Self-Evolving AI Agents" ([§1](#sec-1)). |
 | [selfimproving-agent/awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/awesome-Self-Improving-Agents) | 2026 | List | ✅ Open | Supporting | Companion list of "Self-Improvements in Modern Agentic Systems: A Survey" ([§1](#sec-1)). |
+
+[⬆ Back to Contents](#toc)
+
+</details>
 
 ---
 

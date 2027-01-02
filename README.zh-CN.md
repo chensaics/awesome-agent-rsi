@@ -46,6 +46,9 @@
 
 ## 📖 术语与条目格式
 
+<details>
+<summary>📖 核心术语、列定义与证据提示（点击展开）</summary>
+
 ### 核心术语
 
 | 术语 | English | 含义 |
@@ -79,25 +82,29 @@
 
 > ⚠️ **证据提示**：条目中的性能数字均为**作者报告**，除非另有说明；发布商博客声明不等于独立验证。「结构上自指」不等于「已证明改进机制变得更强」。各小节内条目按年份倒序排列。
 
+</details>
+
 <a id="toc"></a>
 
 ## 🗂️ 目录
 
-1. [综述与理论方法](#sec-1) — 领域地图、形式化定义、经典自指机器与极限分析
-2. [记忆与经验积累](#sec-2) — 反思、经验库、上下文工程、技能文档与记忆架构
-3. [提示词与工作流自我改进](#sec-3) — 提示优化、文本梯度、工作流与拓扑搜索
-4. [工具创造与环境交互](#sec-4) — 可执行技能库、工具合成、环境生成、计算机操作
-5. [自我修改智能体与代码自我改进](#sec-5) — 改写自身实现的智能体、软件工程经验复用
-6. [多智能体协作与共同进化](#sec-6) — 辩论、团队进化、经验共享、评估器协同进化
-7. [自动评测与反馈](#sec-7) — 自我纠错基础、评判器训练、评测方法学与证据审计
-8. [训练与蒸馏](#sec-8) — 自举推理、自生成数据、自我博弈、测试时训练与失败模式
-9. [开放式探索与进化搜索](#sec-9) — 质量多样性、程序进化、自动课程与开放式发现
-10. [自动化 AI 研发与科学发现](#sec-10) — 自动科研闭环、ML 工程自动化、AI 科学家
-11. [具身与物理自我改进](#sec-11) — 机器人策略、技能与世界模型的自我改进
-12. [基准、数据集与环境](#sec-12) — 直接 RSI 评测、能力代理基准、训练数据与测试床
-13. [安全、对齐与内省](#sec-13) — 误进化、目标漂移、奖励篡改、安全门控与自我建模
-14. [开源框架与基础设施](#sec-14) — 可自我改进运行时、记忆/训练/评测基建
-15. [博客、演讲与相关清单](#sec-15) — 一手技术报告、讲座、社区追踪与同类清单
+> 💡 各章条目表默认折叠——点击 ▶ 摘要行展开；章末「⬆ 返回目录」可回到这里。浏览器页内搜索不覆盖折叠内容，全文检索请用[完整目录](CATALOG.md)。
+
+1. [综述与理论方法](#sec-1) — 领域地图、形式化定义、经典自指机器与极限分析（26 条）
+2. [记忆与经验积累](#sec-2) — 反思、经验库、上下文工程、技能文档与记忆架构（25 条）
+3. [提示词与工作流自我改进](#sec-3) — 提示优化、文本梯度、工作流与拓扑搜索（20 条）
+4. [工具创造与环境交互](#sec-4) — 可执行技能库、工具合成、环境生成、计算机操作（16 条）
+5. [自我修改智能体与代码自我改进](#sec-5) — 改写自身实现的智能体、软件工程经验复用（41 条）
+6. [多智能体协作与共同进化](#sec-6) — 辩论、团队进化、经验共享、评估器协同进化（13 条）
+7. [自动评测与反馈](#sec-7) — 自我纠错基础、评判器训练、评测方法学与证据审计（28 条）
+8. [训练与蒸馏](#sec-8) — 自举推理、自生成数据、自我博弈、测试时训练与失败模式（43 条）
+9. [开放式探索与进化搜索](#sec-9) — 质量多样性、程序进化、自动课程与开放式发现（24 条）
+10. [自动化 AI 研发与科学发现](#sec-10) — 自动科研闭环、ML 工程自动化、AI 科学家（30 条）
+11. [具身与物理自我改进](#sec-11) — 机器人策略、技能与世界模型的自我改进（19 条）
+12. [基准、数据集与环境](#sec-12) — 直接 RSI 评测、能力代理基准、训练数据与测试床（64 条）
+13. [安全、对齐与内省](#sec-13) — 误进化、目标漂移、奖励篡改、安全门控与自我建模（32 条）
+14. [开源框架与基础设施](#sec-14) — 可自我改进运行时、记忆/训练/评测基建（29 条）
+15. [博客、演讲与相关清单](#sec-15) — 一手技术报告、讲座、社区追踪与同类清单（21 条）
 
 ---
 
@@ -106,6 +113,9 @@
 ## 1. 综述与理论方法
 
 领域地图、形式化定义、经典自指机器，以及「自我改进何时有效、何时到达极限」的理论分析。
+
+<details>
+<summary>📂 展开条目表（26 条 · 2 个小节）</summary>
 
 ### 综述
 
@@ -143,11 +153,18 @@
 | [Evolutionary Principles in Self-Referential Learning（1987 毕业论文）](https://people.idsia.ch/~juergen/diploma1987ocr.pdf) | 1987 | 论文 | ❔ 未确认 | 递归 | 递归改进学习方法的元进化与自指学习机制。**机制**：meta-meta-…-hook。**贡献**：Schmidhuber 的自指学习起点。 |
 | [Speculations Concerning the First Ultraintelligent Machine](https://www.sciencedirect.com/science/article/pii/S0065245808604180) | 1965 | 论文 | ❔ 未确认 | 支撑 | 智能爆炸论证的源头：能改进机器设计的机器将触发加速的能力增长（Advances in Computers）。**机制**：思想实验。**贡献**：I. J. Good 的原始表述。 |
 
+[⬆ 返回目录](#toc)
+
+</details>
+
 <a id="sec-2"></a>
 
 ## 2. 记忆与经验积累
 
 更新对象是**文本态知识**：情景记忆、跨任务经验、上下文手册、Markdown 技能文档，以及记忆架构本身。可执行代码技能见 [§4](#sec-4)，编码领域专属经验库见 [§5](#sec-5)。
+
+<details>
+<summary>📂 展开条目表（25 条 · 4 个小节）</summary>
 
 ### 反思与经验库
 
@@ -194,11 +211,18 @@
 | [Library Drift: Diagnosing and Fixing Silent Drift in Self-Evolving Skill Libraries](https://arxiv.org/abs/2605.19576) | 2026 | 论文 | ✅ 开源 | 支撑 | 诊断技能库「静默漂移」，周期性退役低贡献技能并设容量上限。**机制**：贡献审计 + 退役策略。**贡献**：技能库长期健康维护的实证研究。[代码](https://github.com/amazon-science/Self-Evolving-Agents-Ratchet) |
 | [Useful Memories Become Faulty When Continuously Updated by LLMs](https://arxiv.org/abs/2605.12978) | 2026 | 论文 | ✅ 开源 | 支撑 | 实证：LLM 持续整合记忆反而使其劣化，保留原始 episode 更稳。**机制**：记忆更新策略对照实验。**贡献**：对「记忆越改越好」直觉的重要反例。[代码](https://github.com/DylanZSZ/Memory-Collapse-Eval) |
 
+[⬆ 返回目录](#toc)
+
+</details>
+
 <a id="sec-3"></a>
 
 ## 3. 提示词与工作流自我改进
 
 优化提示词/指令、以文本反馈驱动「梯度」、搜索工作流图与多智能体拓扑。改进器修改自身代码的工作见 [§5](#sec-5)。
+
+<details>
+<summary>📂 展开条目表（20 条 · 2 个小节）</summary>
 
 ### 提示词优化
 
@@ -230,11 +254,18 @@
 | [Symbolic Learning Enables Self-Evolving Agents](https://arxiv.org/abs/2406.18532) | 2024 | 论文 | ✅ 开源 | 持久 | 以语言损失反向传播联合修订流水线结构、提示与工具（AI Open 2025）。**机制**：符号「梯度」+ 网络级更新。**贡献**：把整个智能体网络当作可训练对象。[代码](https://github.com/aiwaves-cn/agents) |
 | [DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines](https://arxiv.org/abs/2310.03714) | 2023 | 论文 | ✅ 开源 | 持久 | 声明式 LM 程序按用户指标编译，优化提示与示范（ICLR 2024）。**机制**：模块化程序 + teleprompter 优化器。**贡献**：LM 程序化优化的事实标准。[代码](https://github.com/stanfordnlp/dspy) |
 
+[⬆ 返回目录](#toc)
+
+</details>
+
 <a id="sec-4"></a>
 
 ## 4. 工具创造与环境交互
 
 合成**可执行**的工具与代码技能、生成/改造训练环境、在计算机与 GUI 操作中积累能力。文本态技能文档见 [§2](#sec-2)。
+
+<details>
+<summary>📂 展开条目表（16 条）</summary>
 
 | 工作 | 年份 | 类型 | 开源 | 强度 | 简介 |
 | --- | --- | --- | --- | --- | --- |
@@ -255,11 +286,18 @@
 | [Large Language Models as Tool Makers (LATM)](https://arxiv.org/abs/2305.17126) | 2023 | 论文 | ❔ 未确认 | 持久 | 强模型制造可复用工具（函数），弱模型调用工具解题（ICLR 2024）。**机制**：工具制造-使用分工。**贡献**：工具合成降低成本的代表方案。 |
 | [CREATOR: Tool Creation for Disentangling Abstract and Concrete Reasoning](https://arxiv.org/abs/2305.14318) | 2023 | 论文 | ❔ 未确认 | 支撑 | 通过文档创建工具，解耦抽象设计与具体执行。**机制**：文档→工具创建。**贡献**：工具创造范式的早期对照。 |
 
+[⬆ 返回目录](#toc)
+
+</details>
+
 <a id="sec-5"></a>
 
 ## 5. 自我修改智能体与代码自我改进
 
 智能体**改写自身实现/控制逻辑**并将改动延续到后续轮次——RSI 的核心谱系；以及软件工程领域的经验复用与修复训练。
+
+<details>
+<summary>📂 展开条目表（41 条 · 3 个小节）</summary>
 
 ### 自指与自我修改系统
 
@@ -317,11 +355,18 @@
 | [Teaching Large Language Models to Self-Debug](https://arxiv.org/abs/2304.05128) | 2023 | 论文 | ❔ 未确认 | 支撑 | 教模型检查执行结果、解释代码并迭代修复（ICLR 2024）。**机制**：执行反馈 + 迭代提示。**贡献**：自调试基础方法（当前轮改进）。 |
 | [AgentCoder: Multi-Agent Code Generation with Iterative Testing and Optimisation](https://arxiv.org/abs/2312.13010) | 2023 | 论文 | ❔ 未确认 | 支撑 | 程序员/测试设计者/测试执行者三智能体反馈循环迭代修复代码。**机制**：测试驱动多智能体循环。**贡献**：当前轮代码修复的经典对照。 |
 
+[⬆ 返回目录](#toc)
+
+</details>
+
 <a id="sec-6"></a>
 
 ## 6. 多智能体协作与共同进化
 
 改进来自**智能体间交互或种群结构**：团队进化、经验共享、社交自我博弈、评估器协同进化。以权重更新为主要产物的自我博弈训练见 [§8](#sec-8)。
+
+<details>
+<summary>📂 展开条目表（13 条）</summary>
 
 | 工作 | 年份 | 类型 | 开源 | 强度 | 简介 |
 | --- | --- | --- | --- | --- | --- |
@@ -339,11 +384,18 @@
 | [Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://arxiv.org/abs/2305.14325) | 2023 | 论文 | ❔ 未确认 | 支撑 | 多实例迭代提案与同行批判收敛到更准确答案（ICML 2024）。**机制**：辩论式当前轮改进。**贡献**：多智能体辩论奠基（无持久改变）。 |
 | [Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate](https://arxiv.org/abs/2305.19118) | 2023 | 论文 | ❔ 未确认 | 支撑 | 对抗式辩论 + 裁判对抗迭代反思中的思维退化（EMNLP 2024）。**机制**：对抗辩论。**贡献**：辩论机制的重要对照。 |
 
+[⬆ 返回目录](#toc)
+
+</details>
+
 <a id="sec-7"></a>
 
 ## 7. 自动评测与反馈
 
 自我纠错与验证的基础方法、评判器/奖励模型训练，以及「如何正确度量自我改进」的方法学与证据审计。具体基准见 [§12](#sec-12)。
+
+<details>
+<summary>📂 展开条目表（28 条 · 3 个小节）</summary>
 
 ### 自我纠错与验证基础
 
@@ -388,11 +440,18 @@
 | [Spontaneous Reward Hacking in Iterative Self-Refinement](https://arxiv.org/abs/2407.04549) | 2024 | 论文 | ❔ 未确认 | 支撑 | 记录迭代自精炼中评判分数膨胀而真实质量不升。**机制**：judge inflation 实证。**贡献**：自反馈不可靠的早期证据。 |
 | [SWE-bench+: Are Coding Agents Really Resolving Issues?](https://arxiv.org/abs/2410.06992) | 2024 | 论文 | ❔ 未确认 | 支撑 | 揭示解法泄漏与弱断言同时污染晋级与报告。**机制**：基准审计 + 加固。**贡献**：编码自改进评测的必读警示。 |
 
+[⬆ 返回目录](#toc)
+
+</details>
+
 <a id="sec-8"></a>
 
 ## 8. 训练与蒸馏
 
 主要产物是**权重更新**：自举推理、自生成数据、自我奖励、自我博弈、测试时训练、模型-外壳共进化，以及自训练的极限与失败模式。
+
+<details>
+<summary>📂 展开条目表（43 条 · 6 个小节）</summary>
 
 ### 自举推理与自生成数据
 
@@ -467,11 +526,18 @@
 | [Escaping Model Collapse via Synthetic Data Verification](https://arxiv.org/abs/2510.16657) | 2025 | 论文 | ✅ 开源 | 支撑 | 迭代自训何时坍缩、外部验证如何稳定近期收益及其长期极限。**机制**：验证过滤收敛分析。**贡献**：模型坍缩的理论+实证。[代码](https://github.com/liuqiyuanhhh/Verified-Synthetic-Data) |
 | [Guided Self-Improvement (GSI)](https://arxiv.org/abs/2411.00750) | 2024 | 论文 | ✅ 开源 | 支撑 | 重复自训练丢失难例，用苏格拉底式提示恢复采样覆盖。**机制**：难度感知引导。**贡献**：自训练覆盖退化的缓解。[代码](https://github.com/Yiwen-Ding/Guided-Self-Improvement) |
 
+[⬆ 返回目录](#toc)
+
+</details>
+
 <a id="sec-9"></a>
 
 ## 9. 开放式探索与进化搜索
 
 质量多样性、环境-智能体共同进化、LLM 引导的程序进化与自动课程。进化对象是智能体自身代码的工作见 [§5](#sec-5)。
+
+<details>
+<summary>📂 展开条目表（24 条）</summary>
 
 | 工作 | 年份 | 类型 | 开源 | 强度 | 简介 |
 | --- | --- | --- | --- | --- | --- |
@@ -500,11 +566,18 @@
 | [Illuminating Search Spaces by Mapping Elites (MAP-Elites)](https://arxiv.org/abs/1504.04909) | 2015 | 论文 | ❔ 未确认 | 支撑 | 质量多样性：发现多样且各自局部最优的解档案。**机制**：行为空间网格档案。**贡献**：QD 算法奠基，DGM 档案的思想源头之一。 |
 | [POWERPLAY: Training an Increasingly General Problem Solver by Continually Searching for the Simplest Still Unsolvable Problem](https://arxiv.org/abs/1112.5309) | 2011 | 论文 | ❔ 未确认 | 持久 | 交替发明新任务与修改求解器，已验证技能集不断扩展。**机制**：最简未解问题搜索。**贡献**：自动课程的前 LLM 经典。 |
 
+[⬆ 返回目录](#toc)
+
+</details>
+
 <a id="sec-10"></a>
 
 ## 10. 自动化 AI 研发与科学发现
 
 自动科研闭环（想法→实验→论文）、ML 工程自动化与科学发现智能体。科研能力的评测见 [§12](#sec-12)。
+
+<details>
+<summary>📂 展开条目表（30 条 · 2 个小节）</summary>
 
 ### 自动化 AI 研发与 ML 工程
 
@@ -546,11 +619,18 @@
 | [Autonomous Chemical Research with Large Language Models (Coscientist)](https://doi.org/10.1038/s41586-023-06792-0) | 2023 | 论文 | ✅ 开源 | 支撑 | GPT-4 读硬件文档写代码驱动液体处理器/云实验室（Nature）。**机制**：LLM 编排实验硬件。**贡献**：自主化学研究里程碑。[代码](https://github.com/gomesgroup/coscientist) |
 | [An Autonomous Laboratory for the Accelerated Synthesis of Novel Materials (A-Lab)](https://doi.org/10.1038/s41586-023-06734-w) | 2023 | 论文 | ✅ 开源 | 支撑 | 文献 LM 配方 + 主动学习精化，17 天合成 36/57 目标材料（Nature）。**机制**：合成-表征-学习闭环。**贡献**：材料自主实验室标杆。[代码](https://github.com/CederGroupHub/alabos) |
 
+[⬆ 返回目录](#toc)
+
+</details>
+
 <a id="sec-11"></a>
 
 ## 11. 具身与物理自我改进
 
 机器人策略、技能、世界模型与硬件的自我改进，以及仿真具身智能体的经验积累。具身基准见 [§12](#sec-12)，综述见 [§1](#sec-1)。
+
+<details>
+<summary>📂 展开条目表（19 条）</summary>
 
 | 工作 | 年份 | 类型 | 开源 | 强度 | 简介 |
 | --- | --- | --- | --- | --- | --- |
@@ -574,11 +654,18 @@
 | [LRLL: Lifelong Robot Library Learning](https://arxiv.org/abs/2406.18746) | 2024 | 论文 | ❔ 未确认 | 持久 | LLM 编码+记忆检索+经验蒸馏的自增长可组合技能库（ICRA 2024）。**机制**：终身技能库学习。**贡献**：无梯度机器人技能积累。[项目](https://gtziafas.github.io/LRLL_project) |
 | [RoboCat: A Self-Improving Robotic Agent](https://arxiv.org/abs/2306.11706) | 2023 | 论文 | 🔒 闭源 | 持久 | 微调任务分支、收集练习轨迹、与示范合并重训通才模型（DeepMind）。**机制**：自生成经验重训。**贡献**：机器人自改进训练早期里程碑。[博客](https://deepmind.google/blog/robocat-a-self-improving-robotic-agent/) |
 
+[⬆ 返回目录](#toc)
+
+</details>
+
 <a id="sec-12"></a>
 
 ## 12. 基准、数据集与环境
 
 直接 RSI 评测、终身学习测试床、能力代理基准、训练数据与可执行环境。评测**方法学**研究见 [§7](#sec-7)。
+
+<details>
+<summary>📂 展开条目表（64 条 · 8 个小节）</summary>
 
 ### 直接 RSI 与自我改进评测
 
@@ -684,11 +771,18 @@
 | [AgentGym](https://arxiv.org/abs/2406.04151) | 2024 | 数据集 | ✅ 开源 | 支撑 | 跨多样环境进化 LLM 智能体的平台与基准套件，附 AgentEvol 方法。**机制**：多环境训练平台。**贡献**：智能体进化训练基建。[代码](https://github.com/WooooDyy/AgentGym) |
 | [SWE-Gym](https://arxiv.org/abs/2412.21139) | 2024 | 数据集 | ✅ 开源 | 支撑 | 可执行仓库任务与轨迹，训练 SWE 智能体与推理时验证器（ICML 2025）。**机制**：训练环境+轨迹。**贡献**：SWE 自训练标准数据。[代码](https://github.com/SWE-Gym/SWE-Gym) |
 
+[⬆ 返回目录](#toc)
+
+</details>
+
 <a id="sec-13"></a>
 
 ## 13. 安全、对齐与内省
 
 误进化、目标漂移、奖励篡改、评估欺骗、安全门控机制，以及支撑自我改进的内省与自我建模能力。安全综述见 [§1](#sec-1)，安全基准见 [§12](#sec-12)。
+
+<details>
+<summary>📂 展开条目表（32 条 · 5 个小节）</summary>
 
 ### 误进化与漂移风险
 
@@ -747,11 +841,18 @@
 | [Recursive Introspection: Teaching Language Model Agents How to Self-Improve](https://arxiv.org/abs/2407.18219) | 2024 | 论文 | ❔ 未确认 | 支撑 | 训练模型检查失败尝试并跨轮递归改进响应（NeurIPS 2024）。**机制**：递归内省微调。**贡献**：内省能力可训练。 |
 | [Language Models (Mostly) Know What They Know](https://arxiv.org/abs/2207.05221) | 2022 | 论文 | ❔ 未确认 | 支撑 | 模型能评估自身主张并预测知道如何回答的问题。**机制**：自我知识度量。**贡献**：自校准基础。 |
 
+[⬆ 返回目录](#toc)
+
+</details>
+
 <a id="sec-14"></a>
 
 ## 14. 开源框架与基础设施
 
 可自我改进的运行时（RSI 基底）、外壳进化工程、记忆/训练/评测基建。有论文的方法系统见对应方法章节。
+
+<details>
+<summary>📂 展开条目表（29 条 · 3 个小节）</summary>
 
 ### 可自我改进运行时与 RSI 基底
 
@@ -797,11 +898,18 @@
 | [ART](https://github.com/OpenPipe/ART) | 2025 | 项目 | ✅ 开源 | 支撑 | 从打分轨迹做智能体强化学习的训练框架。**机制**：轨迹 RL。**贡献**：自改进训练基建。 |
 | [verl](https://github.com/verl-project/verl) | 2024 | 项目 | ✅ 开源 | 支撑 | 自定义 rollout/奖励/策略更新循环的分布式训练框架。**机制**：灵活 RL 训练。**贡献**：自博弈/自训练底层基建。 |
 
+[⬆ 返回目录](#toc)
+
+</details>
+
 <a id="sec-15"></a>
 
 ## 15. 博客、演讲与相关清单
 
 一手技术报告与演讲已按主题归入各章（如 [§12](#sec-12) 前沿实验室评估、[§13](#sec-13) 安全博客）；本章收录社区维护的同类清单与追踪资源。全部参考仓库的原始条目见 [CATALOG.md](CATALOG.md)；未收录候选经 `scripts/extract_all.py` 比对后进入审核管线（见 [docs/automation.md](docs/automation.md)）。Harness-RSI 阅读清单已随其综述收录于 [§1](#sec-1)。
+
+<details>
+<summary>📂 展开条目表（21 条 · 1 个小节）</summary>
 
 ### 相关清单
 
@@ -828,6 +936,10 @@
 | [MdMahadiHasan1/Awesome-Medical-Recursive-Self-Improvement](https://github.com/MdMahadiHasan1/Awesome-Medical-Recursive-Self-Improvement) | 2026 | 清单 | ✅ 开源 | 支撑 | 医疗领域自改进 AI：论文、数据集、模型、环境、评估器与资源。 |
 | [EvoAgentX/Awesome-Self-Evolving-Agents](https://github.com/EvoAgentX/Awesome-Self-Evolving-Agents) | 2026 | 清单 | ✅ 开源 | 支撑 | 《A Comprehensive Survey of Self-Evolving AI Agents》（[§1](#sec-1)）配套的持续维护论文清单。 |
 | [selfimproving-agent/awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/awesome-Self-Improving-Agents) | 2026 | 清单 | ✅ 开源 | 支撑 | 《Self-Improvements in Modern Agentic Systems: A Survey》（[§1](#sec-1)）配套清单。 |
+
+[⬆ 返回目录](#toc)
+
+</details>
 
 ---
 

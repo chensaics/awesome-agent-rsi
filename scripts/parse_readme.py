@@ -48,7 +48,7 @@ def parse(text: str) -> dict:
     for line in text.splitlines():
         mt = TOC_RE.match(line)
         if mt:
-            toc[int(mt.group(1))] = mt.group(3).strip()
+            toc[int(mt.group(1))] = re.sub(r"（\d+ 条）$|\s*\(\d+ entr(?:y|ies)\)$", "", mt.group(3).strip())
             continue
         m = CHAPTER_RE.match(line)
         if m:
@@ -79,7 +79,8 @@ def parse(text: str) -> dict:
                 "strength": strength.strip(), "desc": desc.strip(),
             })
             continue
-        if in_intro and line.strip() and not line.startswith(("#", "<a ", "---", "<!--")):
+        if in_intro and line.strip() and not line.startswith(
+                ("#", "<a ", "---", "<!--", "<details", "<summary", "</details", "</summary")):
             intro_lines.append(line.strip())
     flush_intro()
     for c in chapters:
