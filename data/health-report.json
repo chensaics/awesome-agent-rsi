@@ -1,22 +1,22 @@
 {
-  "generated_at": "2027-01-02T09:45:52.057394+00:00",
-  "total": 5411,
+  "generated_at": "2027-01-02T12:54:08.906737+00:00",
+  "total": 5412,
   "states": {
-    "classified": 1925,
-    "discovered": 1818,
-    "pending_review": 1586,
-    "rejected": 82
+    "classified": 1783,
+    "discovered": 819,
+    "pending_review": 2586,
+    "rejected": 224
   },
   "license_classes": {
-    "unknown": 5316,
-    "permissive": 94,
-    "copyleft": 1
+    "unknown": 5259,
+    "permissive": 148,
+    "copyleft": 5
   },
   "judge_total": 0,
   "judge_verified": 0,
   "has_code": 0,
   "has_dataset": 0,
-  "out_of_scope": 5,
+  "out_of_scope": 258,
   "failed": 0,
   "pending_top": [
     {
@@ -112,51 +112,96 @@
   ],
   "out_of_scope_pending": [
     {
-      "id": "gh:microsoft/rd-agent",
-      "title": "microsoft/RD-Agent",
-      "url": "https://github.com/microsoft/RD-Agent",
+      "id": "gh:yebof/quant-agent",
+      "title": "yebof/quant-agent",
+      "url": "https://github.com/yebof/quant-agent",
       "chapter": null,
       "license_class": "permissive",
       "score": 0,
       "scope_reason": "no-rsi-signal"
     },
     {
-      "id": "gh:langtalks/swe-agent",
-      "title": "langtalks/swe-agent",
-      "url": "https://github.com/langtalks/swe-agent",
+      "id": "gh:richchen-maker/openclaw-multi-agent-team",
+      "title": "Richchen-maker/openclaw-multi-agent-team",
+      "url": "https://github.com/Richchen-maker/openclaw-multi-agent-team",
       "chapter": null,
       "license_class": "permissive",
       "score": 0,
       "scope_reason": "no-rsi-signal"
     },
     {
-      "id": "gh:maximerobeyns/self_improving_coding_agent",
-      "title": "MaximeRobeyns/self_improving_coding_agent",
-      "url": "https://github.com/MaximeRobeyns/self_improving_coding_agent",
+      "id": "gh:15087312/cortex_agent",
+      "title": "15087312/cortex_agent",
+      "url": "https://github.com/15087312/cortex_agent",
       "chapter": null,
       "license_class": "permissive",
       "score": 0,
       "scope_reason": "no-rsi-signal"
     },
     {
-      "id": "gh:wangkant/personagent",
-      "title": "wangkant/personagent",
-      "url": "https://github.com/wangkant/personagent",
+      "id": "gh:fanhua041027/symbiotic-cognitive-immune-system-agent",
+      "title": "Fanhua041027/Symbiotic-Cognitive-Immune-System-Agent",
+      "url": "https://github.com/Fanhua041027/Symbiotic-Cognitive-Immune-System-Agent",
       "chapter": null,
       "license_class": "permissive",
       "score": 0,
       "scope_reason": "no-rsi-signal"
     },
     {
-      "id": "gh:akj2018/multi-ai-agent-systems-with-crewai",
-      "title": "akj2018/Multi-AI-Agent-Systems-with-crewAI",
-      "url": "https://github.com/akj2018/Multi-AI-Agent-Systems-with-crewAI",
+      "id": "arxiv:2603.19461",
+      "title": "Hyperagents",
+      "url": "https://arxiv.org/abs/2603.19461",
       "chapter": null,
+      "license_class": "unknown",
+      "score": 0,
+      "scope_reason": "no-rsi-signal"
+    },
+    {
+      "id": "gh:yang1999code/controllable-agent",
+      "title": "Yang1999code/controllable-agent",
+      "url": "https://github.com/Yang1999code/controllable-agent",
+      "chapter": null,
+      "license_class": "unknown",
+      "score": 0,
+      "scope_reason": "no-rsi-signal"
+    },
+    {
+      "id": "gh:redmaplewww/deepreason-agents-framework",
+      "title": "redmaplewww/DeepReason-Agents-Framework",
+      "url": "https://github.com/redmaplewww/DeepReason-Agents-Framework",
+      "chapter": null,
+      "license_class": "unknown",
+      "score": 0,
+      "scope_reason": "no-rsi-signal"
+    },
+    {
+      "id": "arxiv:2612.42406",
+      "title": "Spatial-RSI: Recursive Harness Evolution for Agentic Spatial Reasoning",
+      "url": "https://arxiv.org/abs/2612.42406",
+      "chapter": null,
+      "license_class": "unknown",
+      "score": 0,
+      "scope_reason": "no-rsi-signal"
+    },
+    {
+      "id": "arxiv:2612.43061",
+      "title": "RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves",
+      "url": "https://arxiv.org/abs/2612.43061",
+      "chapter": null,
+      "license_class": "unknown",
+      "score": 0,
+      "scope_reason": "no-rsi-signal"
+    },
+    {
+      "id": "arxiv:2612.48994",
+      "title": "Omni Agents' Last Exam",
+      "url": "https://huggingface.co/papers/2612.48994",
+      "chapter": "基准、数据集与环境",
       "license_class": "unknown",
       "score": 0,
       "scope_reason": "no-rsi-signal"
     }
   ],
-  "recall_summary": "参照 3547 篇，漏判 19 篇（从未抓到 0）→ 建议关键词：暂无",
+  "recall_summary": "参照 3547 篇，漏判 47 篇（从未抓到 0）→ 建议关键词：暂无",
   "pipeline_all_ok": true
 }

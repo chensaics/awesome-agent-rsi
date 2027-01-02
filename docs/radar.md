@@ -4,7 +4,7 @@
 
 ## 2027-01-02
 
-> 新增/更新 5241 条（论文 4506 · 项目/数据 735）
+> 新增/更新 4915 条（论文 4287 · 项目/数据 628）
 
 ### 📄 论文
 - [CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification](https://arxiv.org/abs/2604.01687) `2026-04` `未分类` `unknown` ★0.00
@@ -81,8 +81,9 @@
 - [Humanity’s Last System](https://github.com/humanityslastsystem/hls) `2026` `未分类` `unknown` ★0.00
 
 ### 🔭 仓库动态
-- **stanfordnlp/dspy**: 2 issues
-- **All-Hands-AI/OpenHands**: 4 issues
+- **stanfordnlp/dspy**: 1 issues
+- **All-Hands-AI/OpenHands**: 1 issues
+- **SWE-bench/SWE-bench**: 1 issues
 
 ## 2027-01-01
 

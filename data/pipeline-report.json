@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:45:51.627783+00:00",
+  "generated_at": "2027-01-02T12:54:08.596392+00:00",
   "results": [
     {
       "stage": "discover",
@@ -9,12 +9,12 @@
     {
       "stage": "dedup",
       "processed": 1000,
-      "new": 956,
-      "merged": 44
+      "new": 858,
+      "merged": 142
     },
     {
       "stage": "classify",
-      "processed": 956
+      "processed": 858
     },
     {
       "stage": "enrich",
@@ -29,8 +29,8 @@
       "stage": "review",
       "pending": 1000,
       "ledger": 1000,
-      "in_scope": 995,
-      "out_of_scope": 5,
+      "in_scope": 742,
+      "out_of_scope": 258,
       "issues_created": 20
     },
     {

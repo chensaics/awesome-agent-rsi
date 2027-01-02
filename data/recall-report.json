@@ -1,16 +1,82 @@
 {
-  "checked_at": "2027-01-02T09:45:51.921845+00:00",
+  "checked_at": "2027-01-02T12:54:08.809182+00:00",
   "reference_count": 3547,
-  "missed": 19,
+  "missed": 47,
   "reasons": {
-    "excluded": 19
+    "excluded": 47
   },
-  "pending_review": 3528,
+  "pending_review": 3500,
   "suggested_keywords": [],
   "misses": [
     {
+      "arxiv_id": "2610.34938",
+      "title": "2610.34938",
+      "reason": "excluded",
+      "source": "CrepuscularIRIS"
+    },
+    {
+      "arxiv_id": "2611.05450",
+      "title": "2611.05450",
+      "reason": "excluded",
+      "source": "CrepuscularIRIS"
+    },
+    {
+      "arxiv_id": "2611.15309",
+      "title": "2611.15309",
+      "reason": "excluded",
+      "source": "CrepuscularIRIS"
+    },
+    {
+      "arxiv_id": "2203.01302",
+      "title": "ACCEL",
+      "reason": "excluded",
+      "source": "D2I-ai"
+    },
+    {
+      "arxiv_id": "2606.03239",
+      "title": "ARBOR",
+      "reason": "excluded",
+      "source": "D2I-ai"
+    },
+    {
+      "arxiv_id": "2406.01309",
+      "title": "REvolve",
+      "reason": "excluded",
+      "source": "D2I-ai"
+    },
+    {
+      "arxiv_id": "2407.18901",
+      "title": "AppWorld",
+      "reason": "excluded",
+      "source": "DEEP-JLU"
+    },
+    {
+      "arxiv_id": "2610.13021",
+      "title": "EmbodiedCLBench",
+      "reason": "excluded",
+      "source": "DEEP-JLU"
+    },
+    {
+      "arxiv_id": "2605.13941",
+      "title": "EvolveMem",
+      "reason": "excluded",
+      "source": "DEEP-JLU"
+    },
+    {
+      "arxiv_id": "2608.29856",
+      "title": "GenRubric",
+      "reason": "excluded",
+      "source": "DEEP-JLU"
+    },
+    {
       "arxiv_id": "2607.01084",
       "title": "OpenAgent",
+      "reason": "excluded",
+      "source": "DEEP-JLU"
+    },
+    {
+      "arxiv_id": "2608.12253",
+      "title": "SCOPE",
       "reason": "excluded",
       "source": "DEEP-JLU"
     },
@@ -19,6 +85,12 @@
       "title": "SWE-agent",
       "reason": "excluded",
       "source": "DEEP-JLU"
+    },
+    {
+      "arxiv_id": "2605.12493",
+      "title": "LongMemEval-V2",
+      "reason": "excluded",
+      "source": "FrontisAI"
     },
     {
       "arxiv_id": "2512.17102",
@@ -81,10 +153,106 @@
       "source": "pinkbubblebubble"
     },
     {
+      "arxiv_id": "2604.15082",
+      "title": "Autonomous Evolution of EDA Tools: Multi-Agent Self-Evolved ABC",
+      "reason": "excluded",
+      "source": "selfimproving-agent"
+    },
+    {
+      "arxiv_id": "2505.23422",
+      "title": "From Knowledge to Noise: CTIM-Rover and the Pitfalls of Episodic Memory in Software Engineering Agents",
+      "reason": "excluded",
+      "source": "selfimproving-agent"
+    },
+    {
+      "arxiv_id": "2506.07398",
+      "title": "G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems",
+      "reason": "excluded",
+      "source": "selfimproving-agent"
+    },
+    {
       "arxiv_id": "2605.21240",
       "title": "APEX",
       "reason": "excluded",
       "source": "theseus-labs"
+    },
+    {
+      "arxiv_id": "2601.05877",
+      "title": "`ACL 2026 Findings`",
+      "reason": "excluded",
+      "source": "wkqdzkd"
+    },
+    {
+      "arxiv_id": "2606.29713",
+      "title": "`ICML 2026 Workshop`",
+      "reason": "excluded",
+      "source": "wkqdzkd"
+    },
+    {
+      "arxiv_id": "2606.01561",
+      "title": "`ICML 2026`",
+      "reason": "excluded",
+      "source": "wkqdzkd"
+    },
+    {
+      "arxiv_id": "2605.17342",
+      "title": "`ICML 2026`",
+      "reason": "excluded",
+      "source": "wkqdzkd"
+    },
+    {
+      "arxiv_id": "2605.14892",
+      "title": "`arXiv 2026`",
+      "reason": "excluded",
+      "source": "wkqdzkd"
+    },
+    {
+      "arxiv_id": "2605.11636",
+      "title": "`arXiv 2026`",
+      "reason": "excluded",
+      "source": "wkqdzkd"
+    },
+    {
+      "arxiv_id": "2605.07465",
+      "title": "`arXiv 2026`",
+      "reason": "excluded",
+      "source": "wkqdzkd"
+    },
+    {
+      "arxiv_id": "2604.18003",
+      "title": "`arXiv 2026`",
+      "reason": "excluded",
+      "source": "wkqdzkd"
+    },
+    {
+      "arxiv_id": "2605.10064",
+      "title": "`arXiv 2026`",
+      "reason": "excluded",
+      "source": "wkqdzkd"
+    },
+    {
+      "arxiv_id": "2604.03964",
+      "title": "`arXiv 2026`",
+      "reason": "excluded",
+      "source": "wkqdzkd"
+    },
+    {
+      "arxiv_id": "2607.01874",
+      "title": "`arXiv 2026`",
+      "reason": "excluded",
+      "source": "wkqdzkd"
+    },
+    {
+      "arxiv_id": "2606.08106",
+      "title": "`arXiv 2026`",
+      "reason": "excluded",
+      "source": "wkqdzkd"
+    },
+    {
+      "arxiv_id": "2605.27381",
+      "title": "`arXiv 2026`",
+      "reason": "excluded",
+      "source": "wkqdzkd"
     },
     {
       "arxiv_id": "2409.09047",
@@ -123,5 +291,5 @@
       "source": "zgcagi-harness"
     }
   ],
-  "summary": "参照 3547 篇，漏判 19 篇（从未抓到 0）→ 建议关键词：暂无"
+  "summary": "参照 3547 篇，漏判 47 篇（从未抓到 0）→ 建议关键词：暂无"
 }

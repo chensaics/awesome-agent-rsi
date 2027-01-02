@@ -18,11 +18,11 @@
     },
     "2027-01-02": {
       "reference": 3547,
-      "missed": 19,
+      "missed": 47,
       "never_fetched": 0,
-      "excluded": 19,
+      "excluded": 47,
       "borderline_rejected": 0,
-      "pending_review": 3528
+      "pending_review": 3500
     }
   }
 }
