@@ -325,6 +325,64 @@ ARXIV_QUERIES = {
         '((ti:"tool creation" AND ti:agent) OR (ti:"tool synthesis" AND ti:agent) OR '
         '(abs:"self-created tool" AND abs:agent))'
     ),
+    # --- 对照 DEEP-JLU/Awesome-RSI 七里程碑补全（2027-01） ---
+    # M-I 输出自精炼
+    "output_self_refinement": (
+        '(ti:"self-refine" OR ti:"self-refinement" OR ti:"self-debugging" OR '
+        '(ti:"self-correction" AND (abs:agent OR abs:"language model")))'
+    ),
+    # M-II 内在能力：自训练推理（STaR / SPIN / ReST）
+    "self_training_reasoning": (
+        '(ti:"self-taught" OR ti:"self-play fine-tuning" OR '
+        '(ti:"self-training" AND (ti:reasoning OR ti:"language model")))'
+    ),
+    # M-II 自适应能力：测试时训练
+    "test_time_training": (
+        '(ti:"test-time training" OR ti:"test-time adaptation" OR '
+        'ti:"test-time learning" OR ti:"inference-time scaling")'
+    ),
+    # M-III 工作流优化（GPTSwarm / AutoFlow / AFlow / ADAS）
+    "agent_workflow_optimization": (
+        '((ti:"workflow optimization" AND (abs:agent OR abs:LLM)) OR '
+        'ti:"agentic workflow" OR (ti:workflow AND ti:"self-evolving"))'
+    ),
+    # M-III Harness 设计与编排（AgentSquare / Meta-Harness）
+    "agent_harness_evolution": (
+        '(ti:"agent harness" OR ti:"harness evolution" OR '
+        '(abs:harness AND abs:"self-evolving" AND abs:agent))'
+    ),
+    # M-III 技能演化（Voyager / SkillWeaver）
+    "agent_skill_evolution": (
+        '((ti:"skill library" OR ti:"skill discovery" OR ti:"skill evolution") AND '
+        '(abs:agent OR abs:LLM))'
+    ),
+    # M-IV 环境工程：合成 / 编排 / 演化（EnvGen / AutoEnv / EnvHarness）
+    "environment_engineering": (
+        '(ti:"environment synthesis" OR ti:"environment generation" OR '
+        'ti:"environment evolution" OR '
+        '(ti:environment AND ti:curriculum AND abs:agent))'
+    ),
+    # M-VI 智能体-环境协同演化（POET / ACCEL / PAIRED）
+    "agent_environment_coevolution": (
+        '((ti:"co-evolution" OR ti:"co-evolving" OR ti:"coevolving") AND '
+        '(abs:agent OR abs:"language model"))'
+    ),
+    # M-V 反馈自动化（RLAIF / LLM-as-judge / 演化中的奖励）
+    "automated_ai_feedback": (
+        '(ti:RLAIF OR ti:"AI feedback" OR '
+        '(ti:"LLM-as-a-judge" AND (abs:"self-improving" OR abs:"self-evolving")) OR '
+        '(ti:"reward model" AND ti:"self-evolving"))'
+    ),
+    # 挑战：可信 RSI
+    "trustworthy_self_improvement": (
+        '((ti:trustworthy OR ti:reliable OR ti:safe) AND '
+        '(ti:"self-improvement" OR ti:"self-improving" OR ti:"self-evolving"))'
+    ),
+    # 挑战：开放式演化 / 智能爆炸（OMNI-EPIC）
+    "open_ended_evolution": (
+        '((ti:"open-ended" AND (abs:agent OR abs:"self-improvement")) OR '
+        'ti:"intelligence explosion")'
+    ),
 }
 
 GITHUB_QUERIES = [
@@ -337,6 +395,18 @@ GITHUB_QUERIES = [
     "multi-agent self-evolution",
     "automated AI research agent",
     "agent tool creation self-improve",
+    # 对照 DEEP-JLU/Awesome-RSI 补全
+    "LLM self-refine self-correction agent",
+    "self-taught reasoner self-play fine-tuning",
+    "test-time training adaptation LLM",
+    "agentic workflow optimization AFlow ADAS",
+    "agent harness self-evolution scaffold",
+    "agent skill library evolution Voyager",
+    "environment generation evolution agent curriculum",
+    "agent environment co-evolution POET",
+    "RLAIF AI feedback LLM-as-judge",
+    "trustworthy reliable self-evolving agents",
+    "open-ended evolution intelligence explosion",
 ]
 
 # S2 / OpenAlex 发现查询：自然语言（两家的 search 不认 arXiv 的 ti:/abs: 布尔语法），
@@ -350,6 +420,18 @@ S2_QUERIES = [
     "self-modifying agent godel machine",
     "multi-agent self-evolution",
     "automated AI research agent tool creation",
+    # 对照 DEEP-JLU/Awesome-RSI 补全
+    "LLM self-refinement and self-correction",
+    "self-taught reasoner self-play fine-tuning",
+    "test-time training and adaptation",
+    "agentic workflow optimization",
+    "self-evolving agent harness",
+    "agent skill library and skill evolution",
+    "environment synthesis and evolution for agents",
+    "agent environment co-evolution",
+    "RLAIF and evolving AI feedback",
+    "trustworthy recursive self-improvement",
+    "open-ended evolution intelligence explosion",
 ]
 
 OPENALEX_QUERIES = S2_QUERIES  # 初始同词表，可在 sources.yaml 独立覆盖
@@ -364,6 +446,18 @@ CONSENSUS_QUERIES = [
     "automated skill discovery LLM agents",
     "self-evolving multi-agent systems",
     "AI scientist automated research",
+    # 对照 DEEP-JLU/Awesome-RSI 补全
+    "LLM agent output self-refinement and self-correction",
+    "self-play fine-tuning and self-taught reasoning",
+    "test-time training and adaptation for language models",
+    "automated optimization of agentic workflows",
+    "self-evolving agent harness and scaffold design",
+    "skill library and skill evolution in LLM agents",
+    "automated environment generation and evolution for agents",
+    "co-evolution of agents and environments",
+    "RLAIF and evolving AI feedback for self-improvement",
+    "trustworthy and reliable recursive self-improvement",
+    "open-ended evolution and intelligence explosion",
 ]
 
 

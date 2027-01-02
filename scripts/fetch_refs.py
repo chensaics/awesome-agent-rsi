@@ -32,9 +32,14 @@ def fetch_refs(update: bool = False) -> dict:
     cloned = updated = skipped = failed = 0
     for entry in refs:
         url = entry.get("url", "")
-        # path 形如 开源项目参考/owner--repo
+        # path 可省略；显式给出时形如 开源项目参考/owner--repo
         rel = entry.get("path", "")
         name = Path(rel).name if rel else ""
+        if not name and url:
+            # 从 url 推导 owner--repo（保留原始大小写）
+            parts = url.rstrip("/").removesuffix(".git").rstrip("/").split("/")
+            if len(parts) >= 2:
+                name = f"{parts[-2]}--{parts[-1]}"
         if not url or not name:
             continue
         dest = REFS / name

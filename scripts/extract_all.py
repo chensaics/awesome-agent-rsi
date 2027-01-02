@@ -228,55 +228,94 @@ def extract_readme_entries(path: Path, source_name: str) -> list[dict]:
             "urls": [url],
         }
 
-    link_re = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
+    # 兼容 [Name](url)、[[paper]](url)（双括号标签）、[[📝 Paper](url)]（外层包裹）
+    link_re = re.compile(r"\[{1,2}([^\]]+)\]{1,2}\(([^)\s]+)\)")
     lines = text.split("\n")
 
-    # Pattern 1: - **[Name](URL)** ... / - [Name](URL) ...（含表格外的子弹链接）
-    pattern1 = re.compile(r"^\s*[-*]\s*(?:\*\*)?\[([^\]]+)\]\(([^)]+)\)(?:\*\*)?\s*(.*)$")
+    def clean_url(u: str) -> str:
+        return u.strip().strip("<>")  # Physical2RSI: [paper](<https://...>)
+
+    def pick_link(sub_lines: list) -> str:
+        """优先 arxiv/github 链接；否则取第一个非徽章链接。"""
+        fallback = ""
+        for wl in sub_lines:
+            for lm in link_re.finditer(wl):
+                url = clean_url(lm.group(2))
+                if bad_url(url):
+                    continue
+                if norm_arxiv(url) or norm_github(url):
+                    return url
+                if not fallback:
+                    fallback = url
+        return fallback
+
+    # Pattern 1: - **[Name](URL)** ... / - [Name](URL) ... / 1. [Name](URL)（编号列表，iSEngLab）
+    pattern1 = re.compile(r"^\s*(?:[-*]|\d+\.)\s*(?:\*\*)?\[([^\]]+)\]\(([^)]+)\)(?:\*\*)?\s*(.*)$")
     # Pattern 2: 🔹 [Name](URL) (ThreeSR format)
     pattern2 = re.compile(r"^\s*🔹\s*\[([^\]]+)\]\(([^)]+)\)\s*$")
-    # Pattern 3: 加粗标题（无链接），链接在本行或后续 4 行内（cocacola-lab / theseus-labs）
-    pattern3 = re.compile(r"^\s*(?:[-*]|\d+\.)\s+\*\*([^*]+)\*\*")
+    # Pattern 3: 加粗标题（无链接），可带 (Venue Year) 前缀（DEEP-JLU / XMUDeepLIT），
+    # 链接在本行或后续 4 行内（cocacola-lab / theseus-labs / leezythu）
+    pattern3 = re.compile(r"^\s*(?:[-*]|\d+\.)\s+(?:\([^)]*\)\s+)?\*\*([^*]+)\*\*")
+    # Pattern 5: 纯文本标题 + 尾部链接（ANative-Lab / Physical2RSI / XMUDeepLIT），
+    # 可带 (Venue) 或 (*Venue'YY*) 前缀；链接标签可为 Paper/Code 等通用词
+    pattern5 = re.compile(r"^\s*(?:[-*]|\d+\.)\s+(?:\([^)]*\)\s+)?([^|\n]+)$")
 
     for i, line in enumerate(lines):
         m = pattern1.match(line)
         if m:
-            name, url, rest = m.group(1).strip(), m.group(2).strip(), m.group(3).strip()
+            name, url, rest = m.group(1).strip(), clean_url(m.group(2)), m.group(3).strip()
             if not bad_url(url) and not generic(name):
                 entries.append(make_entry(name, url, rest))
             continue
         m = pattern2.match(line)
         if m:
-            name, url = m.group(1).strip(), m.group(2).strip()
+            name, url = m.group(1).strip(), clean_url(m.group(2))
             if not bad_url(url):
                 entries.append(make_entry(name, url, ""))
             continue
         if line.lstrip().startswith("|"):
             # 表格行：取第一个非徽章、非通用词的链接作为条目
+            found = False
             for lm in link_re.finditer(line):
-                name, url = lm.group(1).strip(), lm.group(2).strip()
+                name, url = lm.group(1).strip(), clean_url(lm.group(2))
                 if not bad_url(url) and not generic(name):
                     entries.append(make_entry(name, url, ""))
+                    found = True
                     break
+            if not found:
+                # 通用标签（[paper]/[link]/[code]）表格：标题取首个纯文本单元格
+                # （D2I-ai / usail-hkust / selfimproving-agent）
+                url = pick_link([line])
+                if url and (norm_arxiv(url) or norm_github(url)):
+                    for cell in line.strip().strip("|").split("|"):
+                        title = cell.strip().strip("*").strip()
+                        if (len(title) >= 4 and "](" not in title and "<a " not in title
+                                and not title.startswith("`")
+                                and not re.fullmatch(r"(?:19|20)\d{2}(?:-\d{2})?", title)):
+                            entries.append(make_entry(title, url, line))
+                            break
             continue
         m = pattern3.match(line)
         if m:
             title = m.group(1).strip()
             if "](" in title:
                 continue  # 标题本身是链接，已由 pattern1 处理
-            window = "\n".join(lines[i:i + 5])
-            best = None
-            for lm in link_re.finditer(window):
-                url = lm.group(2).strip()
-                if bad_url(url):
-                    continue
-                if norm_arxiv(url):
-                    best = url
-                    break
-                if best is None:
-                    best = url
+            if re.fullmatch(r"\[?\d{4}-\d{2}\]?", title):
+                continue  # 新闻日期条目，如 **[2026-10]**
+            # 优先本行链接，避免误抓相邻条目的论文链接
+            best = pick_link([line]) or pick_link(lines[i + 1:i + 5])
             if best:
                 entries.append(make_entry(title, best, ""))
+            continue
+        m = pattern5.match(line)
+        if m and "[" in line:
+            body = m.group(1)
+            title = body.split("[")[0].strip().strip("—-:： ").strip()
+            if (len(title) >= 4 and not generic(title)
+                    and not re.match(r"^\(?\d{4}[-/年.]", title)):
+                url = pick_link([line])
+                if url and (norm_arxiv(url) or norm_github(url)):
+                    entries.append(make_entry(title, url, body))
 
     # Pattern 4: <a href="url">Name</a> (HTML format, lobehub)
     pattern4 = re.compile(r'<a\s+href="([^"]+)"[^>]*>([^<]+)</a>')
@@ -361,12 +400,17 @@ def extract_all() -> dict[str, list[dict]]:
 
     # --- Structured JSON sources ---
     json_sources = [
-        ("Junzhou-Chen", REFS / "Junzhou-Chen--Awesome-Physical-RSI/data/papers.json"),
-        ("TaoJinkai", REFS / "TaoJinkai--Awesome-RSI4Science/papers/papers.json"),
+        ("Junzhou-Chen", REFS / "Junzhou-Chen--Awesome-Physical-RSI/data/papers.json", {}),
+        ("TaoJinkai", REFS / "TaoJinkai--Awesome-RSI4Science/papers/papers.json", {}),
+        # FrontisAI 的 README 仅是网站入口，全量条目在 data/papers.json
+        ("FrontisAI", REFS / "FrontisAI--Awesome-Self-Improving-Agents/data/papers.json",
+         {"url_keys": ("code_url", "code", "repo_url"),
+          "section_key": ("chapter", "section", "category"),
+          "year_key": ("published_at", "date", "year")}),
     ]
-    for name, p in json_sources:
+    for name, p, kw in json_sources:
         if p.exists():
-            entries = extract_json_entries(p)
+            entries = extract_json_entries(p, **kw)
             sources[name] = entries
             print(f"  {name}: {len(entries)} entries (JSON)")
 
@@ -397,12 +441,42 @@ def extract_all() -> dict[str, list[dict]]:
         ("MdMahadiHasan1", REFS / "MdMahadiHasan1--Awesome-Medical-Recursive-Self-Improvement/README.md"),
         ("Prism-Shadow", REFS / "Prism-Shadow--awesome-rsi/README.md"),
         ("Valen-Team", REFS / "Valen-Team--Awesome-RSI/README.md"),
+        # 2027-01 GitHub 搜索补充
+        ("DEEP-JLU", REFS / "DEEP-JLU--Awesome-RSI/README.md"),
+        ("ANative-Lab", REFS / "ANative-Lab--Awesome-Self-Evolving-Agents/README.md"),
+        ("selfimproving-agent", REFS / "selfimproving-agent--Awesome-Self-Improving-Agents/README.md"),
+        ("wkqdzkd", REFS / "wkqdzkd--Awesome-Reliable-Self-Evolving-Agents/README.md"),
+        ("XMUDeepLIT", REFS / "XMUDeepLIT--Awesome-Self-Evolving-Agents/README.md"),
+        ("EvoMap", REFS / "EvoMap--awesome-agent-evolution/README.md"),
+        ("iSEngLab", REFS / "iSEngLab--Awesome-Self-Evolving-Coding-Agents/README.md"),
+        ("leezythu", REFS / "leezythu--Awesome-Harness-Self-Improvement/README.md"),
+        ("LuckyGirl-XU", REFS / "LuckyGirl-XU--Awesome-Agent-Dynamic-Graphs/README.md"),
+        ("Physical2RSI", REFS / "Physical2RSI--Awesome-Physical2RSI/README.md"),
+        ("heshuting555", REFS / "heshuting555--Awesome-Visual-Agent/README.md"),
+        ("D2I-ai", REFS / "D2I-ai--awesome-recursive-self-improving-agents/README.md"),
+        ("Shiyao-Huang", REFS / "Shiyao-Huang--awesome-agent-evolution/README.md"),
+        ("natnew", REFS / "natnew--awesome-recursive-self-improvement/README.md"),
+        ("usail-hkust", REFS / "usail-hkust--awesome-rsi-infra/README.md"),
+        ("TsinghuaJunYin", REFS / "TsinghuaJunYin--Awesome-Recursive-Self-Improvement/README.md"),
+        ("YuxingLu613", REFS / "YuxingLu613--awesome-agentic-evolution/README.md"),
+        ("CrepuscularIRIS", REFS / "CrepuscularIRIS--HarnessRSI-Daily/README.md"),
+        ("shangliy", REFS / "shangliy--Awesome-Self-Evolving-RecSys/README.md"),
     ]
     for name, p in readme_sources:
         if p.exists():
             entries = extract_readme_entries(p, name)
             sources[name] = entries
             print(f"  {name}: {len(entries)} entries (README)")
+
+    # LuckyGirl-XU 正文在 papers/*.md（README 仅目录），合并提取
+    lg_dir = REFS / "LuckyGirl-XU--Awesome-Agent-Dynamic-Graphs/papers"
+    if lg_dir.is_dir():
+        extra = []
+        for md in sorted(lg_dir.glob("*.md")):
+            extra.extend(extract_readme_entries(md, "LuckyGirl-XU"))
+        if extra:
+            sources["LuckyGirl-XU"] = sources.get("LuckyGirl-XU", []) + extra
+            print(f"  LuckyGirl-XU: +{len(extra)} entries (papers/*.md)")
 
     return dict(sources)
 
