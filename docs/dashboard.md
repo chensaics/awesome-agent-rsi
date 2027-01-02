@@ -1,26 +1,26 @@
 # 🩺 RSI 流水线仪表盘
 
-> 生成于 2027-01-01T18:52:06.735936+00:00（`python scripts/health.py`）。单一入口：状态 / 待审 / 范围外 / 失败 / 召回 / 周趋势。
+> 生成于 2027-01-02T09:45:52.057394+00:00（`python scripts/health.py`）。单一入口：状态 / 待审 / 范围外 / 失败 / 召回 / 周趋势。
 
 ## 状态总览
 
 | 状态 | 数量 |
 | --- | --- |
-| discovered | 270 |
+| discovered | 1818 |
 | deduped | 0 |
-| classified | 1969 |
+| classified | 1925 |
 | enriched | 0 |
 | summarized | 0 |
-| pending_review | 586 |
+| pending_review | 1586 |
 | approved | 0 |
 | published | 0 |
-| rejected | 38 |
+| rejected | 82 |
 | archived | 0 |
 | failed | 0 |
 
-总计 **2863** 条 · 许可证分布: copyleft=1, permissive=78, unknown=2784
+总计 **5411** 条 · 许可证分布: copyleft=1, permissive=94, unknown=5316
 
-信号覆盖: judge 0/0 verified · has_code 0 · has_dataset 0 · 范围外 0
+信号覆盖: judge 0/0 verified · has_code 0 · has_dataset 0 · 范围外 5
 
 ## 待审 Top 10（按综合分）
 
@@ -39,7 +39,13 @@
 
 ## 范围外待人工裁决
 
-_无。_
+- [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) — no-rsi-signal
+- [langtalks/swe-agent](https://github.com/langtalks/swe-agent) — no-rsi-signal
+- [MaximeRobeyns/self_improving_coding_agent](https://github.com/MaximeRobeyns/self_improving_coding_agent) — no-rsi-signal
+- [wangkant/personagent](https://github.com/wangkant/personagent) — no-rsi-signal
+- [akj2018/Multi-AI-Agent-Systems-with-crewAI](https://github.com/akj2018/Multi-AI-Agent-Systems-with-crewAI) — no-rsi-signal
+
+确需收录: `review --approve <id> --force-scope`（显式人工越权，留审计）。
 
 ## 失败与重试
 
@@ -47,14 +53,14 @@ failed: **0** 条。`python scripts/pipeline.py retry` 按指数退避重试。
 
 ## 召回反馈
 
-参照 1754 篇，漏判 12 篇（从未抓到 0）→ 建议关键词：暂无
+参照 3547 篇，漏判 19 篇（从未抓到 0）→ 建议关键词：暂无
 （详见 `data/recall-report.json`；建议关键词供人工采纳）
 
 ## 周趋势（最近 8 周）
 
 | 周 | 总数 | 待审 | 已发布 | 失败 |
 | --- | --- | --- | --- | --- |
-| 2026-W53 | 2863 | 586 | 0 | 0 |
+| 2026-W53 | 5411 | 1586 | 0 | 0 |
 
 ## 更多
 

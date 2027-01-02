@@ -1,10 +1,45 @@
 {
-  "generated_at": "2027-01-01T18:52:06.520899+00:00",
+  "generated_at": "2027-01-02T09:45:51.627783+00:00",
   "results": [
     {
       "stage": "discover",
-      "candidates": 2562,
-      "upserted": 2562
+      "candidates": 5355,
+      "upserted": 5355
+    },
+    {
+      "stage": "dedup",
+      "processed": 1000,
+      "new": 956,
+      "merged": 44
+    },
+    {
+      "stage": "classify",
+      "processed": 956
+    },
+    {
+      "stage": "enrich",
+      "processed": 1000
+    },
+    {
+      "stage": "summarize",
+      "processed": 1000,
+      "judged": 0
+    },
+    {
+      "stage": "review",
+      "pending": 1000,
+      "ledger": 1000,
+      "in_scope": 995,
+      "out_of_scope": 5,
+      "issues_created": 20
+    },
+    {
+      "stage": "publish",
+      "approved": 0,
+      "staged": 0,
+      "published": 0,
+      "skipped_out_of_scope": 0,
+      "apply": false
     }
   ],
   "all_ok": true

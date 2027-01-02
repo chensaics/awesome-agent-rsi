@@ -1,13 +1,55 @@
 {
-  "checked_at": "2027-01-01T18:52:06.668840+00:00",
-  "reference_count": 1754,
-  "missed": 12,
+  "checked_at": "2027-01-02T09:45:51.921845+00:00",
+  "reference_count": 3547,
+  "missed": 19,
   "reasons": {
-    "excluded": 12
+    "excluded": 19
   },
-  "pending_review": 1742,
+  "pending_review": 3528,
   "suggested_keywords": [],
   "misses": [
+    {
+      "arxiv_id": "2607.01084",
+      "title": "OpenAgent",
+      "reason": "excluded",
+      "source": "DEEP-JLU"
+    },
+    {
+      "arxiv_id": "2405.15793",
+      "title": "SWE-agent",
+      "reason": "excluded",
+      "source": "DEEP-JLU"
+    },
+    {
+      "arxiv_id": "2512.17102",
+      "title": "Reinforcement Learning for Self-Improving Agent with Skill Library",
+      "reason": "excluded",
+      "source": "FrontisAI"
+    },
+    {
+      "arxiv_id": "2604.08618",
+      "title": "SkillForge: Forging Domain-Specific, Self-Evolving Agent Skills in Cloud Technical Support",
+      "reason": "excluded",
+      "source": "FrontisAI"
+    },
+    {
+      "arxiv_id": "2309.15817",
+      "title": "Identifying the risks of LM agents with an LM-emulated sandbox",
+      "reason": "excluded",
+      "source": "LuckyGirl-XU"
+    },
+    {
+      "arxiv_id": "2603.18718",
+      "title": "MemMA: Coordinating the Memory Cycle through Multi-Agent Reasoning and In-Situ Self-Evolution",
+      "reason": "excluded",
+      "source": "LuckyGirl-XU"
+    },
+    {
+      "arxiv_id": "2502.09560",
+      "title": "EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents.",
+      "reason": "excluded",
+      "source": "Physical2RSI"
+    },
     {
       "arxiv_id": "2608.02276",
       "title": "Harness-R1",
@@ -81,5 +123,5 @@
       "source": "zgcagi-harness"
     }
   ],
-  "summary": "参照 1754 篇，漏判 12 篇（从未抓到 0）→ 建议关键词：暂无"
+  "summary": "参照 3547 篇，漏判 19 篇（从未抓到 0）→ 建议关键词：暂无"
 }

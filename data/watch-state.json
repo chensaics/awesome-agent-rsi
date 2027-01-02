@@ -1,11 +1,11 @@
 {
   "since": {
-    "sakanaai/darwin-godel-machine": "2027-01-01T18:45:28.555876+00:00",
-    "stanfordnlp/dspy": "2027-01-01T18:45:28.555895+00:00",
-    "EvoAgentX/EvoAgentX": "2027-01-01T18:45:28.555897+00:00",
-    "google-deepmind/funsearch": "2027-01-01T18:45:28.555899+00:00",
-    "microsoft/RD-Agent": "2027-01-01T18:45:28.555900+00:00",
-    "All-Hands-AI/OpenHands": "2027-01-01T18:45:28.555901+00:00",
-    "SWE-bench/SWE-bench": "2027-01-01T18:45:28.555902+00:00"
+    "sakanaai/darwin-godel-machine": "2027-01-02T07:42:23.775169+00:00",
+    "stanfordnlp/dspy": "2027-01-02T07:42:23.775188+00:00",
+    "EvoAgentX/EvoAgentX": "2027-01-02T07:42:23.775191+00:00",
+    "google-deepmind/funsearch": "2027-01-02T07:42:23.775193+00:00",
+    "microsoft/RD-Agent": "2027-01-02T07:42:23.775195+00:00",
+    "All-Hands-AI/OpenHands": "2027-01-02T07:42:23.775197+00:00",
+    "SWE-bench/SWE-bench": "2027-01-02T07:42:23.775198+00:00"
   }
 }
